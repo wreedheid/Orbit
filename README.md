@@ -80,7 +80,7 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 - aptX HD and starting straight into Orbit at power-on are not available.
 - If something goes wrong, `apps/orbit/orbit.log` records what happened.
 
-What changed in each version is in `CHANGELOG.txt` inside the download.
+What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Reporting a bug
 
