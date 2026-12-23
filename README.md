@@ -14,16 +14,15 @@ Screens are from the desktop simulator, with made-up music.
 
 **[Download Orbit 6.7.6](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-6.7.6.zip)**
 
-**The download is not complete on its own.** Orbit needs FiiO's hardware library
-`libdisc_hw.so.1`, which is not ours to share. Without it Orbit is not expected to start.
-You can find it in the `lib` folder of the
-[DISC third-party app SDK](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application).
+Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
+[DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
+says the DISC firmware already installs it, so the download should work as it is.
+This has not been tried on a new DISC.
 
 ## What you need
 
 - A SNOWSKY DISC with firmware 2.73 or later
 - A TF card with your music
-- `libdisc_hw.so.1` (see above)
 
 ## Install
 
@@ -31,10 +30,13 @@ You can find it in the `lib` folder of the
 2. Copy the folder `apps/orbit` to the TF card, so that it sits at `apps/orbit/`.
    If that folder already exists, copy the files **into** it. Do not replace the folder:
    on a Mac, replacing it in Finder deletes your settings, library and stations.
-3. Copy `libdisc_hw.so.1` into `apps/orbit/`.
-4. Eject the card and put it in the DISC.
-5. On the DISC, open the File browser, go to `apps/orbit` and tap `app.json`.
-6. Orbit now appears in the app launcher.
+3. Eject the card and put it in the DISC.
+4. On the DISC, open the File browser, go to `apps/orbit` and tap `app.json`.
+5. Orbit now appears in the app launcher.
+
+If Orbit does not start, copy `libdisc_hw.so.1` from the `lib` folder of the
+[DISC app SDK](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application)
+into `apps/orbit/` and try again.
 
 The first start reads the whole card, so it takes longer than later starts.
 
@@ -93,8 +95,9 @@ Say in the issue that you have logs, and we will arrange a private way to send t
 
 Orbit does not replace or modify the DISC's firmware. It runs as an app from the TF card.
 
-1. Leave Orbit, or switch the DISC off.
-2. Delete the folder `apps/orbit` from the TF card.
+1. Leave Orbit.
+2. On the DISC, go to Settings > App management and remove Orbit. This removes it from the launcher.
+3. Delete the folder `apps/orbit` from the TF card. Removing the app does not delete its files.
 
 Orbit also keeps a few things on the DISC itself, in `/usr/data/disckit` (such as saved
 Wi-Fi keys and speaker pairings). Deleting the card folder does not remove them, and no way
