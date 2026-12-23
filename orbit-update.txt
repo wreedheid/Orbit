@@ -1,0 +1,6 @@
+format=1
+version=6.7.4
+file=orbit-6.7.4.zip
+size=1768526
+sha256=c3280a587efae84ab17096a3b05d2d04bf9a25e49b680de43115425baceb9846
+notes=Test release: only the version number changed
