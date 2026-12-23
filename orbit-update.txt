@@ -1,6 +1,6 @@
 format=1
-version=6.7.6
-file=orbit-6.7.6.zip
-size=1769099
-sha256=d72e50bfc079d17a7be07743beb698212a134e1c2b64f710c298bc21b3af3522
-notes=Test release: only the version number changed
+version=6.8
+file=orbit-6.8.zip
+size=1784142
+sha256=9ef27523952958c8cd2477750cd8e634e8d650847e6858b6a9c3d86c901e5c5c
+notes=Pop-up style (Comet or Horizon), live download percent, battery saver and power options, round web Connect panel, power-key logging
