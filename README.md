@@ -12,7 +12,7 @@ Screens are from the desktop simulator, with made-up music.
 
 ## Download
 
-**[Download Orbit 6.7.6](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-6.7.6.zip)**
+**[Download Orbit 6.8](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-6.8.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -47,6 +47,7 @@ The first start reads the whole card, so it takes longer than later starts.
 - Drag in from the left edge to go back. Swipe down from the top edge for the quick panel.
 - Play key: one press plays or pauses, two skips forward, three goes back.
 - Hold the power key for 1.5 seconds to switch the DISC off.
+- To save battery, turn on Battery saver in Settings > Power.
 
 ## Updates
 

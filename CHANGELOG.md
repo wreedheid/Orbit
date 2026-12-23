@@ -1,5 +1,23 @@
 # Changelog
 
+## 6.8 - 23 Dec 2026
+
+- New setting Display > Pop-up style: Comet (default) or Horizon. It changes the toast messages and every
+  update screen. Comet bends the text along the bottom rim with a small comet running round it; Horizon
+  lifts a dome from the bottom edge with the text in it.
+- The update screen shows the real download percentage (rim arc or rising planet), then Installing, then
+  Exit Orbit / Later.
+- Battery: Battery saver (brightness at most 30 %, dim before the screen goes off, screen off within 30 s,
+  radios off after 5 idle minutes, 20 fps on battery); Dim before screen off; Lower frame rate on battery
+  (20 fps instead of 30, every animation still plays); shorter Screen off times (10 and 15 seconds);
+  Idle power off now also 5 and 15 minutes. All of them are on the setup page too.
+- The setup page's Connect panel is now round like the DISC's Allow screen, with the same five stars, and its
+  ring turns green when the DISC has allowed it. It has a Cancel button.
+- Holding the power key: every power-key event is written to orbit.log (value, code, time held), a release
+  after 1.5 s also powers off, and the power-off step falls back to the kernel call if the poweroff program fails.
+- The download now has a correct README (it names libdisc_hw.so.1, which has to be added from the DISC),
+  THIRD-PARTY-NOTICES.md, and FreeType, Montserrat, Font Awesome and the Mozilla CA list in Credits.
+
 ## 6.7.6 - 23 Dec 2026
 
 - Only the version number changed. This version exists to test the update from 6.7.5
