@@ -2,7 +2,13 @@
 Orbit Player for the Snowsky Disc
 
 A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
-It is a hobby project and is not made or endorsed by FiiO.
+**Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
+there is no warranty, and the author accepts no liability if your DISC, TF card, files,
+speakers or hearing are damaged. See [Terms](#terms).
+
+![Now Playing, cover flow, pie menu, internet radio and USB DAC screens](screenshots.png)
+
+Screens are from the desktop simulator, with made-up music.
 
 ## Download
 
@@ -73,3 +79,39 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 - If something goes wrong, `apps/orbit/orbit.log` records what happened.
 
 What changed in each version is in `CHANGELOG.txt` inside the download.
+
+## Reporting a bug
+
+[Open an issue](https://github.com/wreedheid/Orbit/issues) with your Orbit version, what you did
+and what happened.
+
+**Do not attach logs or the log zip to an issue.** Issues are public, and logs can contain
+personal details such as network names, device names, addresses and file names.
+Say in the issue that you have logs, and we will arrange a private way to send them.
+
+## Going back to stock
+
+Orbit does not replace or modify the DISC's firmware. It runs as an app from the TF card.
+
+1. Leave Orbit, or switch the DISC off.
+2. Delete the folder `apps/orbit` from the TF card.
+
+Orbit also keeps a few things on the DISC itself, in `/usr/data/disckit` (such as saved
+Wi-Fi keys and speaker pairings). Deleting the card folder does not remove them, and no way
+to remove them from the DISC has been tested.
+
+## Credits and third-party notices
+
+News by [Kagi News](https://news.kagi.com) (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
+Montserrat, Font Awesome and others. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Terms
+
+- Orbit is free for personal use.
+- Do not redistribute it, in whole or in part. Link to this page instead.
+- It is provided "as is", without warranty of any kind. To the extent the law allows, the author
+  is not liable for any damage or loss from installing or using it, including a DISC that stops
+  working.
+- Third-party parts keep their own licences.
+
+These terms are meant to be opened up once Orbit is stable.
