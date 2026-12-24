@@ -1,5 +1,18 @@
 # Changelog
 
+## 7.3 - 24 Dec 2026
+
+- Web player: a Music tab on the setup page plays the DISC's music in your browser. Search, seek, next.
+- Bluetooth: "All codecs, aptX HD too" picks LDAC, aptX HD, aptX, AAC or SBC per headphones. Off by default, new, so try it.
+- Magazine: now a leaflet with story, artist and track list pages (texts from Wikipedia).
+- Artists: A-Z is back along the bottom.
+- Cover flow: buttons to the start and to the end.
+- Update screen: short bullets you can scroll. Tap the update pop-up to open it.
+- Paused: the played part of the ring pulses softly.
+- "Daylight brightness" is now "Follow the sun": 10 % brightness at night, 100 % at midday.
+- Pie menu: rounded glass segments, as in the mockup.
+- Cover glow redone: a comet round the cover while playing, a calm even glow when paused. It was only partly redrawn before.
+
 ## 7.2.1 - 24 Dec 2026
 
 - Settings are organised in short hubs: Sound (Tone, Playback, DAC, Volume), Connect (Play on, Wi-Fi, Bluetooth, Speaker types, Bluetooth audio, Computer options), Screen (Look, Brightness), Music & news (Library, News, radio) and System (Power, About & updates, Diagnostics). No list is longer than eight rows. A layout saved earlier on the setup page is reset once to this one.
