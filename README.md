@@ -6,9 +6,9 @@ A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See [Terms](#terms).
 
-![Now Playing, cover flow, pie menu, internet radio and USB DAC screens](screenshots.png)
+![Orbit 7.0: the Comet, Horizon and Constellation themes with moon volume, eclipse and star-line animations, plus USB DAC, equaliser, settings, update and pie menu screens](showcase.gif)
 
-Screens are from the desktop simulator, with made-up music.
+Screens are from the desktop simulator.
 
 ## What's in it
 
