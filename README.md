@@ -6,7 +6,7 @@ A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See [Terms](#terms).
 
-![Orbit 7.1 screens: library lists, album roulette in the cover flow, Now Playing and seek, artist arch, A-Z strip, settings, USB DAC, USB storage and web setup](showcase.gif)
+![Orbit screens: library lists, album roulette in the cover flow, Now Playing and seek, home, A-Z strip, settings, USB storage and web setup](showcase.gif)
 
 Screens are from the desktop simulator, with a made-up music library.
 
@@ -14,13 +14,15 @@ Screens are from the desktop simulator, with a made-up music library.
 
 - Your own files, with cover flow, album roulette, playlists and an album finale animation.
 - Covers are prepared in the background and saved on the card.
+- An album magazine: front cover, back cover and the facts about the record.
+- Bluetooth scan and tap, with aptX HD for headphones that have it.
 - Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
 - USB DAC and USB storage modes, a round-dial equaliser and volume limits, per output if you like.
 - Daylight brightness that follows the sun, a charging sunrise and start and headphone sounds.
 
 ## Download
 
-**[Download Orbit 7.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.1.zip)**
+**[Download Orbit 7.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.2.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -51,12 +53,14 @@ The first start reads the whole card, so it takes longer than later starts.
 ## Using Orbit
 
 - Home: Artists, Albums, Genres, Favorites, Songs, Folders, Playlists and Settings.
-- Hold a song to add it to a playlist.
+- Hold a song, or an album in the cover flow, to add it to a playlist.
+- Album magazine: in an album, open the pie menu, then More > Magazine, and swipe sideways.
+- aptX HD: Settings > Bluetooth audio > aptX HD headphones. While it is on, AAC and LDAC are not offered.
 - Album roulette: tap its card in the album cover flow. The covers flip past and the album they land on plays.
 - Now Playing: drag along the rim ring to seek.
 - Drag in from the left edge to go back. Swipe down from the top edge for the quick panel.
 - Play key: one press plays or pauses, two skips forward, three goes back.
-- Hold the power key for about 3 seconds to switch the DISC off.
+- The power key works as the DISC normally does. Power off and Exit are in the pie menu.
 - To save battery, turn on Battery saver in Settings > System > Power.
 
 ## Updates
@@ -80,6 +84,9 @@ Version 6.7.3 or older: copy the new version to the card by hand, as under Insta
 3. Press **Connect** on the page, check that both show the same five stars,
    then press **Allow** on the DISC.
 
+While setup is open you can also try `http://disc.local`. It does not work on every computer, so the
+address on the DISC is the fallback.
+
 The page can change settings, search radio stations and manage playlists. It can also be
 used over HTTPS with the DISC's own certificate; the page explains how to trust it.
 
@@ -88,7 +95,8 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:
 
 - **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
-  name to MusicBrainz and the Cover Art Archive. It can be switched off in Settings > Music & news.
+  name to MusicBrainz and the Cover Art Archive. The album magazine also gets the back cover, label and
+  date there. It can be switched off in Settings > Music & news.
 - **Daylight brightness** needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 
@@ -96,7 +104,8 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
 
 - Orbit is developed on one DISC. Installing it on someone else's has not been tried.
 - Deep sleep is switched off, because it made the DISC restart.
-- aptX HD and starting straight into Orbit at power-on are not available.
+- aptX HD has been tried with one pair of headphones outside Orbit; the version inside Orbit is new.
+- Starting straight into Orbit at power-on is not available.
 - If something goes wrong, `apps/orbit/orbit.log` records what happened.
 
 What changed in each version is in the [changelog](CHANGELOG.md).
@@ -125,7 +134,9 @@ to remove them from the DISC has been tested.
 ## Credits and third-party notices
 
 News by [Kagi News](https://news.kagi.com) (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
-Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive.
+`orbit-bluealsa` (for aptX HD) is a separate program under the GNU GPL; its
+[source is on the third-party branch](https://github.com/wreedheid/Orbit/tree/third-party). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Terms
 
@@ -134,6 +145,7 @@ Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cove
 - It is provided "as is", without warranty of any kind. To the extent the law allows, the author
   is not liable for any damage or loss from installing or using it, including a DISC that stops
   working.
-- Third-party parts keep their own licences.
+- Third-party parts keep their own licences. In particular, the two "free for personal use" and
+  "do not redistribute" lines above do not apply to `orbit-bluealsa`, which is under the GPL.
 
 These terms are meant to be opened up once Orbit is stable.

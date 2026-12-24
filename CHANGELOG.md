@@ -1,5 +1,19 @@
 # Changelog
 
+## 7.2 - 24 Dec 2026
+
+- Album magazine: in an album's pie menu, More > Magazine. Swipe through the front cover, the back cover and the facts (released, label, songs, length, your copy). Back cover, label and date come from MusicBrainz and the Cover Art Archive when "Online covers" is on and Wi-Fi is up, and are kept on the card.
+- Bluetooth: scan and tap. The Bluetooth screen searches by itself and lists the devices around with their names; tap one to pair. Headphone battery level in the device row when the headphones report it. Song title and artist on car and speaker displays (AVRCP), and the audio stream recovers after a hiccup.
+- aptX HD for headphones that have it: Settings > Bluetooth audio > "aptX HD headphones" (Off by default; while it is on, AAC and LDAC are not offered). A second, small Bluetooth audio service ships in this package (orbit-bluealsa; sources and licences in THIRD-PARTY-NOTICES.md). Also a switch for AAC variable bit rate.
+- Volume keys no longer switch the screen off (the screen-off timer fired by mistake right after a key press) and keep it on for 30 s after the last change.
+- Power key: back to the DISC's standard. Orbit no longer handles a long press itself (app.json no longer turns long_press_exit off); a short press still switches the screen. Power off and Exit stay in the pie menu.
+- No start-up tune any more (it made the opening animation stutter); the exit and headphone sounds stay.
+- Pie menu: glass segments with a fine rim. Artists: a letter knob on the edge replaces the bottom arch. USB DAC: one page, clock next to the battery, "Screen off" button above the sample rate, a green "Direct" or amber "Converted" label, no bit rate and no dots.
+- Cover flow: a button takes you back to the first card; hold an album to add it to a playlist. Roulette picks a different album every start.
+- Playlists lists only the ones made in Orbit. Radio: a short, curated list of 11 stations (yours from radio.txt stay). News: the number of stories per section applies at once.
+- Setup page: saving lights up the DISC; also reachable as http://disc.local while it is open (the IP address stays as fallback).
+- Launcher icons: crisper edge where the back card meets the background.
+
 ## 7.1 - 24 Dec 2026
 
 Back to the look of 6.8, with the useful new functions of 7.0 kept and restyled.
