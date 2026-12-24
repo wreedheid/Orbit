@@ -19,7 +19,7 @@ Screens are from the desktop simulator, with a made-up music library.
 - Bluetooth scan and tap, with an optional switch for LDAC, aptX HD, aptX, AAC and SBC.
 - Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
 - USB DAC and USB storage modes, a round-dial equaliser and volume limits, per output if you like.
-- Daylight brightness that follows the sun, a charging sunrise and start and headphone sounds.
+- Brightness that can follow the sun, a charging sunrise and start and headphone sounds.
 
 ## Download
 
