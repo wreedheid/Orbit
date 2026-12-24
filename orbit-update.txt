@@ -1,6 +1,6 @@
 format=1
-version=6.8
-file=orbit-6.8.zip
-size=1784142
-sha256=9ef27523952958c8cd2477750cd8e634e8d650847e6858b6a9c3d86c901e5c5c
-notes=Pop-up style (Comet or Horizon), live download percent, battery saver and power options, round web Connect panel, power-key logging
+version=7.0
+file=orbit-7.0.zip
+size=3001169
+sha256=f3b36f1185bdb1aab41c87d052857168e1d2cc40c0b37c79ece6335c0b1f26f7
+notes=Orbit 7.0: three themes, playlists, charge-up, volume pictures, album finale, MusicBrainz covers, sounds
