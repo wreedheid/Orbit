@@ -1,6 +1,8 @@
 #!/bin/sh
-# Build orbit-bluealsa: BlueALSA 4.0.0 with SBC + aptX + aptX HD only, everything
-# except glibc linked in statically, with FiiO's SDK gcc.
+# Build orbit-bluealsa: BlueALSA 4.0.0 with SBC, AAC, LDAC, aptX and aptX HD, with FiiO's SDK gcc.
+# Everything is linked in statically except glibc and the DISC's own AAC and LDAC libraries
+# (/usr/lib/libfdk-aac.so.2, libldacBT_enc.so.2, libldacBT_abr.so.2): those are used where they are,
+# never copied or shipped. Only their headers are used here; empty stand-ins satisfy the linker.
 # Usage: build.sh WORKDIR SDK_REPO     (run fetch.sh WORKDIR first)
 # Host needs: meson ninja pkg-config gdbus-codegen; libisl.so.19 on LD_LIBRARY_PATH if the host is newer.
 set -e
@@ -53,8 +55,16 @@ lib bluetooth "$S"/bluez-5.55/lib bluetooth.c hci.c uuid.c sdp.c
 lib freeaptx "$S"/libfreeaptx-0.1.1 freeaptx.c
 cp "$S"/libfreeaptx-0.1.1/freeaptx.h "$P/include/openaptx.h"   # same API as libopenaptx
 
+F=$(ls -d "$S"/fdk-aac-2.0.1); L=$(ls -d "$S"/libldac-2.0.2.3*)
+mkdir -p "$P/include/fdk-aac"
+cp "$F"/libAACenc/include/aacenc_lib.h "$F"/libAACdec/include/aacdecoder_lib.h "$F"/libSYS/include/FDK_audio.h \
+   "$F"/libSYS/include/machine_type.h "$F"/libSYS/include/genericStds.h "$F"/libSYS/include/syslib_channelMapDescr.h "$P/include/fdk-aac/" 2>/dev/null || true
+cp "$L"/inc/ldacBT.h "$L"/abr/inc/ldacBT_abr.h "$P/include/"
+
 mkdir -p "$B/ba"
 cat > "$B/ba/config.h" <<'H'
+#define ENABLE_AAC 1
+#define ENABLE_LDAC 1
 #define ENABLE_APTX 1
 #define ENABLE_APTX_HD 1
 #define WITH_LIBOPENAPTX 1
@@ -69,15 +79,24 @@ for x in bluealsa bluez; do
 done
 GINC="-I$P/include/glib-2.0 -I$P/lib/glib-2.0/include -I$P/include/gio-unix-2.0"
 objs=
-for f in shared/a2dp-codecs shared/ffb shared/log shared/rt shared/nv a2dp a2dp-sbc a2dp-aptx a2dp-aptx-hd codec-aptx at audio \
+for f in shared/a2dp-codecs shared/ffb shared/log shared/rt shared/nv a2dp a2dp-sbc a2dp-aac a2dp-ldac a2dp-aptx a2dp-aptx-hd codec-aptx at audio \
     ba-adapter ba-device ba-rfcomm ba-transport bluealsa-config bluealsa-dbus bluealsa-iface bluealsa-skeleton \
     bluez bluez-iface bluez-skeleton codec-sbc dbus hci hfp io rtp sco utils main; do
     o=$B/ba/$(basename $f).o
     $CC $CF -pthread -std=gnu11 -D_GNU_SOURCE -DHAVE_CONFIG_H -I"$B/ba" -I"$src" -I"$src/.." -I"$P/include" $GINC -c "$src/$f.c" -o "$o"
     objs="$objs $o"
 done
+# stand-ins for the DISC's libraries: the same names and the symbols used, nothing inside
+stub() { # stub SONAME SYMBOL-PREFIX-REGEX
+    "$SDK"/toolchain/bin/mips-linux-gnu-nm -u $objs | awk '{print $NF}' | grep -E "$2" | sort -u | sed 's/.*/void &(void) {}/' > "$B/ba/stub_$1.c"
+    $CC -shared -fPIC -w -Wl,-soname,$1 "$B/ba/stub_$1.c" -o "$B/ba/$1"
+}
+stub libfdk-aac.so.2 '^aac'
+stub libldacBT_enc.so.2 '^ldacBT_'
+stub libldacBT_abr.so.2 '^ldac_ABR_'
 $CC -pthread -no-pie -Wl,--gc-sections -Wl,--dynamic-linker=/lib/ld-linux-mipsn8.so.1 $objs -L"$P/lib" \
     -Wl,--start-group -lgio-2.0 -lgobject-2.0 -lgmodule-2.0 -lglib-2.0 -lffi -lz -lbluetooth -lsbc -lfreeaptx -Wl,--end-group \
+    "$B/ba/libfdk-aac.so.2" "$B/ba/libldacBT_enc.so.2" "$B/ba/libldacBT_abr.so.2" \
     -lm -ldl -lresolv -lrt -o "$B/orbit-bluealsa.sym"
 $STRIP -o "$B/orbit-bluealsa" "$B/orbit-bluealsa.sym"
 ls -l "$B/orbit-bluealsa"
