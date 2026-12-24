@@ -1,5 +1,71 @@
 # Changelog
 
+## 7.0 - 23 Dec 2026
+
+- Setup page: Save buttons stay in view at the bottom of each tab, and the page shows a check mark only after the DISC has really applied the change (stations, News, settings, startup animation); a red cross and a reason otherwise.
+- Three themes, Settings > Display > Theme: Comet (default), Horizon and Constellation. A theme changes the
+  backdrop, headers, list selection, the artist arch, pop-ups, update screens, the DAC pages and the start and
+  exit animations. It replaces "Pop-up style" and is on the setup page too. Not every screen has its own layout
+  per theme yet; the shared building blocks do.
+- "Classic pixel intro and exit" brings back the old Game Boy style start and exit.
+- USB DAC: two pages, Rim and Bars (swipe or tap the dots), afterglow on the meters, a calmer buffer number,
+  a moon button to switch the screen off.
+- Artists: the right-hand scroll line no longer overlaps the bottom arch; the letters move smoothly.
+- Storage mode: green "Safe to unplug" with a Done button. Red "Still in use": eject on the computer first;
+  only "Hold to force stop" (2 s) ends it early.
+- Holding the power key for about 3 seconds switches the DISC off, the same way as the pie menu. Based on the
+  6.8 log, where the long press arrives as one key code (264); not yet confirmed on the DISC.
+- Setup page "always reachable": the Allow screen now opens by itself when a computer asks to connect.
+  The padlock on the Allow screen opens when allowed. The web Connect panel no longer overlaps its text.
+- Volume safety, Settings > Sound: Maximum volume (No limit, 90 % down to 40 %) caps the keys, the sliders and the
+  level restored at start; "Remember volume per output" keeps one level for the wired output and one for each
+  Bluetooth device and brings it back when the output changes, so switching from quiet headphones to a loud
+  speaker never jumps. A Bluetooth device Orbit has not seen before starts at 25 or lower. AirPlay and Chromecast
+  speakers keep their own volume control. Not known: whether the DISC tells 3.5 mm from 4.4 mm (no sign of it
+  found), so those two share the "wired" level.
+- Settings has five sections (Sound, Connect, Screen, Music & news, System) with USB DAC, Storage and Web setup as
+  round shortcuts at the top, and the setup page uses the same sections. A menu layout saved before 7.0 is reset
+  to this one (the home screen order stays). The comet in pop-ups, the update screen and the Comet intro is now one
+  shared drawing with a tapering, fading tail and a glowing head.
+- More radio stations: Radio Paradise Mellow, Rock and Global in lossless FLAC, and five FIP channels.
+- Settings > Display > Launcher icon: choose Play in orbit (default), Original or Planet, white on silver. Orbit
+  copies the matching icon-<style>-<accent>.png over icon.png when the icon or the accent colour changes (and at start, also after an update); whether the DISC launcher
+  shows the change without a restart is not confirmed.
+- Settings saved from the setup page's menu editor before 7.0 now get the new rows (Classic pixel intro and exit,
+  Launcher icon) added once, to the section with Startup animation.
+- Playlists: hold a song and choose "Add to playlist" (or "New playlist"), hold an album to add all its songs.
+  Home > Playlists lists yours (hold one to play or delete it) and any .m3u/.m3u8 on the card; hold a song inside to
+  remove it. They are plain .m3u8 files in the playlists folder of the Orbit app. The setup page has a Playlists tab
+  to create, rename, delete, search the library, add, reorder and remove. Favorites is unchanged.
+- Daylight brightness (Settings > Screen): the screen follows the sun at your place, dimmer at night. Give the place
+  on the setup page (a city or latitude, longitude) or let the DISC ask GeoJS once for a rough position from its public
+  IP address; only the position rounded to 0.1 degree is kept, on the DISC.
+- Album roulette: the first card in the album cover flow. Flick the wheel of ten random albums; it ticks past each
+  cover and the winner plays.
+- Sounds: a short tune at start, at exit and when Bluetooth headphones connect (Settings > Sound > Start, exit and
+  headphone sounds; at the volume you have set, softer by 3 dB). No tune for wired headphones: the DISC gives no sign of them.
+- The volume keys in the news reader and other screens now keep the screen awake.
+- Progress ring, volume ring, list scroll marker and the selected row follow the theme (Comet, Horizon, Constellation).
+- Tools > probe now also records the mixer and changed files, so the stock Low/High gain switch can be found
+  (run it once on Low, once on High).
+- Online covers (albums without one, radio songs) now come from MusicBrainz and the Cover Art Archive instead of
+  Apple's iTunes catalogue. Only the artist and the album or song name are sent. Files and embedded covers still come
+  first. The setting is Settings > Music & news > Online covers. Covers already saved stay.
+- Volume picture (Settings > Screen): a moon or a planet that grows brighter with the volume, drawn inside each
+  theme's ring; or the number only. Charge-up: plugging in the charger with the screen on shows a planet lit by
+  a sunrise that rises to the battery level (a tap closes it).
+- Album finale (Settings > Screen > Album finale): when the last song of an album has played to the end and the
+  screen is already on (it never wakes the screen), Eclipse (the cover turns into a sun, a dark moon passes over
+  it, a diamond ring, then the album card) or Alignment (one small world per song swings into a line) plays for
+  about 8 seconds in the theme's look; a tap closes it; Off switches it off.
+- The charger is now detected from the battery current (before, a charging DISC could be reported as "on battery").
+- Bluetooth: Balanced is now the default quality (a saved Stable moves to Balanced once); the two switches "AAC best
+  quality" and "LDAC high quality" are gone because they did nothing (Bluetooth quality sets those values). "Headphone
+  volume" is now "Bluetooth volume is set on: The DISC / The headphones". Setup page: all menus have one equal width.
+- Last.fm is removed. On start Orbit deletes the old Last.fm files (your API codes, session key and queued plays).
+- README: the hardware library libdisc_hw.so.1 may already be provided by the DISC firmware; logs are never to be
+  posted publicly.
+
 ## 6.8 - 23 Dec 2026
 
 - New setting Display > Pop-up style: Comet (default) or Horizon. It changes the toast messages and every

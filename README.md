@@ -10,9 +10,16 @@ speakers or hearing are damaged. See [Terms](#terms).
 
 Screens are from the desktop simulator, with made-up music.
 
+## What's in it
+
+- Three themes: Comet, Horizon and Constellation.
+- Your own files, with cover flow, album roulette, playlists and an album finale animation.
+- Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
+- USB DAC and USB storage modes, a round-dial equaliser and volume limits.
+
 ## Download
 
-**[Download Orbit 6.8](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-6.8.zip)**
+**[Download Orbit 7.0](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.0.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -42,12 +49,14 @@ The first start reads the whole card, so it takes longer than later starts.
 
 ## Using Orbit
 
-- Home: Artists, Albums, Genres, Songs, Folders and Settings.
+- Home: Artists, Albums, Genres, Songs, Folders, Playlists and Settings.
+- Hold a song to add it to a playlist.
+- Theme: Settings > Screen > Theme.
 - Now Playing: drag along the rim ring to seek.
 - Drag in from the left edge to go back. Swipe down from the top edge for the quick panel.
 - Play key: one press plays or pauses, two skips forward, three goes back.
-- Hold the power key for 1.5 seconds to switch the DISC off.
-- To save battery, turn on Battery saver in Settings > Power.
+- Hold the power key for about 3 seconds to switch the DISC off (not yet confirmed on a DISC).
+- To save battery, turn on Battery saver in Settings > System > Power.
 
 ## Updates
 
@@ -55,7 +64,7 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 
 - Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
   and then every hour. It does not switch Wi-Fi on by itself.
-- To check by hand: Settings > About Orbit > Check for updates.
+- To check by hand: Settings > System > About & updates > Check for updates.
 - Nothing is installed until you press **Install**. The battery must be at 30 % or more.
 - The download must come over a verified connection and match the listed size and checksum.
   Updates are not signed, so you are trusting this GitHub account.
@@ -65,13 +74,22 @@ Version 6.7.3 or older: copy the new version to the card by hand, as under Insta
 
 ## Setup from a computer
 
-1. On the DISC: Settings > USB & computer > Setup from computer.
+1. On the DISC: open Settings and tap **Web setup** at the top.
 2. On a computer on the same Wi-Fi, open the address the DISC shows.
 3. Press **Connect** on the page, check that both show the same five stars,
    then press **Allow** on the DISC.
 
-The page can change settings, search radio stations and connect Last.fm. It can also be
+The page can change settings, search radio stations and manage playlists. It can also be
 used over HTTPS with the DISC's own certificate; the page explains how to trust it.
+
+## Going online
+
+Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:
+
+- **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
+  name to MusicBrainz and the Cover Art Archive. It can be switched off in Settings > Music & news.
+- **Daylight brightness** needs your place. You can type it on the setup page; otherwise the DISC can ask
+  GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 
 ## Good to know
 
@@ -107,7 +125,7 @@ to remove them from the DISC has been tested.
 ## Credits and third-party notices
 
 News by [Kagi News](https://news.kagi.com) (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
-Montserrat, Font Awesome and others. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Terms
 

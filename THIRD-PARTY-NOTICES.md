@@ -488,4 +488,4 @@ Mozilla's list of trusted certificate authorities, under the Mozilla Public Lice
 
 ## Online content
 
-News: Kagi News (news.kagi.com), CC BY-NC 4.0. Song covers: Apple iTunes Search. Radio stations and their covers belong to the broadcasters.
+News: Kagi News (news.kagi.com), CC BY-NC 4.0. Online covers: MusicBrainz (musicbrainz.org) for the search and the Cover Art Archive (coverartarchive.org) for the pictures; only artist and song or album names are sent. Radio stations and their covers belong to the broadcasters.
