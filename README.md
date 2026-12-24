@@ -22,7 +22,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.2.zip)**
+**[Download Orbit 7.2.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.2.1.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -55,7 +55,7 @@ The first start reads the whole card, so it takes longer than later starts.
 - Home: Artists, Albums, Genres, Favorites, Songs, Folders, Playlists and Settings.
 - Hold a song, or an album in the cover flow, to add it to a playlist.
 - Album magazine: in an album, open the pie menu, then More > Magazine, and swipe sideways.
-- aptX HD: Settings > Bluetooth audio > aptX HD headphones. While it is on, AAC and LDAC are not offered.
+- aptX HD: Settings > Connect > Bluetooth audio > aptX HD headphones. While it is on, AAC and LDAC are not offered.
 - Album roulette: tap its card in the album cover flow. The covers flip past and the album they land on plays.
 - Now Playing: drag along the rim ring to seek.
 - Drag in from the left edge to go back. Swipe down from the top edge for the quick panel.

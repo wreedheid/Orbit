@@ -1,5 +1,10 @@
 # Changelog
 
+## 7.2.1 - 24 Dec 2026
+
+- Settings are organised in short hubs: Sound (Tone, Playback, DAC, Volume), Connect (Play on, Wi-Fi, Bluetooth, Speaker types, Bluetooth audio, Computer options), Screen (Look, Brightness), Music & news (Library, News, radio) and System (Power, About & updates, Diagnostics). No list is longer than eight rows. A layout saved earlier on the setup page is reset once to this one.
+- The glow round the cover on Now Playing no longer stays frozen at its last bright spot when the music is paused: it rests in one place and moves again when playing.
+
 ## 7.2 - 24 Dec 2026
 
 - Album magazine: in an album's pie menu, More > Magazine. Swipe through the front cover, the back cover and the facts (released, label, songs, length, your copy). Back cover, label and date come from MusicBrainz and the Cover Art Archive when "Online covers" is on and Wi-Fi is up, and are kept on the card.
