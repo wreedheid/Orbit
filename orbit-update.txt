@@ -1,6 +1,6 @@
 format=1
-version=7.0.1
-file=orbit-7.0.1.zip
-size=2980112
-sha256=e3623869ca285c3432ad43701d1fb87518096b294d97d9803abbb84a8a1afdde
-notes=Orbit 7.0.1: update package fits the 6.8 updater (7.0 was refused: too many files); everything from 7.0
+version=7.1
+file=orbit-7.1.zip
+size=2961440
+sha256=5f36d4352a1f55e46cdb939b74035161341a94638d4d190221dead73c87aee63
+notes=Orbit 7.1: back to the 6.8 look; playlists, roulette in the cover flow, daylight that follows the sun, covers prepared in the background, volume limit, charging sunrise, sounds
