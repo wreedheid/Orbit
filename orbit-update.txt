@@ -1,6 +1,6 @@
 format=1
-version=7.1
-file=orbit-7.1.zip
-size=2961440
-sha256=5f36d4352a1f55e46cdb939b74035161341a94638d4d190221dead73c87aee63
-notes=Orbit 7.1: back to the 6.8 look; playlists, roulette in the cover flow, daylight that follows the sun, covers prepared in the background, volume limit, charging sunrise, sounds
+version=7.2
+file=orbit-7.2.zip
+size=3347409
+sha256=cc90d4379864a2320593a5531a4ff19657219a53bddf32588efbdda577ea2c10
+notes=Album magazine, aptX HD, Bluetooth scan and tap, headphone battery, car song info, volume keys keep the screen on, pie and DAC polish, power key back to standard, setup page at disc.local
