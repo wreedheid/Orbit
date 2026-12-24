@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.0.1 - 24 Dec 2026
+
+- Replaces 7.0, which 6.8 refused with "too many files in the zip". Icons and sounds now travel in one
+  file, assets.pak, and are unpacked at start. The limit is raised to 64 files for later updates.
+- Everything listed under 7.0 is in it.
+
 ## 7.0 - 23 Dec 2026
 
 - Setup page: Save buttons stay in view at the bottom of each tab, and the page shows a check mark only after the DISC has really applied the change (stations, News, settings, startup animation); a red cross and a reason otherwise.
