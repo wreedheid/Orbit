@@ -6,20 +6,21 @@ A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See [Terms](#terms).
 
-![Orbit 7.0 in the Comet, Horizon and Constellation themes: Now Playing, charge-up, album finale and moon volume animations, with cover flow, album roulette, artist arch, USB DAC, equaliser and pie menus](showcase.gif)
+![Orbit 7.1 screens: library lists, album roulette in the cover flow, Now Playing and seek, artist arch, A-Z strip, settings, USB DAC, USB storage and web setup](showcase.gif)
 
 Screens are from the desktop simulator, with a made-up music library.
 
 ## What's in it
 
-- Three themes: Comet, Horizon and Constellation.
 - Your own files, with cover flow, album roulette, playlists and an album finale animation.
+- Covers are prepared in the background and saved on the card.
 - Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
-- USB DAC and USB storage modes, a round-dial equaliser and volume limits.
+- USB DAC and USB storage modes, a round-dial equaliser and volume limits, per output if you like.
+- Daylight brightness that follows the sun, a charging sunrise and start and headphone sounds.
 
 ## Download
 
-**[Download Orbit 7.0.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.0.1.zip)**
+**[Download Orbit 7.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.1.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -49,13 +50,13 @@ The first start reads the whole card, so it takes longer than later starts.
 
 ## Using Orbit
 
-- Home: Artists, Albums, Genres, Songs, Folders, Playlists and Settings.
+- Home: Artists, Albums, Genres, Favorites, Songs, Folders, Playlists and Settings.
 - Hold a song to add it to a playlist.
-- Theme: Settings > Screen > Theme.
+- Album roulette: tap its card in the album cover flow. The covers flip past and the album they land on plays.
 - Now Playing: drag along the rim ring to seek.
 - Drag in from the left edge to go back. Swipe down from the top edge for the quick panel.
 - Play key: one press plays or pauses, two skips forward, three goes back.
-- Hold the power key for about 3 seconds to switch the DISC off (not yet confirmed on a DISC).
+- Hold the power key for about 3 seconds to switch the DISC off.
 - To save battery, turn on Battery saver in Settings > System > Power.
 
 ## Updates
@@ -94,7 +95,6 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
 ## Good to know
 
 - Orbit is developed on one DISC. Installing it on someone else's has not been tried.
-- Downloading an update from GitHub has not yet been confirmed on a DISC.
 - Deep sleep is switched off, because it made the DISC restart.
 - aptX HD and starting straight into Orbit at power-on are not available.
 - If something goes wrong, `apps/orbit/orbit.log` records what happened.

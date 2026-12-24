@@ -1,5 +1,16 @@
 # Changelog
 
+## 7.1 - 24 Dec 2026
+
+Back to the look of 6.8, with the useful new functions of 7.0 kept and restyled.
+- The three themes are gone: lists, Now Playing, rings, update screens and the pixel start and exit are the 6.8 look again.
+- Pop-ups are the small pill again, fine-tuned: two lines, a soft fade, kept inside the round edge.
+- Album roulette is part of the normal cover flow: tap its card and the covers flip past, slow down and land on an album, which plays.
+- Daylight brightness follows the sun both ways: night level, rising through the morning to your chosen brightness at midday, falling again towards night.
+- All covers are prepared in the background (one album every 0.4 s while the screen is on or the charger is in) and saved on the card, so lists, cover flow and the finale never show a blank while loading. Progress is in orbit.log.
+- Volume pop-up is the number again (no moon or planet), one launcher icon (colour still follows the accent), one album finale.
+- Kept from 7.0: playlists, volume limit and volume per output, charging sunrise, start and headphone sounds, five-section Settings, online covers from MusicBrainz, more radio stations, hold power for 3 s, setup page Save check mark (shown only after the DISC applied the change), Bluetooth quality Balanced by default.
+
 ## 7.0.1 - 24 Dec 2026
 
 - Replaces 7.0, which 6.8 refused with "too many files in the zip". Icons and sounds now travel in one
