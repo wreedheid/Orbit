@@ -1,6 +1,6 @@
 format=1
-version=1.1
-file=nimbus-1.1.zip
-size=2134536
-sha256=7020e543d88d61aa683a72eb6bd752e4a34c3dc35ed583a4d4735554f0ab3e2a
-notes=Much nicer screens and the current pie menu; Near you finds your place (asks first); HAARP intro and outro; Back buttons, also on the radar
+version=1.1.1
+file=nimbus-1.1.1.zip
+size=2136855
+sha256=40d52ae86d237e812ce361ead972d9592512e66d7712dedb9a26450554244381
+notes=Temperature and rain on every saved place; Credit for the rough location guess (DB-IP)
