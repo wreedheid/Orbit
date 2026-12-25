@@ -18,12 +18,12 @@ Screens are from the desktop simulator, with a made-up music library.
 - A web player: play the music on the DISC in your computer's browser.
 - Bluetooth scan and tap, with an optional switch for LDAC, aptX HD, aptX, AAC and SBC.
 - Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
-- USB DAC and USB storage modes, a round-dial equaliser and volume limits, per output if you like.
+- USB DAC and USB storage modes, a five-slider equaliser and volume limits, per output if you like.
 - Brightness that can follow the sun, a charging sunrise and start and headphone sounds.
 
 ## Download
 
-**[Download Orbit 7.3.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.3.1.zip)**
+**[Download Orbit 7.4](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.4.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)

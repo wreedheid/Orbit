@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.4 - 25 Dec 2026
+
+- New EQ screen: five sliders, preset arrows on top, EQ on / off below.
+  It replaces the round dial. The volume keys change the volume again.
+- News: back to smooth scrolling (once; you can still pick pages).
+- News pages: a new page fades in softly.
+
 ## 7.3.1 - 25 Dec 2026
 
 Bug fixes only.
