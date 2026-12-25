@@ -1,6 +1,6 @@
 format=1
-version=7.5
-file=orbit-7.5.zip
-size=3366826
-sha256=de33e0fb2c4688e8b7a8d2e059becf0d8ae1d5646195e653f64e271b39318aaa
-notes=Blue pie menu glow, Aurora or Lit wedge; Paused song: comet or glowing play button; Choose in Settings > Screen > Look; Web setup Wi-Fi fix
+version=7.6
+file=orbit-7.6.zip
+size=3367414
+sha256=2fb7f16a78e2fe6043e4933c7a9a1e2f769bdda4e121c9487b8a4db350469d05
+notes=Paused: the radio ring; New accent: Aurora; Album magazine retries when MusicBrainz is busy; Covers work when Orbit had missed the Wi-Fi
