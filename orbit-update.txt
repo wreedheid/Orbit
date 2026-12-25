@@ -1,6 +1,6 @@
 format=1
-version=7.3.1
-file=orbit-7.3.1.zip
-size=3364878
-sha256=4e05c2d9a22d41ac4bc72bcfbd63659c294cc4f854aae9790614e44c01192146
-notes=Bug fixes only; Shuffle and Play next; Crossfade volume; Wi-Fi and Bluetooth after DAC mode; Web player and setup page; News ring and cover glow; Updates not offered twice
+version=7.4
+file=orbit-7.4.zip
+size=3361908
+sha256=c07179004225e7b32c08399361807b5800290127e8f3e6cdfa148c14a2f5cbda
+notes=New EQ screen with five sliders; Volume keys stay volume there; News back to smooth scrolling; News pages fade in
