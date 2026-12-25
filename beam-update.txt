@@ -1,6 +1,6 @@
 format=1
-version=1.3
-file=beam-1.3.zip
-size=1372314
-sha256=007dc91fcceea92531a8c4cb83eee37cf2db771390268f4a52fb715af4c155ba
-notes=Volume keys set the speaker's own volume on KEF network speakers
+version=1.4
+file=beam-1.4.zip
+size=1377473
+sha256=a7e45c4e9511e42018bc47467c175b3081a064ec13edf022830dda00a1417b98
+notes=Album player with back and next, track list, volume screen, new icon
