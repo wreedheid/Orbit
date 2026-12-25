@@ -1,5 +1,13 @@
 # Changelog
 
+## 7.8 - 25 Dec 2026
+
+- A fuller Beam page: your version and the newest one, what's new, a
+  progress ring with Cancel, and clear steps when it is done.
+- Orbit now tells you when a newer Beam is out.
+- The layered menu look is for Settings only.
+- A speaker chosen while nothing plays no longer plays on the DISC instead.
+
 ## 7.7 - 25 Dec 2026
 
 - Menus and lists are layers now: each one slides over the last, the edges
