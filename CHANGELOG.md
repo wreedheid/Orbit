@@ -1,5 +1,10 @@
 # Changelog
 
+## Beam 1.2 - 25 Dec 2026
+
+- Cancel button on the speaker screen.
+- Aurora glow round the swipe-down menu.
+
 ## Beam 1.1 - 25 Dec 2026
 
 - Speaker search is now just the ring and the words; stronger ring colours; no comet.
