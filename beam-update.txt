@@ -1,0 +1,6 @@
+format=1
+version=1.0
+file=beam-1.0.zip
+size=1226834
+sha256=3b930a1b02e4c5ba43e8c35f48b8e0b9028d3a64a58702eced32f9dfba2c9a7a
+notes=First public Beam
