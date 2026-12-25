@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.3 - 25 Dec 2026
+
+- Fix: on some network speakers the volume keys now set the speaker's own volume.
+
 ## Beam 1.2 - 25 Dec 2026
 
 - Cancel button on the speaker screen.
