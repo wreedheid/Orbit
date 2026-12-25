@@ -1,6 +1,6 @@
 format=1
-version=7.4
-file=orbit-7.4.zip
-size=3361908
-sha256=c07179004225e7b32c08399361807b5800290127e8f3e6cdfa148c14a2f5cbda
-notes=New EQ screen with five sliders; Volume keys stay volume there; News back to smooth scrolling; News pages fade in
+version=7.5
+file=orbit-7.5.zip
+size=3366826
+sha256=de33e0fb2c4688e8b7a8d2e059becf0d8ae1d5646195e653f64e271b39318aaa
+notes=Blue pie menu glow, Aurora or Lit wedge; Paused song: comet or glowing play button; Choose in Settings > Screen > Look; Web setup Wi-Fi fix
