@@ -1,6 +1,6 @@
 format=1
-version=1.5.1
-file=beam-1.5.1.zip
-size=1412272
-sha256=cfede2ffd514b6c174f5a9d77f58d5512383a770c51ee863990f096f5ed9ac74
-notes=Volume moves in steps of 5
+version=1.5.2
+file=beam-1.5.2.zip
+size=1413792
+sha256=4eb3a34f63ff6572594ab2bcd54a79a90200e0633e2713c410ddc4479f0ed14a
+notes=Joins whichever saved Wi-Fi network is in range
