@@ -1,6 +1,6 @@
 format=1
-version=1.5.2
-file=beam-1.5.2.zip
-size=1413792
-sha256=4eb3a34f63ff6572594ab2bcd54a79a90200e0633e2713c410ddc4479f0ed14a
-notes=Joins whichever saved Wi-Fi network is in range
+version=1.5.3
+file=beam-1.5.3.zip
+size=1414494
+sha256=eea3f44b043b21e4763434c780a973435264e98faed35328c33a211852f06a76
+notes=New icon: speaker in the Orbit ring
