@@ -1,5 +1,19 @@
 # Changelog
 
+## 7.3.1 - 25 Dec 2026
+
+Bug fixes only.
+- Shuffle off keeps "Play next" songs and no longer brings removed ones back.
+- Crossfade: right volume after pause or seek.
+- News reader: the page ring no longer pulses (less battery).
+- Cover glow: the corners are redrawn too.
+- Magazine: tapping the front cover always works.
+- Wi-Fi and Bluetooth come back after a quick DAC mode exit.
+- Bluetooth restarts cleanly with "All codecs" on.
+- Web player and setup page: fewer failed songs and hangs.
+- An installed update is no longer offered again.
+- Full card no longer cuts the music list short.
+
 ## 7.3 - 24 Dec 2026
 
 - Web player: a Music tab on the setup page plays the DISC's music in your browser. Search, seek, next.
