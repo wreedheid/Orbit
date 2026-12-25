@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.1.1 - 25 Dec 2026
+
+- Temperature and rain on every saved place; Credit for the rough location guess (DB-IP)
+
 ## Nimbus 1.1 - 25 Dec 2026
 
 - Much nicer screens and the current pie menu.
