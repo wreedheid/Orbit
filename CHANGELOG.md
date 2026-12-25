@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.7 - 25 Dec 2026
+
+- Menus and lists are layers now: each one slides over the last, the edges
+  of the ones underneath stay visible, and going back slides it off.
+- The screen you came from is named above the title.
+- Artists A-Z: smoother picking, and no scroll line over the letters.
+
 ## Beam 1.4.1 - 25 Dec 2026
 
 - New icon.
