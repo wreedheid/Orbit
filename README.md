@@ -48,13 +48,13 @@ the Netherlands and official warnings in Europe. It is new.
 
 - From Orbit: Settings > System > About & updates > **Install Nimbus**. Then open the File browser, go to
   `apps/nimbus` and tap `app.json` once.
-- By hand: [download Nimbus 1.1.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.1.1.zip), copy
+- By hand: [download Nimbus 1.1.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.1.2.zip), copy
   `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
 [Open-Meteo](https://open-meteo.com), asks KNMI for radar pictures and MeteoAlarm for warnings, and sends the
 names you search for to Open-Meteo. If you say yes to **Near you** (off until then), it also sends the addresses
-of nearby Wi-Fi routers and your internet address to [beaconDB](https://beacondb.net) to estimate where you are;
+of nearby Wi-Fi routers, their signal strength, and your internet address to [beaconDB](https://beacondb.net) to estimate where you are;
 the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
 before relying on them.
 
