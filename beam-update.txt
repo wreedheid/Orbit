@@ -1,6 +1,6 @@
 format=1
-version=1.5
-file=beam-1.5.zip
-size=1412299
-sha256=557436e5a6274aa809e6251c1066a951e1c456ce87267816eb67a658dbede3aa
-notes=UPnP and Cast in one speaker list; hold a name for gapless AirPlay
+version=1.5.1
+file=beam-1.5.1.zip
+size=1412272
+sha256=cfede2ffd514b6c174f5a9d77f58d5512383a770c51ee863990f096f5ed9ac74
+notes=Volume moves in steps of 5
