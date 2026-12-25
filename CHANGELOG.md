@@ -1,5 +1,10 @@
 # Changelog
 
+## 7.6.2 - 25 Dec 2026
+
+- Install Beam, the separate AirPlay album app, from Settings > About Orbit.
+- First public Beam (1.0).
+
 ## 7.6.1 - 25 Dec 2026
 
 - Pie menu glow and the glowing play button follow your accent colour.

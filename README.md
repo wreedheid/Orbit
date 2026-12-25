@@ -23,12 +23,23 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.6.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.6.1.zip)**
+**[Download Orbit 7.6.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.6.2.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.
+
+## Beam
+
+Beam is a separate, small app that shows your albums and plays them on an AirPlay speaker. It is new.
+
+- From Orbit: Settings > System > About & updates > **Install Beam**. Then open the File browser, go to
+  `apps/beam` and tap `app.json` once.
+- By hand: [download Beam 1.0](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.0.zip), copy
+  `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
+
+The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are inside the download.
 
 ## What you need
 
