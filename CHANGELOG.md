@@ -1,5 +1,11 @@
 # Changelog
 
+## Beam 1.6 - 25 Dec 2026
+
+- Brightness in the swipe-down menu.
+- Battery percentage from the DISC fuel gauge.
+- Smoother rings.
+
 ## Beam 1.5.3 - 25 Dec 2026
 
 - New icon: speaker in the Orbit ring
