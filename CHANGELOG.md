@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.5.3 - 25 Dec 2026
+
+- New icon: speaker in the Orbit ring
+
 ## Beam 1.5.2 - 25 Dec 2026
 
 - Joins whichever saved Wi-Fi network is in range
