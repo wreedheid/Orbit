@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.4 - 25 Dec 2026
+
+- Same swipe-down menu as Orbit, with a Brightness screen.
+- Battery level now as the DISC shows it.
+- Smoother comet and rings.
+
 ## Orbit 7.10 - 25 Dec 2026
 
 - The comet on the charging screen has smooth edges.
