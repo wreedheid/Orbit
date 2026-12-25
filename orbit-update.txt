@@ -1,6 +1,6 @@
 format=1
-version=7.9.1
-file=orbit-7.9.1.zip
-size=3399805
-sha256=861be1bda06e80cec46163b112b0659265f9e2288e1224776c22959f41ce110a
-notes=Wi-Fi: joins whichever saved network is in range, so home works again after using another network
+version=7.10
+file=orbit-7.10.zip
+size=3401544
+sha256=f43557a5065dfedccb1282a9410a27fb20461cbb79107816e8a3d4a55922968f
+notes=Updates on the first Settings page; hold an album for the Magazine; battery read from the DISC's own gauge; smoother comet
