@@ -1,6 +1,6 @@
 format=1
-version=1.3
-file=nimbus-1.3.zip
-size=2149403
-sha256=69e201760aa61c3c06ec4676e873a84f3b25b1f3291de51247ab54587e2c6c9a
-notes=New look: the answer in clock times; Every screen redrawn, black with one ring; Pollen removed
+version=1.3.1
+file=nimbus-1.3.1.zip
+size=2150949
+sha256=13137b1eb9d84cc05dc87f793d76d6aa36b06ce543301cdbea3fc1b93b7980db
+notes=Wi-Fi: joins your home network again after using another one
