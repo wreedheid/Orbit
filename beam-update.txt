@@ -1,6 +1,6 @@
 format=1
-version=1.5.3
-file=beam-1.5.3.zip
-size=1414494
-sha256=eea3f44b043b21e4763434c780a973435264e98faed35328c33a211852f06a76
-notes=New icon: speaker in the Orbit ring
+version=1.6
+file=beam-1.6.zip
+size=1414812
+sha256=67741646d2d9de484b0710decbd0e2e8bb538533cb6999f16d6aa83de6f83c84
+notes=Brightness in the swipe-down menu. Battery percentage from the DISC fuel gauge. Smoother rings.
