@@ -1,5 +1,13 @@
 # Changelog
 
+## 7.6 - 25 Dec 2026
+
+- Paused song: the radio ring (replaces the comet).
+- New accent colour: Aurora, rings in blue and violet. White stays the default.
+- Album magazine: waits its turn at MusicBrainz, retries when it is busy,
+  and can look an album up again after a failed try.
+- Covers and magazine also work when Wi-Fi is up but Orbit had missed it.
+
 ## 7.5 - 25 Dec 2026
 
 - Pie menu glow in blue: Aurora or Lit wedge only.
