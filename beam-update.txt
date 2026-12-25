@@ -1,6 +1,6 @@
 format=1
-version=1.1
-file=beam-1.1.zip
-size=1223256
-sha256=597de5cf88a1e472252166af33ce2795934c4ac27f6681a3ab5a16c14bacefc1
-notes=Speaker search is now just the ring and the words; stronger ring colours; no comet
+version=1.2
+file=beam-1.2.zip
+size=1223795
+sha256=6d7d382a2d73ea70afa341c8463fe1667e0bfe54550d6a6be7599a7762e37139
+notes=Cancel button on the speaker screen; Aurora glow round the swipe-down menu
