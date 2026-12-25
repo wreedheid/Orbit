@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.2 - 25 Dec 2026
+
+- New page: UV and pollen; New page: sun and moon; New page: is tonight good for stargazing
+
 ## Nimbus 1.1.3 - 25 Dec 2026
 
 - Remembers your place per Wi-Fi network; Router addresses removed from the logs
