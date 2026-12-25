@@ -1,6 +1,6 @@
 format=1
-version=1.0
-file=nimbus-1.0.zip
-size=1437470
-sha256=2230c3b7438424bd431c899d50bde32feffd53dd601217589e17700b1d50c118
-notes=Rain for the next 2 hours; 24 hour day view and 5 days; KNMI radar in the Netherlands; Official warnings in Europe
+version=1.1
+file=nimbus-1.1.zip
+size=2134536
+sha256=7020e543d88d61aa683a72eb6bd752e4a34c3dc35ed583a4d4735554f0ab3e2a
+notes=Much nicer screens and the current pie menu; Near you finds your place (asks first); HAARP intro and outro; Back buttons, also on the radar
