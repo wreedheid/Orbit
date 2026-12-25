@@ -1,6 +1,6 @@
 format=1
-version=7.7
-file=orbit-7.7.zip
-size=3374796
-sha256=f9d7357416af33d3ab7f3f9b98502e8b9ca64fb6f728fb58331cc667764200a0
-notes=Menus are layers that slide over each other; The screen you came from is named above the title; Artists A-Z is smoother, no scroll line over the letters
+version=7.8
+file=orbit-7.8.zip
+size=3387331
+sha256=23fd7c1f4d4a09bf36e39181dc412304b7d50c1b60b802eb9914a90c16a77d2b
+notes=Fuller Beam page: newest version, what's new, progress, update; layered menus in Settings only; chosen speaker is kept when nothing was playing
