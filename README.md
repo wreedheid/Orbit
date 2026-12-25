@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.8](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.8.zip)**
+**[Download Orbit 7.9](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.9.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -40,6 +40,23 @@ Beam is a separate, small app that shows your albums and plays them on a UPnP, C
   `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are inside the download.
+
+## Nimbus
+
+Nimbus is a separate, small weather app: rain for the next 2 hours, a 24 hour and 5 day view, rain radar for
+the Netherlands and official warnings in Europe. It is new.
+
+- From Orbit: Settings > System > About & updates > **Install Nimbus**. Then open the File browser, go to
+  `apps/nimbus` and tap `app.json` once.
+- By hand: [download Nimbus 1.0](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.0.zip), copy
+  `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
+
+To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
+[Open-Meteo](https://open-meteo.com), asks KNMI for radar pictures and MeteoAlarm for warnings, and sends the
+names you search for to Open-Meteo. Forecasts can be wrong or late: check your national weather service
+before relying on them.
+
+The same [terms](#terms) as for Orbit apply to Nimbus. Data credits and third-party notices are inside the download.
 
 ## What you need
 

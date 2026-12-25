@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.9 - 25 Dec 2026
+
+- Install Nimbus, the separate weather app, from Settings > About Orbit.
+  Orbit also tells you when a newer Nimbus is out.
+- First public Nimbus (1.0).
+
 ## 7.8 - 25 Dec 2026
 
 - A fuller Beam page: your version and the newest one, what's new, a
