@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.4 - 25 Dec 2026
+
+- Album player with back and next, track list, volume screen, new icon.
+
 ## Beam 1.3 - 25 Dec 2026
 
 - Fix: on some network speakers the volume keys now set the speaker's own volume.
