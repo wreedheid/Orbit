@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.5.1 - 25 Dec 2026
+
+- Volume moves in steps of 5
+
 ## Nimbus 1.2 - 25 Dec 2026
 
 - New page: UV and pollen; New page: sun and moon; New page: is tonight good for stargazing
