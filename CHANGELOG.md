@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.3.1 - 25 Dec 2026
+
+- Wi-Fi: joins your home network again after using another one
+
 ## 7.9.1 - 25 Dec 2026
 
 - Wi-Fi: after using another network, Orbit now joins your home network
