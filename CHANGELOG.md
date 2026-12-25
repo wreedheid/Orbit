@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.3 - 25 Dec 2026
+
+- New look: the answer in clock times; Every screen redrawn, black with one ring; Pollen removed
+
 ## Beam 1.5.1 - 25 Dec 2026
 
 - Volume moves in steps of 5
