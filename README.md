@@ -32,11 +32,11 @@ This has not been tried on a new DISC.
 
 ## Beam
 
-Beam is a separate, small app that shows your albums and plays them on an AirPlay speaker. It is new.
+Beam is a separate, small app that shows your albums and plays them on a UPnP, Cast or AirPlay speaker. It is new.
 
 - From Orbit: Settings > System > About & updates > **Install Beam**. Then open the File browser, go to
   `apps/beam` and tap `app.json` once.
-- By hand: [download Beam 1.4.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.4.1.zip), copy
+- By hand: [download Beam 1.5](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.5.zip), copy
   `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are inside the download.

@@ -7,6 +7,11 @@
 - The screen you came from is named above the title.
 - Artists A-Z: smoother picking, and no scroll line over the letters.
 
+## Beam 1.5 - 25 Dec 2026
+
+- Now plays to UPnP and Cast speakers as well as AirPlay, in one speaker list.
+- Hold a speaker name to use AirPlay for albums without gaps.
+
 ## Beam 1.4.1 - 25 Dec 2026
 
 - New icon.
