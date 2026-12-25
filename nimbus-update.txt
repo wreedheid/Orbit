@@ -1,6 +1,6 @@
 format=1
-version=1.3.1
-file=nimbus-1.3.1.zip
-size=2150949
-sha256=13137b1eb9d84cc05dc87f793d76d6aa36b06ce543301cdbea3fc1b93b7980db
-notes=Wi-Fi: joins your home network again after using another one
+version=1.4
+file=nimbus-1.4.zip
+size=2159013
+sha256=c5c77e57b52821ead67b147e4f2516dcef094aa2461e38220bea5f857a4462f4
+notes=Same swipe-down menu as Orbit, with a Brightness screen; Battery level now as the DISC shows it; Smoother comet and rings
