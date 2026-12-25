@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.1 - 25 Dec 2026
+
+- Speaker search is now just the ring and the words; stronger ring colours; no comet.
+
 ## 7.6.2 - 25 Dec 2026
 
 - Install Beam, the separate AirPlay album app, from Settings > About Orbit.
