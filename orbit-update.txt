@@ -1,6 +1,6 @@
 format=1
-version=7.3
-file=orbit-7.3.zip
-size=3364016
-sha256=fe44ae675fe28b63b691bcb0b8093063fa8adc12cc30bbfc10d6e145d97b2bbb
-notes=Web player on the setup page; Bluetooth: all codecs (try it); Magazine leaflet; Glass pie menu; New cover glow; Ring pulses on pause; Artists A-Z at the bottom; Follow the sun: 10-100 %; Cover Flow start/end; Easier update screen
+version=7.3.1
+file=orbit-7.3.1.zip
+size=3364878
+sha256=4e05c2d9a22d41ac4bc72bcfbd63659c294cc4f854aae9790614e44c01192146
+notes=Bug fixes only; Shuffle and Play next; Crossfade volume; Wi-Fi and Bluetooth after DAC mode; Web player and setup page; News ring and cover glow; Updates not offered twice
