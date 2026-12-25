@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.1.3 - 25 Dec 2026
+
+- Remembers your place per Wi-Fi network; Router addresses removed from the logs
+
 ## Nimbus 1.1.2 - 25 Dec 2026
 
 - A rough location guess is marked and never chosen by itself; Better Wi-Fi scan; Logs say why a Wi-Fi match failed
