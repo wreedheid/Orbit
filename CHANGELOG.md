@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.4.1 - 25 Dec 2026
+
+- New icon.
+
 ## Beam 1.4 - 25 Dec 2026
 
 - Album player with back and next, track list, volume screen, new icon.
