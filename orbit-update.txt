@@ -1,6 +1,6 @@
 format=1
-version=7.6
-file=orbit-7.6.zip
-size=3367414
-sha256=2fb7f16a78e2fe6043e4933c7a9a1e2f769bdda4e121c9487b8a4db350469d05
-notes=Paused: the radio ring; New accent: Aurora; Album magazine retries when MusicBrainz is busy; Covers work when Orbit had missed the Wi-Fi
+version=7.6.1
+file=orbit-7.6.1.zip
+size=3367769
+sha256=949672af63b7c98ab42f26d807f7b8934a80a08c786a70cda23b7a2e65da5937
+notes=Pie menu glow and glowing play button follow your accent colour
