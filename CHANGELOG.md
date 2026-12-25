@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.9.1 - 25 Dec 2026
+
+- Wi-Fi: after using another network, Orbit now joins your home network
+  again by itself. It looks for your saved networks and joins one that
+  is in range.
+
 ## Nimbus 1.3 - 25 Dec 2026
 
 - New look: the answer in clock times; Every screen redrawn, black with one ring; Pollen removed
