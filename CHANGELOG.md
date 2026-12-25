@@ -1,5 +1,9 @@
 # Changelog
 
+## 7.6.1 - 25 Dec 2026
+
+- Pie menu glow and the glowing play button follow your accent colour.
+
 ## 7.6 - 25 Dec 2026
 
 - Paused song: the radio ring (replaces the comet).
