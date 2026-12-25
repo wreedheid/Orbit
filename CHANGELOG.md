@@ -1,5 +1,12 @@
 # Changelog
 
+## Nimbus 1.1 - 25 Dec 2026
+
+- Much nicer screens and the current pie menu.
+- Near you finds your place (asks first).
+- HAARP intro and outro.
+- Back buttons, also on the radar.
+
 ## 7.9 - 25 Dec 2026
 
 - Install Nimbus, the separate weather app, from Settings > About Orbit.
