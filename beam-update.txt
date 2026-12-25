@@ -1,6 +1,6 @@
 format=1
-version=1.2
-file=beam-1.2.zip
-size=1223795
-sha256=6d7d382a2d73ea70afa341c8463fe1667e0bfe54550d6a6be7599a7762e37139
-notes=Cancel button on the speaker screen; Aurora glow round the swipe-down menu
+version=1.3
+file=beam-1.3.zip
+size=1372314
+sha256=007dc91fcceea92531a8c4cb83eee37cf2db771390268f4a52fb715af4c155ba
+notes=Volume keys set the speaker's own volume on KEF network speakers
