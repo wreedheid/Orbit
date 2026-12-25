@@ -1,6 +1,6 @@
 format=1
-version=1.4.1
-file=beam-1.4.1.zip
-size=1376874
-sha256=736b412877b7dd8a498d2e9ab5eefdf47c81b6599038c1458c258d417b8b42d7
-notes=New icon colours
+version=1.5
+file=beam-1.5.zip
+size=1412299
+sha256=557436e5a6274aa809e6251c1066a951e1c456ce87267816eb67a658dbede3aa
+notes=UPnP and Cast in one speaker list; hold a name for gapless AirPlay
