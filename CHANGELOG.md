@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.5 - 25 Dec 2026
+
+- Pie menu glow in blue: Aurora or Lit wedge only.
+- Paused song: a comet on the ring, or a glow round the play button.
+- Both are in Settings > Screen > Look, and on the setup page.
+- Web setup no longer says "Wi-Fi first" while the DISC is connected.
+
 ## 7.4 - 25 Dec 2026
 
 - New EQ screen: five sliders, preset arrows on top, EQ on / off below.
