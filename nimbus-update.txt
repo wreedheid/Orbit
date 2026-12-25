@@ -1,6 +1,6 @@
 format=1
-version=1.1.1
-file=nimbus-1.1.1.zip
-size=2136855
-sha256=40d52ae86d237e812ce361ead972d9592512e66d7712dedb9a26450554244381
-notes=Temperature and rain on every saved place; Credit for the rough location guess (DB-IP)
+version=1.1.2
+file=nimbus-1.1.2.zip
+size=2138078
+sha256=2d76fbc734c0bfde04ac8a82a8214d65089e195e15e8d18c6eec3e5835121087
+notes=A rough location guess is marked and never chosen by itself; Better Wi-Fi scan; Logs say why a Wi-Fi match failed
