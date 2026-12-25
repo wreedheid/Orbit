@@ -1,5 +1,13 @@
 # Changelog
 
+## Orbit 7.10 - 25 Dec 2026
+
+- The comet on the charging screen has smooth edges.
+- Battery: the percentage now comes from the DISC's own battery gauge.
+- Updates has its own place on the first Settings page, with Orbit, Beam
+  and Nimbus together.
+- Cover flow: holding an album offers the Magazine or Add to playlist.
+
 ## Beam 1.6 - 25 Dec 2026
 
 - Brightness in the swipe-down menu.

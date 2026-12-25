@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.9.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.9.1.zip)**
+**[Download Orbit 7.10](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.10.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -34,7 +34,7 @@ This has not been tried on a new DISC.
 
 Beam is a separate, small app that shows your albums and plays them on a UPnP, Cast or AirPlay speaker. It is new.
 
-- From Orbit: Settings > System > About & updates > **Install Beam**. Then open the File browser, go to
+- From Orbit: Settings > Updates > **Install Beam**. Then open the File browser, go to
   `apps/beam` and tap `app.json` once.
 - By hand: [download Beam 1.6](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.6.zip), copy
   `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
@@ -47,7 +47,7 @@ Nimbus is a separate, small weather app: rain for the next 2 hours, a 24 hour an
 the Netherlands and official warnings in Europe, plus pages for sun strength, sun and moon, and tonight's
 sky for stargazing. It is new.
 
-- From Orbit: Settings > System > About & updates > **Install Nimbus**. Then open the File browser, go to
+- From Orbit: Settings > Updates > **Install Nimbus**. Then open the File browser, go to
   `apps/nimbus` and tap `app.json` once.
 - By hand: [download Nimbus 1.3.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.3.1.zip), copy
   `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
@@ -101,7 +101,7 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 
 - Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
   and then every hour. It does not switch Wi-Fi on by itself.
-- To check by hand: Settings > System > About & updates > Check for updates.
+- To check by hand: Settings > Updates > Check for updates.
 - Nothing is installed until you press **Install**. The battery must be at 30 % or more.
 - The download must come over a verified connection and match the listed size and checksum.
   Updates are not signed, so you are trusting this GitHub account.
