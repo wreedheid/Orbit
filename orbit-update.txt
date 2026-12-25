@@ -1,6 +1,6 @@
 format=1
-version=7.6.2
-file=orbit-7.6.2.zip
-size=3371485
-sha256=00b48e4e63fdd602e2f1863dcb6cb8be4bae5d9fc817e51f27167977c7cf49f5
-notes=Install Beam, the AirPlay album app, from Settings > About Orbit
+version=7.7
+file=orbit-7.7.zip
+size=3374796
+sha256=f9d7357416af33d3ab7f3f9b98502e8b9ca64fb6f728fb58331cc667764200a0
+notes=Menus are layers that slide over each other; The screen you came from is named above the title; Artists A-Z is smoother, no scroll line over the letters
