@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.5.2 - 25 Dec 2026
+
+- Joins whichever saved Wi-Fi network is in range
+
 ## Nimbus 1.3.1 - 25 Dec 2026
 
 - Wi-Fi: joins your home network again after using another one
