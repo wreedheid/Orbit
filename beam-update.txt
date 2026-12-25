@@ -1,6 +1,6 @@
 format=1
-version=1.4
-file=beam-1.4.zip
-size=1377473
-sha256=a7e45c4e9511e42018bc47467c175b3081a064ec13edf022830dda00a1417b98
-notes=Album player with back and next, track list, volume screen, new icon
+version=1.4.1
+file=beam-1.4.1.zip
+size=1376874
+sha256=736b412877b7dd8a498d2e9ab5eefdf47c81b6599038c1458c258d417b8b42d7
+notes=New icon colours
