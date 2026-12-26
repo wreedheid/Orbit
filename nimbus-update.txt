@@ -1,6 +1,6 @@
 format=1
-version=1.8
-file=nimbus-1.8.zip
-size=2141377
-sha256=0e46207efea46112169794593ce4452eacdf4d401865c282d3862da034d0d2a7
-notes=The weather now moves behind the first screen; Works without Wi-Fi from the last saved data; A label says connecting or no Wi-Fi
+version=1.8.1
+file=nimbus-1.8.1.zip
+size=2141611
+sha256=4d09d6768530d2b0392d2c0726ea2e94a06596d52b7c7a1fac723f94021f7aa5
+notes=Smoother moving weather: 30 frames a second, also on battery
