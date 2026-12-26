@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.7 - 26 Dec 2026
+
+- The first screen now counts ahead: +30, +60, +90 minutes.
+- The radar page is gone, and no key is needed.
+- KNMI's weather model in the Netherlands, MET Norway as back-up.
+
 ## Orbit 7.10.1 - 26 Dec 2026
 
 - Updates: Beam shows its current icon and description.

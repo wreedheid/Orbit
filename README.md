@@ -43,18 +43,19 @@ The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are
 
 ## Nimbus
 
-Nimbus is a separate, small weather app: rain for the next 2 hours, a 12 hour and 5 day view, rain radar for
-the Netherlands and official warnings in Europe, plus pages for sun strength, sun and moon, and tonight's
-sky for stargazing. When KNMI gives no radar picture, the map shows the forecast. It is new.
+Nimbus is a separate, small weather app: rain for the next 2 hours, a 12 hour and 5 day view and official
+warnings in Europe, plus pages for sun strength, sun and moon, and tonight's sky for stargazing. The forecast
+comes from Open-Meteo worldwide (KNMI's weather model in and around the Netherlands), with MET Norway as
+back-up. No account or key is needed. It is new.
 
 - From Orbit: Settings > Updates > **Install Nimbus**. Then open the File browser, go to
   `apps/nimbus` and tap `app.json` once.
-- By hand: [download Nimbus 1.6](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.6.zip), copy
+- By hand: [download Nimbus 1.7](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.7.zip), copy
   `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
-[Open-Meteo](https://open-meteo.com), asks KNMI for radar pictures and MeteoAlarm for warnings, and sends the
-names you search for to Open-Meteo. If you say yes to **Near you** (off until then), it also sends the addresses
+[Open-Meteo](https://open-meteo.com), sends it to [MET Norway](https://api.met.no) when Open-Meteo does not answer, asks MeteoAlarm for
+warnings, and sends the names you search for to Open-Meteo. If you say yes to **Near you** (off until then), it also sends the addresses
 of nearby Wi-Fi routers, their signal strength, and your internet address to [beaconDB](https://beacondb.net) to estimate where you are;
 the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
 before relying on them.
