@@ -1,6 +1,6 @@
 format=1
-version=1.9
-file=nimbus-1.9.zip
-size=2143529
-sha256=8537baa32f3343d74ec933ecbea34a1fbc215c1aceac7ac16203424ba64afd23
-notes=A fixed NOW mark on the first screen; Sun and moon over a horizon; Stars: a clear yes or no
+version=1.9.1
+file=nimbus-1.9.1.zip
+size=2143854
+sha256=7758fa7a5f6550875860d751159a3ea682bbffe7a4ae4483d17e92e0135ed3a6
+notes=Golden hour is back on Sun and moon
