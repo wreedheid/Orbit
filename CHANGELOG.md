@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.13 - 26 Dec 2026
+
+- New icon. With intro and outro off, Beam now fades in and out. Brightness screen text no longer overlaps.
+
 ## Orbit 7.23 - 26 Dec 2026
 
 - New: Settings > Screen > Look > Exit animation. Off closes Orbit at once, without the animation
