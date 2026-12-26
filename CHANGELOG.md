@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.14 - 26 Dec 2026
+
+- Softer, slower fades with intro and outro off. The pie menu stays visible while Beam fades out.
+
 ## Orbit 7.24 - 26 Dec 2026
 
 - With the startup or exit animation off, the screen now fades in from black and out to black.
