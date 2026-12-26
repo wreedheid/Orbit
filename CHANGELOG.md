@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.10.2 - 26 Dec 2026
+
+- Brightness screen: the back button sits a bit lower.
+
 ## Beam 1.11 - 26 Dec 2026
 
 - The back button on the Brightness and volume screens sits a bit lower.
