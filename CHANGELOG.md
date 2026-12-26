@@ -1,5 +1,12 @@
 # Changelog
 
+## Orbit 7.13.1 - 26 Dec 2026
+
+- Album magazine: fetched ahead when an album starts playing (Online covers on,
+  Wi-Fi up), so it is usually ready when you open it.
+- It fetches story, artist and back cover side by side, without extra pauses,
+  and asks again when a site is busy.
+
 ## Orbit 7.13 - 26 Dec 2026
 
 - A-Z on Artists is now a dial along the bottom. An "orbit track" is the other
