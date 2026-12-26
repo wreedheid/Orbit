@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.18 - 26 Dec 2026
+
+- Now Playing: an aurora mist drifts round the rim in your accent colour, the
+  buttons are dark glass and play has a soft glow. The mist holds still when
+  paused or on Battery saver, and stops if the audio stutters.
+
 ## Orbit 7.17 - 26 Dec 2026
 
 - Brightness ring: a sun above the number turns Follow the sun on or off.
