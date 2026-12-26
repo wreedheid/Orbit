@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.11.1 - 26 Dec 2026
+
+- With intro and outro off, the app now fades in and fades out to black.
+
 ## Beam 1.13 - 26 Dec 2026
 
 - New icon. With intro and outro off, Beam now fades in and out. Brightness screen text no longer overlaps.
