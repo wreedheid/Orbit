@@ -1,6 +1,6 @@
 format=1
-version=7.21
-file=orbit-7.21.zip
-size=3463394
-sha256=9ea2595b4aab9c9a06a553e8ceb7dfb89d678a912d5178c8016adad5d8d13142
-notes=Drag and drop menu editor on the setup page, 30 fps mist, smoother unlock, disc.local certificate. Stars in the air is on by default, with a note and off switch.
+version=7.22
+file=orbit-7.22.zip
+size=3470413
+sha256=c044691b2993836c1ace53ac95b052b89b89c93fdb2488a7ecbf5f582b5ebda9
+notes=Menu editor: every change now applies. Renames, hold menus, album and EQ pies, hidden setting choices, entries inside Home items and the top buttons.
