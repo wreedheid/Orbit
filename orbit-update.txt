@@ -1,6 +1,6 @@
 format=1
-version=7.20
-file=orbit-7.20.zip
-size=3435973
-sha256=e87f351be7855f2382dc97287ca8f3d043e16b3f915ed882013ac9ef23c6c52f
-notes=White accent: a whiter mist. The pie menu now glows in the colours of the mist, for every accent.
+version=7.21
+file=orbit-7.21.zip
+size=3463394
+sha256=9ea2595b4aab9c9a06a553e8ceb7dfb89d678a912d5178c8016adad5d8d13142
+notes=Drag and drop menu editor on the setup page, 30 fps mist, smoother unlock, disc.local certificate. Stars in the air is on by default, with a note and off switch.
