@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.11.3 - 26 Dec 2026
+
+- Fade in now takes as long as fade out.
+
 ## Beam 1.15 - 26 Dec 2026
 
 - The fade in now takes as long as the fade out, with a fix aimed at the white flash when Beam starts.
