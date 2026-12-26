@@ -1,6 +1,6 @@
 format=1
-version=7.24
-file=orbit-7.24.zip
-size=3471445
-sha256=446cba505b75056dc9159294dbe3ce17822977537323bd338e190569ef2dcc99
-notes=Soft fade from and to black when the startup or exit animation is off. Clearer round buttons on Now Playing, no outline round the play pill.
+version=7.25
+file=orbit-7.25.zip
+size=3474306
+sha256=d1559cae9be099bd7572d881ed7ad4f4726c6782e91732b969e6892f29fd6d93
+notes=Slower fades when the startup or exit animation is off; the fade in no longer jumps in, and the pie menu stays on screen while fading out. New Beam icon on the install page.
