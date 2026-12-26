@@ -2,7 +2,7 @@
 
 ## Beam 1.10 - 26 Dec 2026
 
-- Wakes sleeping KEF speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
+- Wakes sleeping speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
 
 ## Nimbus 1.10.1 - 26 Dec 2026
 
