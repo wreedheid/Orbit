@@ -1,6 +1,6 @@
 format=1
-version=1.7
-file=nimbus-1.7.zip
-size=2130778
-sha256=abdedab0c2d5912a0706cf3ccda7e4268f4c78d701808b0398aa1f72d1910963
-notes=The first screen now counts ahead: +30, +60, +90 min; The radar page is gone and no key is needed; KNMI's model in the Netherlands, MET Norway as back-up
+version=1.8
+file=nimbus-1.8.zip
+size=2141377
+sha256=0e46207efea46112169794593ce4452eacdf4d401865c282d3862da034d0d2a7
+notes=The weather now moves behind the first screen; Works without Wi-Fi from the last saved data; A label says connecting or no Wi-Fi
