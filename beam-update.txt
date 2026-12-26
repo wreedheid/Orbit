@@ -1,6 +1,6 @@
 format=1
-version=1.6
-file=beam-1.6.zip
-size=1414812
-sha256=67741646d2d9de484b0710decbd0e2e8bb538533cb6999f16d6aa83de6f83c84
-notes=Brightness in the swipe-down menu. Battery percentage from the DISC fuel gauge. Smoother rings.
+version=1.7
+file=beam-1.7.zip
+size=1415911
+sha256=b73608cbfe493eb18dc2411d63c731261376a96f3e0018ab38635207024827cd
+notes=Back and forward buttons in the album view, as in Orbit.
