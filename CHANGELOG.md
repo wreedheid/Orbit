@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.10 - 26 Dec 2026
+
+- Air quality and snow.
+- New 12 hour screen, clearer Stars and status colours.
+- Moving sun rays, stars and UV.
+
 ## Orbit 7.14 - 26 Dec 2026
 
 - New charging screen: a glowing ring fills to the battery level. While
