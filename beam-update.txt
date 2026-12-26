@@ -1,6 +1,6 @@
 format=1
-version=1.10
-file=beam-1.10.zip
-size=1423525
-sha256=9053d04c90130ebd4b71a9285a30d4967af803b49d55856864865f62d1ef4f09
-notes=Wakes sleeping speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
+version=1.11
+file=beam-1.11.zip
+size=1423516
+sha256=36cddd89ca9f927f9b25cf612ca253ef3f34d9a185cf3c518f304cf83a230e60
+notes=The back button on the Brightness and volume screens sits a bit lower.
