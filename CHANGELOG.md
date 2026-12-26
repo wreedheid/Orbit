@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.6 - 26 Dec 2026
+
+- The day page is now the next 12 hours on a clock face.
+- Radar shows the forecast when KNMI gives no picture.
+
 ## Nimbus 1.5 - 26 Dec 2026
 
 - 5 days is now its own page: swipe to it.
