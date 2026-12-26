@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.12.1 - 26 Dec 2026
+
+- Now Playing: the cover, its glow and the buttons sit a little lower.
+
 ## Orbit 7.12 - 26 Dec 2026
 
 - Now Playing: shuffle and repeat are round buttons left of the cover, favourite and list right of it.
