@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.25 - 26 Dec 2026
+
+- Fades (with the startup or exit animation off) are slower. The fade in no longer jumps in.
+- On exit or power off from the pie menu, the menu stays on screen and fades with everything else.
+- New Beam icon on the install page.
+
 ## Nimbus 1.11.2 - 26 Dec 2026
 
 - Slower fade out with the menu in view.
