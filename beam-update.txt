@@ -1,6 +1,6 @@
 format=1
-version=1.7
-file=beam-1.7.zip
-size=1415911
-sha256=b73608cbfe493eb18dc2411d63c731261376a96f3e0018ab38635207024827cd
-notes=Back and forward buttons in the album view, as in Orbit.
+version=1.8
+file=beam-1.8.zip
+size=1420819
+sha256=c6ddd884b72a5e08f5d2c3b78a2f0b8d2b77cea6dbdd6d1ef082cd88c2177fe1
+notes=Moving aurora mist in the background. New glass Connect button with an aurora rim.
