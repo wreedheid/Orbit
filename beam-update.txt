@@ -1,6 +1,6 @@
 format=1
-version=1.14
-file=beam-1.14.zip
-size=1431554
-sha256=0cf02071819c9db1cfb80d1fcfdee18172765ba46ce1389f8b4231df925102f1
-notes=Softer, slower fades with intro and outro off. The pie menu stays visible while Beam fades out.
+version=1.15
+file=beam-1.15.zip
+size=1431634
+sha256=59bc708a9a2f8d22e69b7a2db0c99490b0230a8cac492e41d1ceac0eae8d56bc
+notes=The fade in now takes as long as the fade out, with a fix aimed at the white flash when Beam starts.
