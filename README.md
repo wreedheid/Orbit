@@ -36,7 +36,7 @@ Beam is a separate, small app that shows your albums and plays them on a UPnP, C
 
 - From Orbit: Settings > Updates > **Install Beam**. Then open the File browser, go to
   `apps/beam` and tap `app.json` once.
-- By hand: [download Beam 1.6](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.6.zip), copy
+- By hand: [download Beam 1.7](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.7.zip), copy
   `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are inside the download.

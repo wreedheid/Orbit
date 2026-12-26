@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.7 - 26 Dec 2026
+
+- Back and forward buttons in the album view, as in Orbit.
+
 ## Nimbus 1.8.1 - 26 Dec 2026
 
 - Smoother moving weather: 30 frames a second, also on battery.
