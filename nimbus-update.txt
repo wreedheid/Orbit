@@ -1,6 +1,6 @@
 format=1
-version=1.11.2
-file=nimbus-1.11.2.zip
-size=2157081
-sha256=47c9dd4d9d6474a227a0b8dfee4cc936907a012ed88faa8ef5b64bfd9cbc1e0b
-notes=Slower fade out with the menu in view; a real fade in instead of a pop
+version=1.11.3
+file=nimbus-1.11.3.zip
+size=2157196
+sha256=98f3a4d00d006c4c7ce82fe0f374a472a5acbd0f0bb22a77f158a10ead1411ba
+notes=Fade in now takes as long as fade out
