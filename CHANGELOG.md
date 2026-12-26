@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.15 - 26 Dec 2026
+
+- The fade in now takes as long as the fade out, with a fix aimed at the white flash when Beam starts.
+
 ## Orbit 7.25 - 26 Dec 2026
 
 - Fades (with the startup or exit animation off) are slower. The fade in no longer jumps in.
