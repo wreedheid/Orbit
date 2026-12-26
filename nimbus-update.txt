@@ -1,6 +1,6 @@
 format=1
-version=1.11
-file=nimbus-1.11.zip
-size=2156331
-sha256=ea5950fdaa102963670074bc855073a3daca634539c4bd34b5cf495efe143976
-notes=New switch on the Brightness screen: intro and outro on or off
+version=1.11.1
+file=nimbus-1.11.1.zip
+size=2156767
+sha256=aa49916e756828396b43eb4d9bbd93d3467da5345ccb463929747fc89ff8dad2
+notes=With intro and outro off, the app now fades in and fades out to black
