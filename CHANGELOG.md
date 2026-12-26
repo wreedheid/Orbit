@@ -3,7 +3,7 @@
 ## Nimbus 1.11.2 - 26 Dec 2026
 
 - Slower fade out with the menu in view.
-- a real fade in instead of a pop.
+- A real fade in instead of a pop.
 
 ## Beam 1.14 - 26 Dec 2026
 
