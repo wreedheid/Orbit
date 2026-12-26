@@ -1,6 +1,6 @@
 format=1
-version=1.8.1
-file=nimbus-1.8.1.zip
-size=2141611
-sha256=4d09d6768530d2b0392d2c0726ea2e94a06596d52b7c7a1fac723f94021f7aa5
-notes=Smoother moving weather: 30 frames a second, also on battery
+version=1.9
+file=nimbus-1.9.zip
+size=2143529
+sha256=8537baa32f3343d74ec933ecbea34a1fbc215c1aceac7ac16203424ba64afd23
+notes=A fixed NOW mark on the first screen; Sun and moon over a horizon; Stars: a clear yes or no
