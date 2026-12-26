@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.9.1 - 26 Dec 2026
+
+- Golden hour is back on Sun and moon.
+
 ## Nimbus 1.9 - 26 Dec 2026
 
 - A fixed NOW mark on the first screen.
