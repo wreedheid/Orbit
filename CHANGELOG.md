@@ -1,5 +1,15 @@
 # Changelog
 
+## Orbit 7.21 - 26 Dec 2026
+
+- Setup page: a new drag and drop menu editor (Menus). Move, hide, show and rename, arrange the pies,
+  and download your layout. The logs zip includes it.
+- Fixed: saving menus from the setup page could drop the Screen section of Settings.
+- Stars in the air is now on by default. A one-time note says so and has the off switch.
+- The mist on Now Playing moves at up to 30 pictures a second (was 20), on battery too.
+- Smoother unlock animation when a computer connects.
+- The setup page certificate now covers disc.local.
+
 ## Orbit 7.20 - 26 Dec 2026
 
 - White accent: the mist is whiter.
