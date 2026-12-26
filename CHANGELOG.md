@@ -1,5 +1,10 @@
 # Changelog
 
+## Beam 1.8 - 26 Dec 2026
+
+- Moving aurora mist in the background.
+- New glass Connect button with an aurora rim.
+
 ## Beam 1.7 - 26 Dec 2026
 
 - Back and forward buttons in the album view, as in Orbit.
