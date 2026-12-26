@@ -3,4 +3,4 @@ version=1.10
 file=beam-1.10.zip
 size=1423525
 sha256=9053d04c90130ebd4b71a9285a30d4967af803b49d55856864865f62d1ef4f09
-notes=Wakes sleeping KEF speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
+notes=Wakes sleeping speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
