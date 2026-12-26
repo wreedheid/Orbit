@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.23 - 26 Dec 2026
+
+- New: Settings > Screen > Look > Exit animation. Off closes Orbit at once, without the animation
+  or the exit tune. The startup animation could already be switched off there.
+
 ## Nimbus 1.11 - 26 Dec 2026
 
 - New switch on the Brightness screen: intro and outro on or off.
