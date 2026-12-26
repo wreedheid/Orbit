@@ -1,6 +1,6 @@
 format=1
-version=1.13
-file=beam-1.13.zip
-size=1431427
-sha256=b90d1e4ecc4ce0c2860fbe185910613409af01f545aac00b7228361de67d3165
-notes=New icon. With intro and outro off, Beam now fades in and out. Brightness screen text no longer overlaps.
+version=1.14
+file=beam-1.14.zip
+size=1431554
+sha256=0cf02071819c9db1cfb80d1fcfdee18172765ba46ce1389f8b4231df925102f1
+notes=Softer, slower fades with intro and outro off. The pie menu stays visible while Beam fades out.
