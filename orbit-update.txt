@@ -1,6 +1,6 @@
 format=1
-version=7.12
-file=orbit-7.12.zip
-size=3414093
-sha256=23a23b53148acb499c2715293dda527b82ab568ae9babdcd03c635148477919f
-notes=Now Playing: shuffle, repeat, favourite and list are now round buttons beside the cover, glowing when on
+version=7.12.1
+file=orbit-7.12.1.zip
+size=3414127
+sha256=0e8fe334b6c47d1a11415508c2324313ce8a68c7cbd48b28aa4c465c0381bc77
+notes=Now Playing: cover, glow and buttons sit a few pixels lower
