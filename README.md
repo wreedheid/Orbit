@@ -44,8 +44,8 @@ The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are
 ## Nimbus
 
 Nimbus is a separate, small weather app: rain for the next 2 hours, a 12 hour and 5 day view, rain radar for
-the Netherlands and official warnings in Europe, plus pages for sun strength, sun and moon, and tonight's When KNMI gives no radar picture, the map shows the forecast.
-sky for stargazing. It is new.
+the Netherlands and official warnings in Europe, plus pages for sun strength, sun and moon, and tonight's
+sky for stargazing. When KNMI gives no radar picture, the map shows the forecast. It is new.
 
 - From Orbit: Settings > Updates > **Install Nimbus**. Then open the File browser, go to
   `apps/nimbus` and tap `app.json` once.
