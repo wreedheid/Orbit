@@ -1,6 +1,6 @@
 format=1
-version=1.10.2
-file=nimbus-1.10.2.zip
-size=2155879
-sha256=1cab4da7c2ea80eb713914155ff03f326c1cd2e64b464ec2d99b15cb4113bb07
-notes=Brightness screen: the back button sits a bit lower
+version=1.11
+file=nimbus-1.11.zip
+size=2156331
+sha256=ea5950fdaa102963670074bc855073a3daca634539c4bd34b5cf495efe143976
+notes=New switch on the Brightness screen: intro and outro on or off
