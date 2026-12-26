@@ -1,6 +1,6 @@
 format=1
-version=7.23
-file=orbit-7.23.zip
-size=3470892
-sha256=5f10645c986dedf60cce5ffb6d6773af194784710c05497b57e7511f529bf2f1
-notes=New: Settings, Screen, Look, Exit animation. Off closes Orbit at once, without the animation or exit tune.
+version=7.24
+file=orbit-7.24.zip
+size=3471445
+sha256=446cba505b75056dc9159294dbe3ce17822977537323bd338e190569ef2dcc99
+notes=Soft fade from and to black when the startup or exit animation is off. Clearer round buttons on Now Playing, no outline round the play pill.
