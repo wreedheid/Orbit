@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.11 - 26 Dec 2026
+
+- New switch on the Brightness screen: intro and outro on or off.
+
 ## Beam 1.12 - 26 Dec 2026
 
 - Intro and outro can be switched off, on the Brightness screen.
