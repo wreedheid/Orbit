@@ -49,7 +49,7 @@ sky for stargazing. It is new.
 
 - From Orbit: Settings > Updates > **Install Nimbus**. Then open the File browser, go to
   `apps/nimbus` and tap `app.json` once.
-- By hand: [download Nimbus 1.4](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.4.zip), copy
+- By hand: [download Nimbus 1.5](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.5.zip), copy
   `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to

@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.5 - 26 Dec 2026
+
+- 5 days is now its own page: swipe to it.
+- Swipe up jumps straight there.
+
 ## Nimbus 1.4 - 25 Dec 2026
 
 - Same swipe-down menu as Orbit, with a Brightness screen.
