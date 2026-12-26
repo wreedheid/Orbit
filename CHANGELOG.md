@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.24 - 26 Dec 2026
+
+- With the startup or exit animation off, the screen now fades in from black and out to black.
+- Now Playing: the four round buttons have thicker, clearer rings; the play pill lost its outline.
+
 ## Nimbus 1.11.1 - 26 Dec 2026
 
 - With intro and outro off, the app now fades in and fades out to black.
