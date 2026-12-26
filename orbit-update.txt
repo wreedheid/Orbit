@@ -1,6 +1,6 @@
 format=1
-version=7.11
-file=orbit-7.11.zip
-size=3406754
-sha256=3d08238327fa31c65b1514279793a4f5a577e47140e06c7b18f101179134e9ef
-notes=Orbit 7.11: Services, see which online service is up or down (Settings > Updates)
+version=7.11.1
+file=orbit-7.11.1.zip
+size=3410013
+sha256=3b45fc6dcfab9c522b50e23852ac98990ea7d532c83bd16ecb532ec9ba0e1d3e
+notes=Update all: Orbit, Beam and Nimbus in one go; magazine: swipe past an empty back cover; story and artist load first
