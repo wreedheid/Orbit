@@ -1,6 +1,6 @@
 format=1
-version=1.12
-file=beam-1.12.zip
-size=1423765
-sha256=c57e45c18613593118f00beb6a44c31486ca97cdd1ac6ad4664ae61522b2fb1c
-notes=Intro and outro can be switched off, on the Brightness screen.
+version=1.13
+file=beam-1.13.zip
+size=1431427
+sha256=b90d1e4ecc4ce0c2860fbe185910613409af01f545aac00b7228361de67d3165
+notes=New icon. With intro and outro off, Beam now fades in and out. Brightness screen text no longer overlaps.
