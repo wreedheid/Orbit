@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.18](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.18.zip)**
+**[Download Orbit 7.19](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.19.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -138,6 +138,9 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   everything on your card. It can all be switched off in Settings > Music & news.
 - **Follow the sun** (10 % brightness at night, 100 % at midday) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
+- **Stars in the air** (off until you join, in Settings > System > About Orbit): once a week the DISC fetches a
+  tiny file from GitHub so that it is counted, and reads the total back. No name or ID is sent; GitHub sees your
+  public IP address.
 
 ## Good to know
 

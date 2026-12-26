@@ -1,5 +1,15 @@
 # Changelog
 
+## Orbit 7.19 - 26 Dec 2026
+
+- Desk clock: while charging, after a minute untouched, a clock with the mist
+round the rim. Tap to close. Dim from 22:00 to 07:00. Settings > Screen >
+Brightness > Desk clock switches it off.
+- Stars in the air (Settings > System > About Orbit): join, and once a week
+your DISC fetches a tiny file from GitHub to be counted. No name, no ID.
+- The mist on Now Playing has a colour set of its own for every accent, and
+keeps drifting when paused.
+
 ## Orbit 7.18 - 26 Dec 2026
 
 - Now Playing: an aurora mist drifts round the rim in your accent colour, the
