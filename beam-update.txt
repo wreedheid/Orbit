@@ -1,6 +1,6 @@
 format=1
-version=1.11
-file=beam-1.11.zip
-size=1423516
-sha256=36cddd89ca9f927f9b25cf612ca253ef3f34d9a185cf3c518f304cf83a230e60
-notes=The back button on the Brightness and volume screens sits a bit lower.
+version=1.12
+file=beam-1.12.zip
+size=1423765
+sha256=c57e45c18613593118f00beb6a44c31486ca97cdd1ac6ad4664ae61522b2fb1c
+notes=Intro and outro can be switched off, on the Brightness screen.
