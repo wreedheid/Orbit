@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.8 - 26 Dec 2026
+
+- The weather now moves behind the first screen.
+- Works without Wi-Fi from the last saved data.
+- A label says connecting or no Wi-Fi.
+
 ## Orbit 7.11 - 26 Dec 2026
 
 - Settings > Updates > Services: the online services Orbit uses, each with a green, orange (was down in
