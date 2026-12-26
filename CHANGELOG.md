@@ -1,5 +1,12 @@
 # Changelog
 
+## Orbit 7.22 - 26 Dec 2026
+
+- Menu editor: every change now applies on the DISC. Renames, hold menus, entries inside Home items,
+  the album and EQ pies, hiding setting choices, and the three buttons on top of Settings.
+- The editor no longer offers moves that cannot work. Entries that are the screen itself stay put.
+- A layout saved with 7.21 keeps its names, order and hidden entries.
+
 ## Orbit 7.21 - 26 Dec 2026
 
 - Setup page: a new drag and drop menu editor (Menus). Move, hide, show and rename, arrange the pies,
