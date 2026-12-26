@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.8.1 - 26 Dec 2026
+
+- Smoother moving weather: 30 frames a second, also on battery.
+
 ## Nimbus 1.8 - 26 Dec 2026
 
 - The weather now moves behind the first screen.
