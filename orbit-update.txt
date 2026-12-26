@@ -1,6 +1,6 @@
 format=1
-version=7.13.1
-file=orbit-7.13.1.zip
-size=3421407
-sha256=c33242b742f9b825beaa07110cb619cae080d940c59a0c57bec053f871510157
-notes=Faster album magazine: fetched when an album starts playing, story, artist and back cover side by side, asks again when a site is busy.
+version=7.14
+file=orbit-7.14.zip
+size=3418518
+sha256=b60ad72797566f51ad89efe17250597c074d6950060c96c5aa563d337f87e350
+notes=New charging screen and mark. Magazine with round buttons, quicker texts, fact cards, and the whole library fetched while charging.
