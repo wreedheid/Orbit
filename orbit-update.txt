@@ -1,6 +1,6 @@
 format=1
-version=7.15
-file=orbit-7.15.zip
-size=3417810
-sha256=cc881ae0e8a9311bc1453154935892dac39b855b10a4de4c2b9c374a0aed098f
-notes=A-Z on Artists: a disc follows your finger and the letter floats large above your thumb. Orbit track style unchanged.
+version=7.16
+file=orbit-7.16.zip
+size=3419452
+sha256=e4a9907bffd520621d22beb227f9d499f2e4397d5e741745acef22b72f1bb022
+notes=Brightness in the Now Playing pie, instead of Favorite (the heart stays). The charging screen only shows when you plug in.
