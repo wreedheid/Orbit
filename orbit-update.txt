@@ -1,6 +1,6 @@
 format=1
-version=7.17
-file=orbit-7.17.zip
-size=3420664
-sha256=a9d238c86167a84b7dd34b2e6e38a063b060fd8c4229afc07beb6e04bd01e3bd
-notes=A sun on the Brightness ring turns Follow the sun on or off.
+version=7.18
+file=orbit-7.18.zip
+size=3424917
+sha256=a3c291130b6aee4f7a99d0bf5e4d64eed0a90181389147246425d4705736beb6
+notes=Now Playing: an aurora drifts round the rim in your accent colour, with glass buttons and a glow round play.
