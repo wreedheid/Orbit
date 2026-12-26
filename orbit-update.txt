@@ -1,6 +1,6 @@
 format=1
-version=7.10
-file=orbit-7.10.zip
-size=3401544
-sha256=f43557a5065dfedccb1282a9410a27fb20461cbb79107816e8a3d4a55922968f
-notes=Updates on the first Settings page; hold an album for the Magazine; battery read from the DISC's own gauge; smoother comet
+version=7.10.1
+file=orbit-7.10.1.zip
+size=3401787
+sha256=fbd27c71b9a7f4adf070d647018f7ce992b3ba52412a2bd4b9d933490e481714
+notes=Updates page shows Beam's current icon and description
