@@ -1,6 +1,6 @@
 format=1
-version=7.10.1
-file=orbit-7.10.1.zip
-size=3401787
-sha256=fbd27c71b9a7f4adf070d647018f7ce992b3ba52412a2bd4b9d933490e481714
-notes=Updates page shows Beam's current icon and description
+version=7.11
+file=orbit-7.11.zip
+size=3406754
+sha256=3d08238327fa31c65b1514279793a4f5a577e47140e06c7b18f101179134e9ef
+notes=Orbit 7.11: Services, see which online service is up or down (Settings > Updates)
