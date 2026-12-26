@@ -1,6 +1,6 @@
 format=1
-version=7.12.1
-file=orbit-7.12.1.zip
-size=3414127
-sha256=0e8fe334b6c47d1a11415508c2324313ce8a68c7cbd48b28aa4c465c0381bc77
-notes=Now Playing: cover, glow and buttons sit a few pixels lower
+version=7.13
+file=orbit-7.13.zip
+size=3419735
+sha256=80345cd2db5e8caf5ebfbd71473aa229c056e52a7cb9794932939c2a92aefa12
+notes=A-Z dial on Artists (or orbit track). New web setup and Storage screens. A brightness you pick now stays. Now Playing lined up better.
