@@ -1,6 +1,6 @@
 format=1
-version=7.16
-file=orbit-7.16.zip
-size=3419452
-sha256=e4a9907bffd520621d22beb227f9d499f2e4397d5e741745acef22b72f1bb022
-notes=Brightness in the Now Playing pie, instead of Favorite (the heart stays). The charging screen only shows when you plug in.
+version=7.17
+file=orbit-7.17.zip
+size=3420664
+sha256=a9d238c86167a84b7dd34b2e6e38a063b060fd8c4229afc07beb6e04bd01e3bd
+notes=A sun on the Brightness ring turns Follow the sun on or off.
