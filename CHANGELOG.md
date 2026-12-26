@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.17 - 26 Dec 2026
+
+- Brightness ring: a sun above the number turns Follow the sun on or off.
+  While it is on you see the brightness in use; minus or plus switches it off
+  and steps from there.
+
 ## Orbit 7.16 - 26 Dec 2026
 
 - Now Playing pie: Brightness takes Favorite's place and opens a brightness

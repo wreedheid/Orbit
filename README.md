@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.16](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.16.zip)**
+**[Download Orbit 7.17](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.17.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
