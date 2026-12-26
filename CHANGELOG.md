@@ -1,5 +1,14 @@
 # Changelog
 
+## Orbit 7.13 - 26 Dec 2026
+
+- A-Z on Artists is now a dial along the bottom. An "orbit track" is the other
+  choice (Settings > Library, or the web page).
+- Web setup: new waiting and connected screens, with a Close button.
+- USB storage: new screens. Titles no longer run into the text below them.
+- Choosing a brightness yourself now turns "Follow the sun" off, so it stays.
+- Now Playing: title, artist and side buttons are lined up better.
+
 ## Orbit 7.12.1 - 26 Dec 2026
 
 - Now Playing: the cover, its glow and the buttons sit a little lower.
