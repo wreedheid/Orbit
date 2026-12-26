@@ -1,6 +1,6 @@
 format=1
-version=7.19
-file=orbit-7.19.zip
-size=3435563
-sha256=cd8716e2ab0c3fb46b07ad316f9cacfd194c2b895d82342c8eb3cb6258d799a8
-notes=Desk clock while charging (tap to close). Stars in the air in About Orbit, opt-in. A mist colour set for every accent, and the mist keeps moving when paused.
+version=7.20
+file=orbit-7.20.zip
+size=3435973
+sha256=e87f351be7855f2382dc97287ca8f3d043e16b3f915ed882013ac9ef23c6c52f
+notes=White accent: a whiter mist. The pie menu now glows in the colours of the mist, for every accent.
