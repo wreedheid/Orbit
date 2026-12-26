@@ -1,6 +1,6 @@
 format=1
-version=1.10.1
-file=nimbus-1.10.1.zip
-size=2155772
-sha256=011b2222cc391b7291449a8868c21f2c6723fce8c5ab5d540b962b3d9fb10f78
-notes=Brightness now changes the screen; Places says Snow when it snows
+version=1.10.2
+file=nimbus-1.10.2.zip
+size=2155879
+sha256=1cab4da7c2ea80eb713914155ff03f326c1cd2e64b464ec2d99b15cb4113bb07
+notes=Brightness screen: the back button sits a bit lower
