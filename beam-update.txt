@@ -1,6 +1,6 @@
 format=1
-version=1.8
-file=beam-1.8.zip
-size=1420819
-sha256=c6ddd884b72a5e08f5d2c3b78a2f0b8d2b77cea6dbdd6d1ef082cd88c2177fe1
-notes=Moving aurora mist in the background. New glass Connect button with an aurora rim.
+version=1.9
+file=beam-1.9.zip
+size=1420472
+sha256=21c078a8f3f69177b7223b27a15be035b696f827200a1722f49e5cc26463bac1
+notes=The aurora keeps moving while you scroll. Softer glow round Connect.
