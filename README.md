@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.11](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.11.zip)**
+**[Download Orbit 7.11.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.11.1.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -103,6 +103,7 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 - Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
   and then every hour. It does not switch Wi-Fi on by itself.
 - To check by hand: Settings > Updates > Check for updates.
+- Settings > Updates > **Update all** updates the installed apps (Beam, Nimbus) and then Orbit in one go.
 - Settings > Updates > **Services** shows which online services Orbit uses are up or down. Opening that page
   contacts each of them once, so each sees your public IP address.
 - Nothing is installed until you press **Install**. The battery must be at 30 % or more.

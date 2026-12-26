@@ -1,5 +1,12 @@
 # Changelog
 
+## Orbit 7.11.1 - 26 Dec 2026
+
+- Settings > Updates > Update all: updates the installed apps (Beam, Nimbus) and then Orbit in one go.
+- Album magazine: a swipe that starts on the empty back cover turns the page.
+- The story and artist pages load before the back cover.
+- It says so when the back cover could not be fetched.
+
 ## Beam 1.8 - 26 Dec 2026
 
 - Moving aurora mist in the background.
