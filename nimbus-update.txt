@@ -1,6 +1,6 @@
 format=1
-version=1.5
-file=nimbus-1.5.zip
-size=2159002
-sha256=184dabab26c87401b6ed3cd2a3d8cb019677fc7c20e3c839f0be8a26c2ca2d84
-notes=5 days is now its own page: swipe to it; Swipe up jumps straight there
+version=1.6
+file=nimbus-1.6.zip
+size=2161942
+sha256=6397863d09de252fce4ddb2b81f457c67509be58a07ba10b21c2855e28165150
+notes=The day page is now the next 12 hours on a clock face; Radar shows the forecast when KNMI gives no picture
