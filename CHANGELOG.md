@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.10.1 - 26 Dec 2026
+
+- Brightness now changes the screen.
+- Places says Snow when it snows.
+
 ## Orbit 7.15 - 26 Dec 2026
 
 - A-Z on Artists (Dial style): A sits at the left and # at the right. A disc
