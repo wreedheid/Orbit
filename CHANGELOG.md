@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.26 - 26 Dec 2026
+
+- The fade in now takes as long as the fade out.
+
 ## Nimbus 1.11.3 - 26 Dec 2026
 
 - Fade in now takes as long as fade out.
