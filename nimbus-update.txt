@@ -1,6 +1,6 @@
 format=1
-version=1.4
-file=nimbus-1.4.zip
-size=2159013
-sha256=c5c77e57b52821ead67b147e4f2516dcef094aa2461e38220bea5f857a4462f4
-notes=Same swipe-down menu as Orbit, with a Brightness screen; Battery level now as the DISC shows it; Smoother comet and rings
+version=1.5
+file=nimbus-1.5.zip
+size=2159002
+sha256=184dabab26c87401b6ed3cd2a3d8cb019677fc7c20e3c839f0be8a26c2ca2d84
+notes=5 days is now its own page: swipe to it; Swipe up jumps straight there
