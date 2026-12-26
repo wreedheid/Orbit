@@ -1,6 +1,6 @@
 format=1
-version=7.14
-file=orbit-7.14.zip
-size=3418518
-sha256=b60ad72797566f51ad89efe17250597c074d6950060c96c5aa563d337f87e350
-notes=New charging screen and mark. Magazine with round buttons, quicker texts, fact cards, and the whole library fetched while charging.
+version=7.15
+file=orbit-7.15.zip
+size=3417810
+sha256=cc881ae0e8a9311bc1453154935892dac39b855b10a4de4c2b9c374a0aed098f
+notes=A-Z on Artists: a disc follows your finger and the letter floats large above your thumb. Orbit track style unchanged.
