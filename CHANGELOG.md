@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.12 - 26 Dec 2026
+
+- Intro and outro can be switched off, on the Brightness screen.
+
 ## Orbit 7.22 - 26 Dec 2026
 
 - Menu editor: every change now applies on the DISC. Renames, hold menus, entries inside Home items,
