@@ -1,6 +1,6 @@
 format=1
-version=1.10
-file=nimbus-1.10.zip
-size=2155250
-sha256=b8fc29770b096279751c5e3af6b5758dc136c41b636d26bf64ac60d4fa21517f
-notes=Air quality and snow; New 12 hour screen, clearer Stars and status colours; Moving sun rays, stars and UV
+version=1.10.1
+file=nimbus-1.10.1.zip
+size=2155772
+sha256=011b2222cc391b7291449a8868c21f2c6723fce8c5ab5d540b962b3d9fb10f78
+notes=Brightness now changes the screen; Places says Snow when it snows
