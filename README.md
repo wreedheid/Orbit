@@ -133,7 +133,8 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
 
 - **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
   name to MusicBrainz and the Cover Art Archive. The album magazine also gets the back cover, label and
-  date there, and gets its story and artist texts from Wikipedia. It can be switched off in Settings > Music & news.
+  date there, and gets its story and artist texts from Wikipedia. From 7.13.1 this is fetched ahead when an album
+  starts playing. It can be switched off in Settings > Music & news.
 - **Follow the sun** (10 % brightness at night, 100 % at midday) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 
