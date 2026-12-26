@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.10.1 - 26 Dec 2026
+
+- Updates: Beam shows its current icon and description.
+
 ## Nimbus 1.6 - 26 Dec 2026
 
 - The day page is now the next 12 hours on a clock face.
