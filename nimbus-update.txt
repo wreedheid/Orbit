@@ -1,6 +1,6 @@
 format=1
-version=1.6
-file=nimbus-1.6.zip
-size=2161942
-sha256=6397863d09de252fce4ddb2b81f457c67509be58a07ba10b21c2855e28165150
-notes=The day page is now the next 12 hours on a clock face; Radar shows the forecast when KNMI gives no picture
+version=1.7
+file=nimbus-1.7.zip
+size=2130778
+sha256=abdedab0c2d5912a0706cf3ccda7e4268f4c78d701808b0398aa1f72d1910963
+notes=The first screen now counts ahead: +30, +60, +90 min; The radar page is gone and no key is needed; KNMI's model in the Netherlands, MET Norway as back-up
