@@ -1,6 +1,6 @@
 format=1
-version=7.11.1
-file=orbit-7.11.1.zip
-size=3410013
-sha256=3b45fc6dcfab9c522b50e23852ac98990ea7d532c83bd16ecb532ec9ba0e1d3e
-notes=Update all: Orbit, Beam and Nimbus in one go; magazine: swipe past an empty back cover; story and artist load first
+version=7.12
+file=orbit-7.12.zip
+size=3414093
+sha256=23a23b53148acb499c2715293dda527b82ab568ae9babdcd03c635148477919f
+notes=Now Playing: shuffle, repeat, favourite and list are now round buttons beside the cover, glowing when on
