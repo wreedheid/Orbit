@@ -1,6 +1,6 @@
 format=1
-version=1.9.1
-file=nimbus-1.9.1.zip
-size=2143854
-sha256=7758fa7a5f6550875860d751159a3ea682bbffe7a4ae4483d17e92e0135ed3a6
-notes=Golden hour is back on Sun and moon
+version=1.10
+file=nimbus-1.10.zip
+size=2155250
+sha256=b8fc29770b096279751c5e3af6b5758dc136c41b636d26bf64ac60d4fa21517f
+notes=Air quality and snow; New 12 hour screen, clearer Stars and status colours; Moving sun rays, stars and UV
