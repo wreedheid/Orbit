@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.9 - 26 Dec 2026
+
+- The aurora keeps moving while you scroll. Softer glow round Connect.
+
 ## Orbit 7.13.1 - 26 Dec 2026
 
 - Album magazine: fetched ahead when an album starts playing (Online covers on,
