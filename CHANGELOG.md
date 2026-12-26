@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.11 - 26 Dec 2026
+
+- Settings > Updates > Services: the online services Orbit uses, each with a green, orange (was down in
+  the last 24 hours), red or grey (unknown) dot.
+
 ## Nimbus 1.7 - 26 Dec 2026
 
 - The first screen now counts ahead: +30, +60, +90 minutes.
