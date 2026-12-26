@@ -1,5 +1,12 @@
 # Changelog
 
+## Orbit 7.16 - 26 Dec 2026
+
+- Now Playing pie: Brightness takes Favorite's place and opens a brightness
+  ring (buttons or volume keys). The heart beside the cover still saves a song.
+- The charging screen appears only when you plug in, not again while the DISC
+  is already charging.
+
 ## Nimbus 1.10.2 - 26 Dec 2026
 
 - Brightness screen: the back button sits a bit lower.
