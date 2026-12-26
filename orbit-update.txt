@@ -1,6 +1,6 @@
 format=1
-version=7.25
-file=orbit-7.25.zip
-size=3474306
-sha256=d1559cae9be099bd7572d881ed7ad4f4726c6782e91732b969e6892f29fd6d93
-notes=Slower fades when the startup or exit animation is off; the fade in no longer jumps in, and the pie menu stays on screen while fading out. New Beam icon on the install page.
+version=7.26
+file=orbit-7.26.zip
+size=3474277
+sha256=a62e1164e7668c9f58599b54951380b49c03628f17be799062beda4347d8f5a2
+notes=The fade in now takes as long as the fade out.
