@@ -1,5 +1,18 @@
 # Changelog
 
+## Orbit 7.14 - 26 Dec 2026
+
+- New charging screen: a glowing ring fills to the battery level. While
+  charging, Library, Now Playing and lists show a small mark at the top; tap it
+  to open the screen again.
+- Album magazine: the cover with round buttons for story, artist, tracks and
+  record. A button dims when there is no text. The back cover page is gone.
+- Texts come quicker: Wikipedia is asked by name first. If it has nothing on an
+  artist, a few facts from MusicBrainz are shown. Earlier false "no page"
+  answers are looked up again.
+- While the charger is in (Online covers on, Wi-Fi up), the magazines of your
+  whole library are fetched in the background and kept on the card.
+
 ## Beam 1.9 - 26 Dec 2026
 
 - The aurora keeps moving while you scroll. Softer glow round Connect.

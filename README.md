@@ -14,16 +14,16 @@ Screens are from the desktop simulator, with a made-up music library.
 
 - Your own files, with cover flow, album roulette, playlists and an album finale animation.
 - Covers are prepared in the background and saved on the card.
-- An album magazine: cover, story, artist, tracks, back cover and the facts about the record.
+- An album magazine: the cover with buttons for the story, the artist, the tracks and the facts about the record.
 - A web player: play the music on the DISC in your computer's browser.
 - Bluetooth scan and tap, with an optional switch for LDAC, aptX HD, aptX, AAC and SBC.
 - Internet radio, news, and playback to Bluetooth, AirPlay, Chromecast and UPnP speakers.
 - USB DAC and USB storage modes, a five-slider equaliser and volume limits, per output if you like.
-- Brightness that can follow the sun, a charging sunrise and start and headphone sounds.
+- Brightness that can follow the sun, a charging screen and start and headphone sounds.
 
 ## Download
 
-**[Download Orbit 7.13.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.13.1.zip)**
+**[Download Orbit 7.14](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.14.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -87,7 +87,7 @@ The first start reads the whole card, so it takes longer than later starts.
 
 - Home: Artists, Albums, Genres, Favorites, Songs, Folders, Playlists and Settings.
 - Hold a song, or an album in the cover flow, to add it to a playlist.
-- Album magazine: in an album, open the pie menu, then More > Magazine, and swipe sideways.
+- Album magazine: in an album, open the pie menu, then More > Magazine, and tap a button.
 - aptX HD: Settings > Connect > Bluetooth audio > All codecs, aptX HD too. It then picks the codec per headphones.
 - Album roulette: tap its card in the album cover flow. The covers flip past and the album they land on plays.
 - Now Playing: drag along the rim ring to seek.
@@ -132,9 +132,10 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:
 
 - **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
-  name to MusicBrainz and the Cover Art Archive. The album magazine also gets the back cover, label and
-  date there, and gets its story and artist texts from Wikipedia. From 7.13.1 this is fetched ahead when an album
-  starts playing. It can be switched off in Settings > Music & news.
+  name to MusicBrainz and the Cover Art Archive. The album magazine also gets the label and date there, and
+  gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
+  the charger is in, for **your whole library**, so those services then see the artist and album names of
+  everything on your card. It can all be switched off in Settings > Music & news.
 - **Follow the sun** (10 % brightness at night, 100 % at midday) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 
