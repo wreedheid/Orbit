@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.15 - 26 Dec 2026
+
+- A-Z on Artists (Dial style): A sits at the left and # at the right. A disc
+  follows your finger along the band and the letter floats large above your
+  thumb. The Orbit track style is unchanged.
+
 ## Nimbus 1.10 - 26 Dec 2026
 
 - Air quality and snow.
