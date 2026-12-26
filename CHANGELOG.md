@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.20 - 26 Dec 2026
+
+- White accent: the mist is whiter.
+- The pie menu glows in the colours of the mist, for every accent.
+
 ## Orbit 7.19 - 26 Dec 2026
 
 - Desk clock: while charging, after a minute untouched, a clock with the mist
