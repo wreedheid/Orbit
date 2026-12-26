@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.9 - 26 Dec 2026
+
+- A fixed NOW mark on the first screen.
+- Sun and moon over a horizon.
+- Stars: a clear yes or no.
+
 ## Orbit 7.11.1 - 26 Dec 2026
 
 - Settings > Updates > Update all: updates the installed apps (Beam, Nimbus) and then Orbit in one go.
