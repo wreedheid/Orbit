@@ -1,6 +1,6 @@
 format=1
-version=7.29
-file=orbit-7.29.zip
-size=3485328
-sha256=6cdd6021b032719d5f77cf8039081d49a59e20679b1c4adc692c87245974ad98
-notes=Cover picker, Space, touch to wake, Gain, gentler volume, even volume, fast volume keys, new charging screen and album finale, cover fixes
+version=7.30
+file=orbit-7.30.zip
+size=3493639
+sha256=2dd53125f8fdc0f42be9e4d7aee91ce141d2fb6946609fdea7f8d21c1e1ec637
+notes=New Settings cover flow, cover search fix, gentler Follow the sun
