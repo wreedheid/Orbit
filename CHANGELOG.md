@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.12.2 - 27 Dec 2026
+
+- The connecting label sits a bit higher, clear of the city name
+
 ## Orbit 7.30 - 27 Dec 2026
 
 - Settings has a new look. The sections are cards you flick through, a card opens boxed rows, sub-sections
