@@ -1,6 +1,6 @@
 format=1
-version=1.16
-file=beam-1.16.zip
-size=1432376
-sha256=4e0301167e027c6fc33e1561488308d477e470167e58af01a9ef550b5f9f4894
-notes=Power taps now fill a ring round the edge. 3 taps exit, 3 more power off.
+version=1.17
+file=beam-1.17.zip
+size=1432505
+sha256=86ebce8c3f8e4314568456683a4de1a4a107b981cc5361e780fba51013b4cd97
+notes=Power taps: exit only when you stop at 3, power off on the 6th. Stopping at 4 or 5 does nothing.
