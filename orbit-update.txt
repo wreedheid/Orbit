@@ -1,6 +1,6 @@
 format=1
-version=7.28
-file=orbit-7.28.zip
-size=3475931
-sha256=62c52c68934b55a8130918c6602e2b9135573ba610bdb239ea541e1b9b417604
-notes=Power taps: Orbit exits only if you stop at 3. Stopping at 4 or 5 does nothing. 6 powers off and no more taps count.
+version=7.29
+file=orbit-7.29.zip
+size=3485328
+sha256=6cdd6021b032719d5f77cf8039081d49a59e20679b1c4adc692c87245974ad98
+notes=Cover picker, Space, touch to wake, Gain, gentler volume, even volume, fast volume keys, new charging screen and album finale, cover fixes
