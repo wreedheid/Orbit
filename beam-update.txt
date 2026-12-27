@@ -1,6 +1,6 @@
 format=1
-version=1.18
-file=beam-1.18.zip
-size=1434323
-sha256=b882eee927c40fcecc03c9966ab20bd9125cacbcee8e8ed83aea8b44a4db5696
-notes=Songs without ReplayGain tags play at an even volume once Orbit 7.29 has measured them. Fast volume key presses no longer get lost.
+version=1.19
+file=beam-1.19.zip
+size=1438027
+sha256=105bf5ce470155c93ab9fb018a69f92e56a876136d3a77986896d0def2088286
+notes=New: A-Z jump on Albums. Covers now match Orbit, including the ones you picked there.
