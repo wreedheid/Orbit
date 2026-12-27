@@ -1,5 +1,15 @@
 # Changelog
 
+## Orbit 7.30 - 27 Dec 2026
+
+- Settings has a new look. The sections are cards you flick through, a card opens boxed rows, sub-sections
+  are a plain list, and a setting with more than two choices opens its own list.
+- USB DAC, Storage and Web setup now sit under the cards.
+- Cover > online: when the service is busy the screen says so, tap to try again. Album names with a year or an
+  edition are searched without it, and other editions' covers are offered too.
+- Follow the sun no longer darkens so early: full by day, dimming through dusk to 35 % at night.
+- Setup page: the menu editor describes the new layout.
+
 ## Beam 1.19 - 27 Dec 2026
 
 - New: A-Z jump on Albums. Covers now match Orbit, including the ones you picked there.
