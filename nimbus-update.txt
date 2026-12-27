@@ -1,6 +1,6 @@
 format=1
-version=1.11.3
-file=nimbus-1.11.3.zip
-size=2157196
-sha256=98f3a4d00d006c4c7ce82fe0f374a472a5acbd0f0bb22a77f158a10ead1411ba
-notes=Fade in now takes as long as fade out
+version=1.12
+file=nimbus-1.12.zip
+size=2158327
+sha256=8f5607b4cabf1ba354c2d7719e6391e9f4df15265c64d8f030a90fef4d386df4
+notes=Power taps fill a ring round the rim; 3 taps exit, 6 power off (was 5)
