@@ -1,6 +1,6 @@
 format=1
-version=1.15
-file=beam-1.15.zip
-size=1431634
-sha256=59bc708a9a2f8d22e69b7a2db0c99490b0230a8cac492e41d1ceac0eae8d56bc
-notes=The fade in now takes as long as the fade out, with a fix aimed at the white flash when Beam starts.
+version=1.16
+file=beam-1.16.zip
+size=1432376
+sha256=4e0301167e027c6fc33e1561488308d477e470167e58af01a9ef550b5f9f4894
+notes=Power taps now fill a ring round the edge. 3 taps exit, 3 more power off.
