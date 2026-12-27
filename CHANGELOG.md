@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.17 - 27 Dec 2026
+
+- Power taps: exit only when you stop at 3, power off on the 6th. Stopping at 4 or 5 does nothing.
+
 ## Orbit 7.28 - 27 Dec 2026
 
 - Exit now happens only when you stop at exactly 3 taps. Stopping at 4 or 5 does nothing.
