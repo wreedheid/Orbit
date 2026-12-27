@@ -1,6 +1,6 @@
 format=1
-version=7.26
-file=orbit-7.26.zip
-size=3474277
-sha256=a62e1164e7668c9f58599b54951380b49c03628f17be799062beda4347d8f5a2
-notes=The fade in now takes as long as the fade out.
+version=7.27
+file=orbit-7.27.zip
+size=3475638
+sha256=1efd8cc15d3649033aefcd72a9ed426d2ebd65c85e04b020648240eff8aa19bd
+notes=Power taps in the pie menu fill a ring on the rim: 3 taps exit, 3 more power off (6 in all).
