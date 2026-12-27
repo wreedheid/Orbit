@@ -1,6 +1,6 @@
 format=1
-version=1.12.1
-file=nimbus-1.12.1.zip
-size=2158335
-sha256=289b9a3251bc0dfa84b82395e306b6afcd91f19035e2d0c3e8175c40efec680f
-notes=Power taps: only exactly 3 exit; 4 or 5 do nothing; no taps count after the 6th
+version=1.12.2
+file=nimbus-1.12.2.zip
+size=2158346
+sha256=dea411dcc6124c5e0b114f4cd503bd5507d2cdae12b4b855c7fe32a042e832dc
+notes=The connecting label sits a bit higher, clear of the city name
