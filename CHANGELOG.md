@@ -1,5 +1,24 @@
 # Changelog
 
+## Orbit 7.29 - 27 Dec 2026
+
+- Volume is gentler: every position is as quiet as before or quieter (50 % is now -25 dB, was -17.5 dB).
+- New: Settings > Sound > Volume > Gain. Low is 6 dB quieter on the headphone jacks.
+- Volume keys can be pressed quickly. While fine-tuning on screen, every step clicks without delay.
+- Loudness now works at every volume below full, following the ISO 226 hearing curves. On Bluetooth
+  and AirPlay it lowers the overall level to make room.
+- Crossfeed Light and Strong are clearer and no longer distort the bass on Bluetooth and AirPlay.
+- New: Space (Off, Room, Wide) for a more spacious sound on headphones. EQ has a new "Analytical".
+- New: even volume for songs without ReplayGain tags. They are measured while charging with nothing
+  playing. Needs ReplayGain on (Track or Album).
+- New: hold an album > Cover to choose its picture: from the file, the folder or online.
+- Missing covers: large pictures inside FLAC files are read, and online search looks at albums first.
+- New: touch to wake. Double tap the dark screen, for 10 minutes after it goes off (adjustable).
+- New charging screen, new album finale, a calmer paused play button.
+- "Cover glow" is replaced by a Mist on/off switch.
+- Fixed: the roulette shows all its covers, long titles stay on one line, the charge mark keeps clear
+  of artwork, the desk clock mist sits further in.
+
 ## Beam 1.17 - 27 Dec 2026
 
 - Power taps: exit only when you stop at 3, power off on the 6th. Stopping at 4 or 5 does nothing.
