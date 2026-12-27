@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.19 - 27 Dec 2026
+
+- New: A-Z jump on Albums. Covers now match Orbit, including the ones you picked there.
+
 ## Beam 1.18 - 27 Dec 2026
 
 - Songs without ReplayGain tags play at an even volume once Orbit 7.29 has measured them. Fast volume key presses no longer get lost.
