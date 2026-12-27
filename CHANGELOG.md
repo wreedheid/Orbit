@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.12.1 - 27 Dec 2026
+
+- Power taps: only exactly 3 exit; 4 or 5 do nothing; no taps count after the 6th.
+
 ## Nimbus 1.12 - 27 Dec 2026
 
 - Power taps fill a ring round the rim; 3 taps exit, 6 power off (was 5).
