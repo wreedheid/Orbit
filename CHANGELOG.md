@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.16 - 27 Dec 2026
+
+- Power taps now fill a ring round the edge. 3 taps exit, 3 more power off.
+
 ## Orbit 7.27 - 27 Dec 2026
 
 - Power taps in the pie menu now fill a ring on the rim, a third per tap, instead of the shockwave.
