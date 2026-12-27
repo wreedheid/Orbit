@@ -1,6 +1,6 @@
 format=1
-version=1.17
-file=beam-1.17.zip
-size=1432505
-sha256=86ebce8c3f8e4314568456683a4de1a4a107b981cc5361e780fba51013b4cd97
-notes=Power taps: exit only when you stop at 3, power off on the 6th. Stopping at 4 or 5 does nothing.
+version=1.18
+file=beam-1.18.zip
+size=1434323
+sha256=b882eee927c40fcecc03c9966ab20bd9125cacbcee8e8ed83aea8b44a4db5696
+notes=Songs without ReplayGain tags play at an even volume once Orbit 7.29 has measured them. Fast volume key presses no longer get lost.
