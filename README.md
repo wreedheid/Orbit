@@ -136,7 +136,7 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for **your whole library**, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings > Music & news.
-- **Follow the sun** (10 % brightness at night, 100 % at midday) needs your place. You can type it on the setup page; otherwise the DISC can ask
+- **Follow the sun** (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 - **Stars in the air** (on by default from 7.21; a one-time note has the off switch, and it is also in
   Settings > System > About Orbit): once a week the DISC fetches a
