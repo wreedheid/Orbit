@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.12 - 27 Dec 2026
+
+- Power taps fill a ring round the rim; 3 taps exit, 6 power off (was 5).
+
 ## Beam 1.16 - 27 Dec 2026
 
 - Power taps now fill a ring round the edge. 3 taps exit, 3 more power off.
