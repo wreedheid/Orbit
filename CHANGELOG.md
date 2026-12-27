@@ -1,5 +1,9 @@
 # Changelog
 
+## Beam 1.18 - 27 Dec 2026
+
+- Songs without ReplayGain tags play at an even volume once Orbit 7.29 has measured them. Fast volume key presses no longer get lost.
+
 ## Orbit 7.29 - 27 Dec 2026
 
 - Volume is gentler: every position is as quiet as before or quieter (50 % is now -25 dB, was -17.5 dB).
