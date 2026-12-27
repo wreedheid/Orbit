@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.27 - 27 Dec 2026
+
+- Power taps in the pie menu now fill a ring on the rim, a third per tap, instead of the shockwave.
+  Three taps exit; three more (six in all) power off. It used to be five.
+
 ## Orbit 7.26 - 26 Dec 2026
 
 - The fade in now takes as long as the fade out.
