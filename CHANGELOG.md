@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.28 - 27 Dec 2026
+
+- Exit now happens only when you stop at exactly 3 taps. Stopping at 4 or 5 does nothing.
+- The menu takes no more taps after the sixth, and closing it can no longer cancel a power off.
+- A finger still on the screen no longer lets the exit timer run out.
+
 ## Nimbus 1.12.1 - 27 Dec 2026
 
 - Power taps: only exactly 3 exit; 4 or 5 do nothing; no taps count after the 6th.
