@@ -1,5 +1,10 @@
 # Changelog
 
+## Relay 1.24 - 28 Dec 2026
+
+- Fades in and out by default.
+- AirPlay retries to wake a speaker.
+
 ## Nimbus 1.14 - 28 Dec 2026
 
 - Start and exit use a plain fade by default. The intro animation can be switched on.

@@ -138,7 +138,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - It does not play on the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.23](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.23.zip),
+`app.json` once. By hand: [download Relay 1.24](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.24.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
