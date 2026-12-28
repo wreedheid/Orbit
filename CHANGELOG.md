@@ -1,6 +1,15 @@
 # Changelog
 
-## Orbit 7.31 - 29 Dec 2026
+## Orbit 7.32 - 28 Dec 2026
+
+- Battery % at the top of Home and Now Playing, with a bolt while charging. It was hidden there before.
+- Storage mode: "Safe to unplug" also shows when the computer releases the card without sending an eject.
+- Home no longer loops. Settings > Screen > Look > Home screen loops turns it back on.
+- Charge-up animation: now shows again after unplugging and plugging back in (it asked for 10 s off the charger, now 2 s), and the charger is checked every second.
+- Storage mode: the rim glows like the radio ring.
+- Setup page: a "Listen on Apple Music" badge under the Apple cover credits, linking to the newest of those albums.
+
+## Orbit 7.31 - 28 Dec 2026
 
 - Menus loop like a carousel, also with only 2 or 3 rows: Settings (cards, lists, choices), Library, Play on,
   Connectivity, News sections, Bluetooth and the pop-up menus. Long lists of songs and names still have ends.
