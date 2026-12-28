@@ -58,7 +58,7 @@ figcaption{color:var(--dim);font-size:14px;margin-top:10px}
 <main id="top">
 <div class="hero"><h1>Orbit, a music player for the FiiO SNOWSKY DISC</h1>
 <img class="glow" src="orbit-hero.png" width="1200" height="1500" alt="Orbit screens on one glowing ring">
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.7.zip">Download Orbit 7.30.7</a><a class="btn alt" href="#features">See what it does</a></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.8.zip">Download Orbit 7.30.8</a><a class="btn alt" href="#features">See what it does</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
@@ -76,8 +76,8 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>Album magazine:</strong> a page for the record with round buttons for the story, the artist, the tracks and the facts.</li>
 </ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/coverflow.jpg" alt="Cover flow"><figcaption>Cover flow</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/magazine.jpg" alt="Album magazine"><figcaption>Album magazine</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Now Playing</h3><ul>
 <li>Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.</li>
-<li>The format of the song is shown at the top, and when it reaches the output untouched it says bit-perfect.</li>
-<li>Seek by dragging along the rim, or jump 10 seconds back and forward from the pie menu.</li>
+<li>The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.</li>
+<li>The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu.</li>
 <li>Choose what shows behind it: a soft mist in your accent colour, LCD-style visualiser bars, a blurred
   bleed of the album cover, or nothing extra.</li>
 <li>Square cover or a spinning round record, and two looks for a paused song.</li>
@@ -120,7 +120,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li>Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.</li>
 <li>While charging: a charging screen, and after a minute a desk clock that dims at night.</li>
 <li>Battery saver, a lower frame rate on battery, radios off when idle and power off when idle.</li>
-<li>Start and exit animations with short sounds, which you can switch off.</li>
+<li>Start and exit with a plain fade and short sounds. The animations can be switched on in Settings &gt; Look.</li>
 </ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/settings.jpg" alt="Settings"><figcaption>Settings</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/charging.jpg" alt="Charging"><figcaption>Charging</figcaption></figure></div></div></section>
 <section id="controls"><h2>Controls</h2><div class="card "><table>
 <thead>
@@ -139,10 +139,6 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <td>Fly through a long list</td>
 </tr>
 <tr>
-<td>Drag along the rim on Now Playing</td>
-<td>Seek</td>
-</tr>
-<tr>
 <td>Swipe in from the left edge</td>
 <td>Go back</td>
 </tr>
@@ -152,7 +148,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tr>
 <tr>
 <td>Swipe down from the top</td>
-<td>Quick panel: sleep timer, DAC filter, settings, brightness, power</td>
+<td>Round menu: actions for the screen you are on (such as Seek), power off, exit</td>
 </tr>
 <tr>
 <td>Hold an album</td>
@@ -171,18 +167,18 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <td>Screen on and off, as the DISC normally does</td>
 </tr>
 <tr>
-<td>Power in the pie menu: tap 3 times</td>
+<td>Power in the round menu: tap 3 times</td>
 <td>Exit Orbit</td>
 </tr>
 <tr>
-<td>Power in the pie menu: tap 6 times</td>
+<td>Power in the round menu: tap 6 times</td>
 <td>Power off</td>
 </tr>
 </tbody>
 </table>
 <p>Settings are cards you flick through: Sound, Updates, Connect, Screen, Music &amp; news and System. Their lists loop past either end, and
 System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.7.zip">Download Orbit 7.30.7</a></p><p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.8.zip">Download Orbit 7.30.8</a></p><p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.</p></div></section>
@@ -267,7 +263,7 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for <strong>your whole library</strong>, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings &gt; Music &amp; news.
-  For a cover, Orbit asks Apple's iTunes Search first, then MusicBrainz and the Cover Art Archive, then the
+  For a cover, Orbit asks Apple's iTunes Search first (radio songs included), then MusicBrainz and the Cover Art Archive, then the
   album's Wikipedia page. Each one asked sees the same artist and album names. Apple's source has its own switch
   in Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.</li>
 <li><strong>Follow the sun</strong> (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask

@@ -1,5 +1,22 @@
 # Changelog
 
+## Orbit 7.30.8 - 28 Dec 2026
+
+- Start and exit: a plain fade is now the default. The animations are still in Settings > Look.
+- Sounds: the start-up tune is back, and the exit tune now plays to the end.
+- Bluetooth: a message for connected, disconnected, failed and search results.
+- On/off settings and round menu buttons show a switch.
+- Beta, the Now Playing background and Apple covers are no longer missing from a saved menu layout.
+  Hardware probe and Power test are in Beta.
+- News: smooth scrolling only; long section names fit the header.
+- Now Playing: the output/effects line under the song is gone.
+- MusicBrainz: one queue for all requests, with waiting when it says it is busy. Services shows Busy, not Down.
+- Radio: Apple's search fills in missing song covers (follows the Apple covers switch).
+- AirPlay: a speaker that does not answer is tried twice more.
+- USB storage: clearer readouts, and Done reacts at once.
+- Volume drag follows sooner and needs less travel.
+- DAC filter says what it does. Stars and Apple credits are explained better.
+
 ## Orbit 7.30.7 - 28 Dec 2026
 
 - Play key: what 1 press and 2 presses do is swapped.

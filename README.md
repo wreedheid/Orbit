@@ -39,8 +39,8 @@ The screens come from the desktop simulator, with a sample library and generated
 ![Now Playing and the equaliser](pictures/strip-sound.png)
 
 - Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
-- The format of the song is shown at the top, and when it reaches the output untouched it says bit-perfect.
-- Seek by dragging along the rim, or jump 10 seconds back and forward from the pie menu.
+- The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.
+- The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu.
 - Choose what shows behind it: a soft mist in your accent colour, LCD-style visualiser bars, a blurred
   bleed of the album cover, or nothing extra.
 - Square cover or a spinning round record, and two looks for a paused song.
@@ -93,7 +93,7 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 - Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.
 - While charging: a charging screen, and after a minute a desk clock that dims at night.
 - Battery saver, a lower frame rate on battery, radios off when idle and power off when idle.
-- Start and exit animations with short sounds, which you can switch off.
+- Start and exit with a plain fade and short sounds. The animations can be switched on in Settings > Look.
 
 ## Controls
 
@@ -101,23 +101,22 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 | --- | --- |
 | Drag up and down, tap a row | Browse and open |
 | Drag along the right edge of a list | Fly through a long list |
-| Drag along the rim on Now Playing | Seek |
 | Swipe in from the left edge | Go back |
 | Swipe in from the right edge | Now Playing |
-| Swipe down from the top | Quick panel: sleep timer, DAC filter, settings, brightness, power |
+| Swipe down from the top | Round menu: actions for the screen you are on (such as Seek), power off, exit |
 | Hold an album | Cover, magazine or add to playlist |
 | Play key: once, twice, three times | Play or pause, next, previous |
 | Volume keys | Volume, press or hold |
 | Power key | Screen on and off, as the DISC normally does |
-| Power in the pie menu: tap 3 times | Exit Orbit |
-| Power in the pie menu: tap 6 times | Power off |
+| Power in the round menu: tap 3 times | Exit Orbit |
+| Power in the round menu: tap 6 times | Power off |
 
 Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & news and System. Their lists loop past either end, and
 System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.30.7](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.7.zip)**
+**[Download Orbit 7.30.8](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.8.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -231,7 +230,7 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for **your whole library**, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings > Music & news.
-  For a cover, Orbit asks Apple's iTunes Search first, then MusicBrainz and the Cover Art Archive, then the
+  For a cover, Orbit asks Apple's iTunes Search first (radio songs included), then MusicBrainz and the Cover Art Archive, then the
   album's Wikipedia page. Each one asked sees the same artist and album names. Apple's source has its own switch
   in Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.
 - **Follow the sun** (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
