@@ -5,8 +5,8 @@
 <style>
 :root{--a:#9aa8ff;--b:#b56bff;--t:#3fd0e0;--ink:#eef0fc;--dim:#a6abc8}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:#000;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+html{background:#000;scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:transparent;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
 a{color:var(--a)}
 nav{position:sticky;top:0;z-index:2;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:14px 20px;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid #1b1d2e}
 nav a{text-decoration:none;color:var(--dim);font-weight:600} nav a:hover{color:var(--ink)}
@@ -15,11 +15,11 @@ img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:18px}
 .hero{text-align:center;padding:18px 0 8px} .hero img{max-width:720px;width:100%}
 h1{position:absolute;left:-9999px}
 .btn{display:inline-block;padding:14px 30px;border-radius:40px;font-weight:700;text-decoration:none;color:#000;background:linear-gradient(90deg,var(--t),var(--a),var(--b));box-shadow:0 0 34px rgba(150,120,255,.55)}
-.btn.alt{background:none;color:var(--ink);border:1px solid #3a3f66;box-shadow:none;margin-left:8px}
+.btn.alt{background:none;color:var(--ink);border:1px solid #3a3f66;box-shadow:none}
 .note{color:var(--dim);font-size:14px;max-width:640px;margin:18px auto 0}
-h2{font-size:30px;margin:54px 0 16px;text-align:center}
+h2{font-size:30px;text-align:center}
 h3{margin:0 0 8px;font-size:21px;color:var(--a)}
-.card{background:#0b0c14;border:1px solid #1e2136;border-radius:22px;padding:22px 24px;margin:16px 0;box-shadow:0 0 40px rgba(90,70,230,.10)}
+.card{background:rgba(9,10,19,.68);border:1px solid rgba(120,130,220,.22);border-radius:22px;padding:22px 24px;margin:16px 0;box-shadow:0 0 40px rgba(90,70,230,.10)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px} .grid .card{margin:0}
 .card ul{padding-left:20px;margin:0} .card li{margin:5px 0}
 table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #1e2136;vertical-align:top} th{color:var(--dim)}
@@ -27,32 +27,54 @@ code{background:#161828;border-radius:6px;padding:1px 6px;font-size:.9em;overflo
 .relay h3,.relay h2{color:#c9a0ff} .nimbus h2{color:#8fd0ff}
 .center{text-align:center}
 footer{text-align:center;color:var(--dim);font-size:14px;padding:30px 0}
+section{margin:56px 0} section h2{margin:0 0 20px} section.hero{margin:0}
+.card>:first-child,.card .text>:first-child{margin-top:0} .card>:last-child,.card .text>:last-child{margin-bottom:0}
+.card p,.card ul,.card ol{margin:12px 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
+.row{display:flex;flex-direction:column;gap:22px} .row .text{flex:1.15;min-width:0}
+@media(min-width:760px){.row{flex-direction:row;align-items:center} .row:nth-of-type(even){flex-direction:row-reverse} .row .shots{flex:1} .row .shots.n2{flex-direction:column} .row .shots.n2 figure{flex:none;width:72%} .row .shots.n2 figure:nth-child(1){align-self:flex-start} .row .shots.n2 figure:nth-child(2){align-self:flex-end;margin-top:-6%}}
+.shots{display:flex;flex-wrap:wrap;gap:22px 16px;justify-content:center}
+figure{margin:0;flex:1 1 140px;max-width:280px;text-align:center}
+figure img{width:100%;aspect-ratio:1;border-radius:50%;border:2px solid #343a62;box-shadow:0 0 26px rgba(130,110,255,.55),0 0 70px rgba(60,190,220,.25)}
+figcaption{color:var(--dim);font-size:14px;margin-top:10px}
+.n1 figure{flex:0 1 300px}
+.window{max-width:760px;flex:none;margin:26px auto 0} .window img{aspect-ratio:auto;height:auto;border-radius:0 0 14px 14px;border-width:1px}
+.dots{display:flex;gap:7px;padding:10px 14px;background:#171a2c;border-radius:14px 14px 0 0} .dots i{width:11px;height:11px;border-radius:50%;background:#4a4f78}
+.wide{padding:0 0 26px}
+.glow{mix-blend-mode:screen;border-radius:0}
+.mist{position:fixed;inset:-25vmax;z-index:-1;pointer-events:none;overflow:hidden}
+.mist i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;opacity:.42;animation:drift 26s ease-in-out infinite alternate;will-change:transform}
+.mist i:nth-child(1){left:-10%;top:-5%;background:radial-gradient(closest-side,#4a5cff,transparent)}
+.mist i:nth-child(2){right:-8%;top:18%;background:radial-gradient(closest-side,#8d35e8,transparent);animation-duration:34s;animation-delay:-9s}
+.mist i:nth-child(3){left:5%;bottom:-8%;background:radial-gradient(closest-side,#128fb4,transparent);animation-duration:41s;animation-delay:-17s}
+.mist i:nth-child(4){right:12%;bottom:8%;background:radial-gradient(closest-side,#3b2bb0,transparent);animation-duration:30s;animation-delay:-4s}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vmax,-9vmax) scale(1.18)}100%{transform:translate(-11vmax,12vmax) scale(.9)}}
+@media(prefers-reduced-motion:reduce){.mist i{animation:none} html{scroll-behavior:auto}}
+@media(max-width:600px){nav{gap:14px;padding:12px 14px;font-size:15px} .card{padding:18px} .shots:not(.n1) figure{flex-basis:40%}}
 </style></head><body>
+<div class="mist" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <nav><a href="#top">Orbit</a><a href="#download">Download</a><a href="#features">Features</a><a href="#controls">Controls</a><a href="#relay">Relay</a><a href="#nimbus">Nimbus</a><a href="#install">Install</a><a href="#going-online">Privacy</a><a href="https://github.com/wreedheid/Orbit">GitHub</a></nav>
 <main id="top">
 <div class="hero"><h1>Orbit, a music player for the FiiO SNOWSKY DISC</h1>
-<img src="orbit-hero.png" width="1200" height="1500" alt="Orbit screens on one glowing ring">
-<p><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip">Download Orbit 7.30.3</a> <a class="btn alt" href="#features">See what it does</a></p>
+<img class="glow" src="orbit-hero.png" width="1200" height="1500" alt="Orbit screens on one glowing ring">
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip">Download Orbit 7.30.3</a><a class="btn alt" href="#features">See what it does</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
-<section id="features"><h2>Features</h2><div class="grid"><div class="card "><h3>Your library</h3><p><img loading="lazy" alt="The home menu and the A-Z dial" src="pictures/strip-library.png" /></p>
-<ul>
+<section id="features"><h2>Features</h2><div class="card row"><div class="text"><h3>Your library</h3><ul>
 <li>Plays the files on your TF card. It picks up FLAC, MP3, WAV, AAC and M4A, ALAC, Ogg, Opus, APE, WavPack,
   AIFF, DSD and WMA files. Decoding is done by the DISC's own library, and not every format has been tried.</li>
 <li>Browse by Artists, Albums, Genres, Favorites, Playlists or Folders.</li>
 <li>A-Z dial for long artist lists: slide along the bottom and let go.</li>
 <li>The first start reads the whole card. Later starts are quick, and new music is found in the background.</li>
 <li>Coming from the older app Spin, your settings, library and stations are copied over.</li>
-</ul></div><div class="card "><h3>Covers</h3><p><img loading="lazy" alt="Cover flow and the album magazine" src="pictures/strip-covers.png" /></p>
-<ul>
+</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/home.jpg" alt="Home menu"><figcaption>Home menu</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/az.jpg" alt="A-Z dial"><figcaption>A-Z dial</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Covers</h3><ul>
 <li><strong>Cover flow:</strong> flick through your albums. Buttons jump to the start and the end.</li>
 <li><strong>Album roulette:</strong> the first card of the cover flow. The covers flip past and the album they land on plays.</li>
 <li><strong>Choose a cover:</strong> hold an album &gt; Cover, and pick the picture from the file, the folder or online.</li>
 <li>Missing covers can be fetched online. Covers are prepared in the background and kept on the card.</li>
 <li><strong>Album magazine:</strong> a page for the record with round buttons for the story, the artist, the tracks and the facts.</li>
-</ul></div><div class="card "><h3>Now Playing</h3><p><img loading="lazy" alt="Now Playing and the equaliser" src="pictures/strip-sound.png" /></p>
-<ul>
+</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/coverflow.jpg" alt="Cover flow"><figcaption>Cover flow</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/magazine.jpg" alt="Album magazine"><figcaption>Album magazine</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Now Playing</h3><ul>
 <li>Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.</li>
 <li>The format of the song is shown at the top, and when it reaches the output untouched it says bit-perfect.</li>
 <li>Seek by dragging along the rim, or jump 10 seconds back and forward from the pie menu.</li>
@@ -63,14 +85,14 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li>Gapless playback, optional crossfade, and ReplayGain per track or per album.</li>
 <li>Songs without ReplayGain tags can be measured while charging, so they play at an even volume.</li>
 <li>A short animation when an album ends.</li>
-</ul></div><div class="card "><h3>Sound</h3><ul>
+</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/nowplaying.jpg" alt="Now Playing"><figcaption>Now Playing</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Sound</h3><ul>
 <li>Five-slider equaliser with presets (Flat, Bass boost, Warm, Analytical, Bright, Vocal, V-shape, Harman-ish,
   Late night). You can add your own in a text file.</li>
 <li>Crossfeed for headphones, Space (Off, Room, Wide) and loudness that follows the volume.</li>
 <li>The sound settings are matched in volume, so switching them does not jump in level.</li>
 <li>DAC filter choice, low or high gain, and DAC power saving.</li>
 <li>Volume limit, and a remembered volume for each output.</li>
-</ul></div><div class="card "><h3>Headphones and speakers</h3><ul>
+</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/eq.jpg" alt="Equaliser"><figcaption>Equaliser</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Headphones and speakers</h3><ul>
 <li>Bluetooth: scan and tap to pair. Battery level of the headphones, and song info on car and speaker screens,
   where the device supports it.</li>
 <li>Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.</li>
@@ -79,27 +101,26 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>USB DAC:</strong> use the DISC as your computer's sound card. It follows the computer's sample rate.</li>
 <li><strong>USB storage:</strong> open the card on your computer without taking it out. Orbit first puts a zip of its logs
   on the card, with passwords blanked.</li>
-</ul></div><div class="card "><h3>Radio and news</h3><ul>
+</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/usbdac.jpg" alt="USB DAC"><figcaption>USB DAC</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Radio and news</h3><ul>
 <li>Built-in stations: KINK and its Distortion, 80s and 90s channels, Cream, Poolsuite FM, Radio Paradise
   (also in FLAC), FIP, Groove Salad and Space Station Soma.</li>
 <li>Search for more stations on the setup page, or add your own in a text file.</li>
 <li><strong>News:</strong> today's stories in English from Kagi News, in the sections you pick. Read while the music plays.</li>
-</ul></div><div class="card "><h3>From your computer</h3><p>Hold <strong>Web setup</strong> on the DISC until its ring fills, and visit the address it shows.</p>
+</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/radio.jpg" alt="Internet radio"><figcaption>Internet radio</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/news.jpg" alt="News"><figcaption>News</figcaption></figure></div></div><div class="card "><div class="row"><div class="text"><h3>From your computer</h3><p>Hold <strong>Web setup</strong> on the DISC until its ring fills, and visit the address it shows.</p>
 <ul>
 <li>Change the settings of the DISC from a bigger screen.</li>
 <li>Play the music on the DISC in your browser.</li>
 <li>Make and edit playlists, and search and save radio stations.</li>
 <li>Rearrange the menus by drag and drop: move, hide and rename entries.</li>
 <li>Download the logs, or upload an update.</li>
-</ul></div><div class="card "><h3>Screen, power and looks</h3><p><img loading="lazy" alt="Settings cards and the charging screen" src="pictures/strip-screen.png" /></p>
-<ul>
+</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/websetup.jpg" alt="Web setup"><figcaption>Web setup</figcaption></figure></div></div><figure class="window"><div class="dots"><i></i><i></i><i></i></div><a href="screens/webconfig.jpg"><img loading="lazy" width="1100" height="980" src="screens/webconfig.jpg" alt="The Orbit setup page in a computer browser"></a><figcaption>The setup page in your browser (sample values)</figcaption></figure></div><div class="card row"><div class="text"><h3>Screen, power and looks</h3><ul>
 <li>Accent colours: White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
 <li>Follow the sun: full brightness by day, dimming through dusk at night.</li>
 <li>Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.</li>
 <li>While charging: a charging screen, and after a minute a desk clock that dims at night.</li>
 <li>Battery saver, a lower frame rate on battery, radios off when idle and power off when idle.</li>
 <li>Start and exit animations with short sounds, which you can switch off.</li>
-</ul></div></div></section>
+</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/settings.jpg" alt="Settings"><figcaption>Settings</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/charging.jpg" alt="Charging"><figcaption>Charging</figcaption></figure></div></div></section>
 <section id="controls"><h2>Controls</h2><div class="card "><table>
 <thead>
 <tr>
@@ -163,8 +184,8 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.</p></div></section>
-<section class="center"><p><img loading="lazy" alt="The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather" src="orbit-apps.png" /></p></section>
-<section id="relay" class="relay"><h2>Relay</h2><div class="card "><p>A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.
+<section class="center wide"><p><img loading="lazy" class="glow" alt="The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather" src="orbit-apps.png" /></p></section>
+<section id="relay" class="relay"><h2>Relay</h2><div class="shots n3 "><figure><img loading="lazy" width="540" height="540" src="screens/relay.jpg" alt="Your albums"><figcaption>Your albums</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/relay-player.jpg" alt="Player"><figcaption>Player</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/relay-volume.jpg" alt="Speaker volume"><figcaption>Speaker volume</figcaption></figure></div><div class="card "><p>A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.
 Its folder on the card is <code>apps/beam</code>.</p>
 <ul>
 <li>Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.</li>
@@ -179,7 +200,7 @@ Its folder on the card is <code>apps/beam</code>.</p>
 <code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.21.zip">download Relay 1.21</a>,
 copy <code>apps/beam</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Third-party notices are inside the download.</p></div></section>
-<section id="nimbus" class="nimbus"><h2>Nimbus</h2><div class="card "><p>A separate, small weather app made for the round screen. No account or key needed.</p>
+<section id="nimbus" class="nimbus"><h2>Nimbus</h2><div class="shots n4 "><figure><img loading="lazy" width="540" height="540" src="screens/nimbus.jpg" alt="Rain ring"><figcaption>Rain ring</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-snow.jpg" alt="Snow"><figcaption>Snow</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-sun.jpg" alt="Sun strength"><figcaption>Sun strength</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-air.jpg" alt="Air quality"><figcaption>Air quality</figcaption></figure></div><div class="card "><p>A separate, small weather app made for the round screen. No account or key needed.</p>
 <ul>
 <li><strong>Rain and snow ring:</strong> the next 2 hours round the rim, with an answer in the middle such as "Rain at 16:00".
   Drag round the rim to look ahead.</li>

@@ -82,6 +82,8 @@ Hold **Web setup** on the DISC until its ring fills, and visit the address it sh
 - Rearrange the menus by drag and drop: move, hide and rename entries.
 - Download the logs, or upload an update.
 
+![The setup page in a computer browser, with sample values](pictures/webconfig.jpg)
+
 ### Screen, power and looks
 
 ![Settings cards and the charging screen](pictures/strip-screen.png)
