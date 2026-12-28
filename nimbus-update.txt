@@ -1,6 +1,6 @@
 format=1
-version=1.13.1
-file=nimbus-1.13.1.zip
-size=2158694
-sha256=6815d4173e5550923b32c1c272d4267a7896388a9680094290a0985ad381ab23
-notes=Caching now shows after connected, every time you reconnect
+version=1.13.2
+file=nimbus-1.13.2.zip
+size=2158890
+sha256=f251cb24e7555f36907cbb4b60f9bab4b24955d810aa1e7fed0d1a291611038c
+notes=UV page: the glow shows how strong the sun gets today, the glint shows the sun still to come
