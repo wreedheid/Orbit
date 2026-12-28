@@ -1,6 +1,6 @@
 format=1
-version=1.20
-file=beam-1.20.zip
-size=1437128
-sha256=40d9cb1aff7d5f6ea8dbb8ec1405339cfb555c3e33a0726e38253086fb4becdb
-notes=Beam is now called Relay. New intro and outro.
+version=1.21
+file=beam-1.21.zip
+size=1438859
+sha256=fa699bc5eafa9dc4c8dc915cd39e0ba9b4b43207b4f13bdfdf5503c1edff67aa
+notes=A new intro and outro.
