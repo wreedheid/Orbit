@@ -23,7 +23,6 @@ The screens come from the desktop simulator, with a sample library and generated
 - Browse by Artists, Albums, Genres, Favorites, Playlists or Folders.
 - A-Z dial for long artist lists: slide along the bottom and let go.
 - The first start reads the whole card. Later starts are quick, and new music is found in the background.
-- Coming from the older app Spin, your settings, library and stations are copied over.
 
 ### Covers
 
@@ -128,7 +127,6 @@ This has not been tried on a new DISC.
 ## Relay
 
 A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.
-Its folder on the card is `apps/beam`.
 
 - Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.
 - A player with track list, volume screen and progress round the rim.

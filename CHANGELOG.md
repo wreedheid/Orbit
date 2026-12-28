@@ -27,8 +27,6 @@
   Apple's own promotional terms. It can be switched off in Settings (falls back to MusicBrainz/Cover Art
   Archive/Wikipedia only). When it supplies a cover, the album's Apple Music link is saved and shown on
   the web setup page, credited as "Apple credits".
-- Relay (the separate AirPlay/UPnP/Cast app, formerly called Beam) is now called Relay on Orbit's screens
-  and in Orbit's Install page too.
 - Storage mode now writes a .zip of the app's logs (with passwords/secrets blanked) into the log folder
   before handing the card to your computer.
 
@@ -48,7 +46,7 @@
 
 ## Relay 1.20 - 28 Dec 2026
 
-- Beam is now called Relay. New intro and outro.
+- New intro and outro.
 
 ## Nimbus 1.12.2 - 27 Dec 2026
 
