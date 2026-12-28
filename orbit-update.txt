@@ -1,6 +1,6 @@
 format=1
-version=7.31
-file=orbit-7.31.zip
-size=3818948
-sha256=f80339e391ea42b9138a8f250b6774a185e10802aca2fb2ef8ac5ae2aa57d055
-notes=Menus loop like a carousel. Pixel check marks. Clean single tap on USB DAC, Storage and Web setup. Visualiser and blurred cover removed. Setup page fixes.
+version=7.32
+file=orbit-7.32.zip
+size=3858085
+sha256=51b9d06add1866d01c01216ffe4aeb023cce30fd5d85ded01c3120cbf7416044
+notes=Battery % at the top. Home no longer loops (Settings, Screen, Look turns it on). Charge-up animation after a replug. Storage mode: glowing ring, green screen more reliably. Apple Music badge on the setup page.
