@@ -1,5 +1,16 @@
 # Changelog
 
+## Orbit 7.30.3 - 28 Dec 2026
+
+- Speed: the screen is now only copied in RAM and written to the framebuffer once a frame (less work on
+  Now Playing, which redraws most). The web setup/radio/news/cover connections to a few sites are now
+  reused for a short while instead of reconnecting every time.
+- USB DAC, Storage and Web setup now need a hold (a ring fills on the icon) instead of a tap, so a brush
+  past them doesn't start Storage mode by accident.
+- New: a Winamp-style LCD-bar visualiser, and a blurred, darkened bleed of the album cover, as two more
+  choices for what shows behind Now Playing (Settings > Look, or the web setup page: "Now Playing
+  background").
+
 ## Relay 1.21 - 28 Dec 2026
 
 - A new intro and outro.

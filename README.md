@@ -33,7 +33,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
 - The format of the song is shown at the top, and when it reaches the output untouched it says bit-perfect.
 - Seek by dragging along the rim, or jump 10 seconds back and forward from the pie menu.
-- A soft coloured mist drifts round the edge in your accent colour. It can be switched off.
+- Choose what shows behind it: a soft mist in your accent colour, LCD-style visualiser bars, a blurred
+  bleed of the album cover, or nothing extra.
 - Square cover or a spinning round record, and two looks for a paused song.
 - Queue songs to play next, shuffle, repeat one or all, and a sleep timer that pauses or powers off.
 - Gapless playback, optional crossfade, and ReplayGain per track or per album.
@@ -53,6 +54,7 @@ The screens come from the desktop simulator, with a sample library and generated
   where the device supports it.
 - Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.
 - Send music to a network speaker with AirPlay, Chromecast or UPnP.
+- USB DAC, Storage and Web setup need a short hold, so a stray touch does not start them.
 - **USB DAC:** use the DISC as your computer's sound card. It follows the computer's sample rate.
 - **USB storage:** open the card on your computer without taking it out. Orbit first puts a zip of its logs
   on the card, with passwords blanked.
@@ -64,7 +66,7 @@ The screens come from the desktop simulator, with a sample library and generated
 - **News:** today's stories in English from Kagi News, in the sections you pick. Read while the music plays.
 
 ### From your computer
-Open **Web setup** on the DISC and visit the address it shows.
+Hold **Web setup** on the DISC until its ring fills, and visit the address it shows.
 - Change the settings of the DISC from a bigger screen.
 - Play the music on the DISC in your browser.
 - Make and edit playlists, and search and save radio stations.
@@ -100,7 +102,7 @@ Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & n
 
 ## Download
 
-**[Download Orbit 7.30.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.2.zip)**
+**[Download Orbit 7.30.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -192,7 +194,7 @@ Version 6.7.3 or older: copy the new version to the card by hand, as under Insta
 
 ## Setup from a computer
 
-1. On the DISC: open Settings and tap **Web setup** under the cards.
+1. On the DISC: open Settings and hold **Web setup** under the cards until the ring fills.
 2. On a computer on the same Wi-Fi, open the address the DISC shows.
 3. Press **Connect** on the page, check that both show the same five stars,
    then press **Allow** on the DISC.
