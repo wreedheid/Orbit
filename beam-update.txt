@@ -1,6 +1,6 @@
 format=1
-version=1.21
-file=beam-1.21.zip
-size=1438859
-sha256=fa699bc5eafa9dc4c8dc915cd39e0ba9b4b43207b4f13bdfdf5503c1edff67aa
-notes=A new intro and outro.
+version=1.22
+file=beam-1.22.zip
+size=1438663
+sha256=e11478e1fe854a804f10a7a79955f8fbae2f65b0cff9490497be3ee7e532f783
+notes=The track list scrolls again.
