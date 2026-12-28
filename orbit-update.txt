@@ -1,6 +1,6 @@
 format=1
-version=7.30.7
-file=orbit-7.30.7.zip
-size=3511546
-sha256=550089179d313baa4ee34293f7cf23a5c4fe2037b00305eadb0337aab6cbc186
-notes=7.30.7: bug fixes, Relay moves to apps/relay
+version=7.30.8
+file=orbit-7.30.8.zip
+size=3820081
+sha256=017ae3e05909c421d441729132e5db96454e2864737c0607c0a0ae7c2a350575
+notes=start and exit tunes fixed, Bluetooth messages, on/off switches, missing menu rows are back, fade in and out by default, radio covers, AirPlay wake, fewer MusicBrainz busy errors
