@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.14 - 28 Dec 2026
+
+- Start and exit use a plain fade by default. The intro animation can be switched on.
+- The Power ring behaves as in Orbit.
+
 ## Orbit 7.30.9 - 28 Dec 2026
 
 - Fixed: opening Settings crashed Orbit when a menu layout had been saved on the setup page.

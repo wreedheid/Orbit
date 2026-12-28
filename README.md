@@ -157,7 +157,7 @@ A separate, small weather app made for the round screen. No account or key neede
 - Forecasts from Open-Meteo (KNMI's model in and around the Netherlands), with MET Norway as back-up.
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.13.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.13.2.zip),
+`app.json` once. By hand: [download Nimbus 1.14](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.14.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
