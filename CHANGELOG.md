@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.13.1 - 28 Dec 2026
+
+- Caching now shows after connected, every time you reconnect
+
 ## Orbit 7.30.3 - 28 Dec 2026
 
 - Speed: the screen is now only copied in RAM and written to the framebuffer once a frame (less work on
