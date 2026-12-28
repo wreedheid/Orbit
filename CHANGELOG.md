@@ -1,5 +1,23 @@
 # Changelog
 
+## Orbit 7.30.4 - 28 Dec 2026
+
+- Covers: Apple's iTunes Search is now tried first (when switched on), ahead of MusicBrainz/Cover Art
+  Archive and Wikipedia, instead of only as a last-resort backup.
+- Fixed: Storage mode's "writes a logs .zip" feature was writing it into the wrong place (a RAM folder,
+  not the card), so it never showed up. It now lands in the card's own apps/orbit/logs folder as intended.
+- Fixed: a settings label bug meant a lot of Settings rows were showing the PREVIOUS row's name since
+  7.30.2 (for example "Services" read as "Update"). Every row name is correct again.
+- USB DAC/Storage/Web setup now open on a double tap instead of a hold (holding put your thumb over the
+  ring, so you couldn't see it fill); the "tap again" hint now shows near the top of the screen instead of
+  the bottom, out from under your thumb.
+- Storage mode's connected screen has a calmer, breathing glow ring instead of the spinning comet.
+- New: a "Beta" section in Settings (System > Beta) for experimental features one at a time, starting with
+  a short suspend (sleep) test.
+- New: settings lists now loop when you keep scrolling past either end, instead of stopping.
+- New: the web setup page has a tab each for Relay and Nimbus (when installed), to change their
+  brightness/screen-off/startup-animation and to uninstall them.
+
 ## Relay 1.22 - 28 Dec 2026
 
 - The track list scrolls again.

@@ -58,7 +58,7 @@ figcaption{color:var(--dim);font-size:14px;margin-top:10px}
 <main id="top">
 <div class="hero"><h1>Orbit, a music player for the FiiO SNOWSKY DISC</h1>
 <img class="glow" src="orbit-hero.png" width="1200" height="1500" alt="Orbit screens on one glowing ring">
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip">Download Orbit 7.30.3</a><a class="btn alt" href="#features">See what it does</a></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.4.zip">Download Orbit 7.30.4</a><a class="btn alt" href="#features">See what it does</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
@@ -97,7 +97,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
   where the device supports it.</li>
 <li>Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.</li>
 <li>Send music to a network speaker with AirPlay, Chromecast or UPnP.</li>
-<li>USB DAC, Storage and Web setup need a short hold, so a stray touch does not start them.</li>
+<li>USB DAC, Storage and Web setup open on a double tap, so a stray touch does not start them.</li>
 <li><strong>USB DAC:</strong> use the DISC as your computer's sound card. It follows the computer's sample rate.</li>
 <li><strong>USB storage:</strong> open the card on your computer without taking it out. Orbit first puts a zip of its logs
   on the card, with passwords blanked.</li>
@@ -106,13 +106,14 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
   (also in FLAC), FIP, Groove Salad and Space Station Soma.</li>
 <li>Search for more stations on the setup page, or add your own in a text file.</li>
 <li><strong>News:</strong> today's stories in English from Kagi News, in the sections you pick. Read while the music plays.</li>
-</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/radio.jpg" alt="Internet radio"><figcaption>Internet radio</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/news.jpg" alt="News"><figcaption>News</figcaption></figure></div></div><div class="card "><div class="row"><div class="text"><h3>From your computer</h3><p>Hold <strong>Web setup</strong> on the DISC until its ring fills, and visit the address it shows.</p>
+</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/radio.jpg" alt="Internet radio"><figcaption>Internet radio</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/news.jpg" alt="News"><figcaption>News</figcaption></figure></div></div><div class="card "><div class="row"><div class="text"><h3>From your computer</h3><p>Double tap <strong>Web setup</strong> on the DISC, and visit the address it shows.</p>
 <ul>
 <li>Change the settings of the DISC from a bigger screen.</li>
 <li>Play the music on the DISC in your browser.</li>
 <li>Make and edit playlists, and search and save radio stations.</li>
 <li>Rearrange the menus by drag and drop: move, hide and rename entries.</li>
 <li>Download the logs, or upload an update.</li>
+<li>A tab each for Relay and Nimbus, when installed: brightness, screen-off, startup animation and uninstall.</li>
 </ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/websetup.jpg" alt="Web setup"><figcaption>Web setup</figcaption></figure></div></div><figure class="window"><div class="dots"><i></i><i></i><i></i></div><a href="screens/webconfig.jpg"><img loading="lazy" width="1100" height="980" src="screens/webconfig.jpg" alt="The Orbit setup page in a computer browser"></a><figcaption>The setup page in your browser (sample values)</figcaption></figure></div><div class="card row"><div class="text"><h3>Screen, power and looks</h3><ul>
 <li>Accent colours: White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
 <li>Follow the sun: full brightness by day, dimming through dusk at night.</li>
@@ -179,8 +180,9 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tr>
 </tbody>
 </table>
-<p>Settings are cards you flick through: Sound, Updates, Connect, Screen, Music &amp; news and System.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip">Download Orbit 7.30.3</a></p><p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
+<p>Settings are cards you flick through: Sound, Updates, Connect, Screen, Music &amp; news and System. Their lists loop past either end, and
+System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.4.zip">Download Orbit 7.30.4</a></p><p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.</p></div></section>
@@ -249,7 +251,7 @@ into <code>apps/orbit/</code> and try again.</p>
 <li>If a new version fails to start twice in a row, the previous one is put back.</li>
 </ul>
 <p>Version 6.7.3 or older: copy the new version to the card by hand, as under Install.</p></div></section><section id="setup-from-a-computer" class=""><h2>Setup from a computer</h2><div class="card "><ol>
-<li>On the DISC: open Settings and hold <strong>Web setup</strong> under the cards until the ring fills.</li>
+<li>On the DISC: open Settings and double tap <strong>Web setup</strong> under the cards.</li>
 <li>On a computer on the same Wi-Fi, open the address the DISC shows.</li>
 <li>Press <strong>Connect</strong> on the page, check that both show the same five stars,
    then press <strong>Allow</strong> on the DISC.</li>
@@ -265,9 +267,9 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for <strong>your whole library</strong>, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings &gt; Music &amp; news.
-  When MusicBrainz or the Cover Art Archive does not answer, Orbit looks for the cover on the album's Wikipedia page
-  and then in Apple's iTunes Search, which see the same artist and album names. Apple's source has its own switch in
-  Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.</li>
+  For a cover, Orbit asks Apple's iTunes Search first, then MusicBrainz and the Cover Art Archive, then the
+  album's Wikipedia page. Each one asked sees the same artist and album names. Apple's source has its own switch
+  in Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.</li>
 <li><strong>Follow the sun</strong> (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.</li>
 <li><strong>Stars in the air</strong> (on by default from 7.21; a one-time note has the off switch, and it is also in
@@ -294,8 +296,8 @@ Say in the issue that you have logs, and we will arrange a private way to send t
 <p>Orbit also keeps a few things on the DISC itself, in <code>/usr/data/disckit</code> (such as saved
 Wi-Fi keys and speaker pairings). Deleting the card folder does not remove them, and no way
 to remove them from the DISC has been tested.</p></div></section><section id="credits" class=""><h2>Credits</h2><div class="card "><p>News by <a href="https://news.kagi.com">Kagi News</a> (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
-Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive, with Wikipedia and
-Apple's iTunes Search as back-ups.
+Montserrat, Font Awesome and others. Online covers from Apple's iTunes Search, MusicBrainz and the
+Cover Art Archive, and Wikipedia.
 Magazine texts from Wikipedia (CC BY-SA).
 <code>orbit-bluealsa</code> (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
 <a href="https://github.com/wreedheid/Orbit/tree/third-party">source is on the third-party branch</a>. See <a href="https://github.com/wreedheid/Orbit/blob/main/THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>.</p></div></section><section id="terms" class=""><h2>Terms</h2><div class="card "><ul>

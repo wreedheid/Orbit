@@ -62,7 +62,7 @@ The screens come from the desktop simulator, with a sample library and generated
   where the device supports it.
 - Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.
 - Send music to a network speaker with AirPlay, Chromecast or UPnP.
-- USB DAC, Storage and Web setup need a short hold, so a stray touch does not start them.
+- USB DAC, Storage and Web setup open on a double tap, so a stray touch does not start them.
 - **USB DAC:** use the DISC as your computer's sound card. It follows the computer's sample rate.
 - **USB storage:** open the card on your computer without taking it out. Orbit first puts a zip of its logs
   on the card, with passwords blanked.
@@ -74,12 +74,13 @@ The screens come from the desktop simulator, with a sample library and generated
 - **News:** today's stories in English from Kagi News, in the sections you pick. Read while the music plays.
 
 ### From your computer
-Hold **Web setup** on the DISC until its ring fills, and visit the address it shows.
+Double tap **Web setup** on the DISC, and visit the address it shows.
 - Change the settings of the DISC from a bigger screen.
 - Play the music on the DISC in your browser.
 - Make and edit playlists, and search and save radio stations.
 - Rearrange the menus by drag and drop: move, hide and rename entries.
 - Download the logs, or upload an update.
+- A tab each for Relay and Nimbus, when installed: brightness, screen-off, startup animation and uninstall.
 
 ![The setup page in a computer browser, with sample values](pictures/webconfig.jpg)
 
@@ -111,11 +112,12 @@ Hold **Web setup** on the DISC until its ring fills, and visit the address it sh
 | Power in the pie menu: tap 3 times | Exit Orbit |
 | Power in the pie menu: tap 6 times | Power off |
 
-Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & news and System.
+Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & news and System. Their lists loop past either end, and
+System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.30.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.3.zip)**
+**[Download Orbit 7.30.4](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.4.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -208,7 +210,7 @@ Version 6.7.3 or older: copy the new version to the card by hand, as under Insta
 
 ## Setup from a computer
 
-1. On the DISC: open Settings and hold **Web setup** under the cards until the ring fills.
+1. On the DISC: open Settings and double tap **Web setup** under the cards.
 2. On a computer on the same Wi-Fi, open the address the DISC shows.
 3. Press **Connect** on the page, check that both show the same five stars,
    then press **Allow** on the DISC.
@@ -229,9 +231,9 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for **your whole library**, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings > Music & news.
-  When MusicBrainz or the Cover Art Archive does not answer, Orbit looks for the cover on the album's Wikipedia page
-  and then in Apple's iTunes Search, which see the same artist and album names. Apple's source has its own switch in
-  Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.
+  For a cover, Orbit asks Apple's iTunes Search first, then MusicBrainz and the Cover Art Archive, then the
+  album's Wikipedia page. Each one asked sees the same artist and album names. Apple's source has its own switch
+  in Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.
 - **Follow the sun** (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 - **Stars in the air** (on by default from 7.21; a one-time note has the off switch, and it is also in
@@ -273,8 +275,8 @@ to remove them from the DISC has been tested.
 ## Credits and third-party notices
 
 News by [Kagi News](https://news.kagi.com) (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
-Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive, with Wikipedia and
-Apple's iTunes Search as back-ups.
+Montserrat, Font Awesome and others. Online covers from Apple's iTunes Search, MusicBrainz and the
+Cover Art Archive, and Wikipedia.
 Magazine texts from Wikipedia (CC BY-SA).
 `orbit-bluealsa` (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
 [source is on the third-party branch](https://github.com/wreedheid/Orbit/tree/third-party). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
