@@ -15,6 +15,9 @@ The screens come from the desktop simulator, with a sample library and generated
 ## Features
 
 ### Your library
+
+![The home menu and the A-Z dial](pictures/strip-library.png)
+
 - Plays the files on your TF card. It picks up FLAC, MP3, WAV, AAC and M4A, ALAC, Ogg, Opus, APE, WavPack,
   AIFF, DSD and WMA files. Decoding is done by the DISC's own library, and not every format has been tried.
 - Browse by Artists, Albums, Genres, Favorites, Playlists or Folders.
@@ -23,6 +26,9 @@ The screens come from the desktop simulator, with a sample library and generated
 - Coming from the older app Spin, your settings, library and stations are copied over.
 
 ### Covers
+
+![Cover flow and the album magazine](pictures/strip-covers.png)
+
 - **Cover flow:** flick through your albums. Buttons jump to the start and the end.
 - **Album roulette:** the first card of the cover flow. The covers flip past and the album they land on plays.
 - **Choose a cover:** hold an album > Cover, and pick the picture from the file, the folder or online.
@@ -30,6 +36,9 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Album magazine:** a page for the record with round buttons for the story, the artist, the tracks and the facts.
 
 ### Now Playing
+
+![Now Playing and the equaliser](pictures/strip-sound.png)
+
 - Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
 - The format of the song is shown at the top, and when it reaches the output untouched it says bit-perfect.
 - Seek by dragging along the rim, or jump 10 seconds back and forward from the pie menu.
@@ -74,6 +83,9 @@ Hold **Web setup** on the DISC until its ring fills, and visit the address it sh
 - Download the logs, or upload an update.
 
 ### Screen, power and looks
+
+![Settings cards and the charging screen](pictures/strip-screen.png)
+
 - Accent colours: White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
 - Follow the sun: full brightness by day, dimming through dusk at night.
 - Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.
