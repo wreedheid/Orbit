@@ -1,5 +1,13 @@
 # Changelog
 
+## Orbit 7.30.5 - 28 Dec 2026
+
+- Calmer Settings menu: dropped the left-edge "depth ring" decoration and the stacked breadcrumb line (each
+  screen now shows just the one title). In a boxed list (Sound, Tone, Playback, DAC and the like), only the
+  centred row shows a box now; the rest are plain, centred, dimmed text with no chevron.
+- New: a soft gradient and a few small, quietly twinkling stars behind every Settings screen below the top
+  list.
+
 ## Nimbus 1.13.2 - 28 Dec 2026
 
 - UV page: the glow at the top now shows today's peak UV, and the glint shows the sun still to come.
