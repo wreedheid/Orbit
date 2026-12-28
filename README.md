@@ -6,7 +6,7 @@ A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See [Terms](#terms).
 
-![Orbit on the SNOWSKY DISC: Now Playing in the middle, with cover flow, library, settings and the A-Z dial around it](orbit-hero.png)
+![Orbit on the SNOWSKY DISC: Now Playing, cover flow, album magazine, equaliser, settings and the charging screen on one ring](orbit-hero.png)
 
 The screens come from the desktop simulator, with a sample library and generated covers.
 
@@ -108,6 +108,8 @@ Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the downlo
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.
+
+![The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather](orbit-apps.png)
 
 ## Relay (formerly Beam)
 
