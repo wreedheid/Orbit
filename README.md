@@ -117,7 +117,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.30.5](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.5.zip)**
+**[Download Orbit 7.30.7](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.7.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -138,9 +138,9 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - Shows the same covers as Orbit and uses the Wi-Fi networks Orbit saved.
 - It does not play on the DISC's own headphone output.
 
-**Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/beam` and tap
-`app.json` once. By hand: [download Relay 1.22](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.22.zip),
-copy `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
+**Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
+`app.json` once. By hand: [download Relay 1.23](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.23.zip),
+copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
 

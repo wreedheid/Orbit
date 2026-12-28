@@ -1,5 +1,26 @@
 # Changelog
 
+## Orbit 7.30.7 - 28 Dec 2026
+
+- Play key: what 1 press and 2 presses do is swapped.
+- Volume keys: auto-repeat while a key is held is limited to about 11 steps a second.
+- The ring on USB DAC/Storage/Web setup fills in smoothly on the first tap.
+- Loudness: new Light setting (Off, Light, Full).
+- Removed: the radio ring's Ticks style and the A-Z "orbit track".
+- Cover flow: the jump-to-start/end buttons are easier to hit.
+- Charging screen: shows again after 10 seconds off the charger (was 30).
+- A full or 80 % capped battery on the charger now counts as plugged in (charge mark).
+- Web setup: after Close it stays closed, also with "Setup page always reachable".
+- Bluetooth: the spinning ring also shows while connecting.
+- Hardware probe and Power test say what they are for.
+- Relay now installs in apps/relay. Updating Relay moves apps/beam there; then tap apps/relay/app.json once
+  and remove the old entry under App management.
+
+## Relay 1.23 - 28 Dec 2026
+
+- Relay now lives in `apps/relay`. After updating, tap `apps/relay/app.json` once and remove the old entry under
+  App management.
+
 ## Orbit 7.30.5 - 28 Dec 2026
 
 - Calmer Settings menu: dropped the left-edge "depth ring" decoration and the stacked breadcrumb line (each
