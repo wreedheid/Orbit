@@ -1,6 +1,6 @@
 format=1
-version=7.30.4
-file=orbit-7.30.4.zip
-size=3510098
-sha256=a55be517cc7dde644a5e1c70a809018e11045657e21ac2b4535399fcc4435e6e
-notes=7.30.4: Apple cover search as default source, Relay/Nimbus web setup tabs, Beta section (suspend test), looping settings lists, fixed Storage-mode logs zip, fixed mislabeled settings, double-tap instead of hold for DAC/Storage/Web
+version=7.30.5
+file=orbit-7.30.5.zip
+size=3510692
+sha256=0b7b92123f7fa39de9d741644f7c6b4073995671ddd1d230c8ea91a145a9031e
+notes=7.30.5: calmer Settings menu - no depth rings, box only on the centred row, soft gradient + quiet stars on deeper screens
