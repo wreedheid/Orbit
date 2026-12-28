@@ -1,6 +1,6 @@
 format=1
-version=7.30
-file=orbit-7.30.zip
-size=3493639
-sha256=2dd53125f8fdc0f42be9e4d7aee91ce141d2fb6946609fdea7f8d21c1e1ec637
-notes=New Settings cover flow, cover search fix, gentler Follow the sun
+version=7.30.2
+file=orbit-7.30.2.zip
+size=3499309
+sha256=497de0714b6ca58685224bb9fc002c59f7a528f09acbc32318850cb0e8a5393a
+notes=Sound fix (match volume), Apple cover backup, Relay rename, storage-mode log zip
