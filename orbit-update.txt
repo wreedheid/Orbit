@@ -1,6 +1,6 @@
 format=1
-version=7.30.3
-file=orbit-7.30.3.zip
-size=3506433
-sha256=fd9050b05cd7b3eee234d1da053da3917f97b4c3347d68633bbaa50b1b8ef264
-notes=Speed, hold-to-enable DAC/Storage/Web setup, LCD visualiser, blurred-cover Now Playing
+version=7.30.4
+file=orbit-7.30.4.zip
+size=3510098
+sha256=a55be517cc7dde644a5e1c70a809018e11045657e21ac2b4535399fcc4435e6e
+notes=7.30.4: Apple cover search as default source, Relay/Nimbus web setup tabs, Beta section (suspend test), looping settings lists, fixed Storage-mode logs zip, fixed mislabeled settings, double-tap instead of hold for DAC/Storage/Web
