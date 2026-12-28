@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.21 - 28 Dec 2026
+
+- A new intro and outro.
+
 ## Orbit 7.30.2 - 28 Dec 2026
 
 - Sound: every tone preset, crossfeed, Space and Loudness now plays at the same volume as everything off
