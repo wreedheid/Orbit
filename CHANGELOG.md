@@ -1,5 +1,28 @@
 # Changelog
 
+## Orbit 7.30.2 - 28 Dec 2026
+
+- Sound: every tone preset, crossfeed, Space and Loudness now plays at the same volume as everything off
+  (previously up to 9 dB quieter). Loudness adds much less extra bass than before.
+- Covers: Apple's iTunes Search is now a second backup source (after Wikipedia), used knowingly outside
+  Apple's own promotional terms. It can be switched off in Settings (falls back to MusicBrainz/Cover Art
+  Archive/Wikipedia only). When it supplies a cover, the album's Apple Music link is saved and shown on
+  the web setup page, credited as "Apple credits".
+- Relay (the separate AirPlay/UPnP/Cast app, formerly called Beam) is now called Relay on Orbit's screens
+  and in Orbit's Install page too.
+- Storage mode now writes a .zip of the app's logs (with passwords/secrets blanked) into the log folder
+  before handing the card to your computer.
+
+## Orbit 7.30.1 - 28 Dec 2026
+
+- Online covers have a backup: when MusicBrainz or the Cover Art Archive doesn't answer, Orbit looks on the
+  album's Wikipedia page. No key; only the artist and album name are sent.
+- The cover screen says what went wrong (no Wi-Fi, can't connect, or the server's error), and shows that it is
+  searching again when you tap retry.
+- A busy MusicBrainz is asked again up to four more times. If the big picture can't be fetched, a small copy
+  from archive.org is used.
+- The cover screen offers at most five pictures, and online ones only when they are about square.
+
 ## Nimbus 1.13 - 28 Dec 2026
 
 - The status label shows caching while data is saved after connecting

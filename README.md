@@ -23,7 +23,7 @@ Screens are from the desktop simulator, with a made-up music library.
 
 ## Download
 
-**[Download Orbit 7.30](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.zip)**
+**[Download Orbit 7.30.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.2.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -137,6 +137,9 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
   the charger is in, for **your whole library**, so those services then see the artist and album names of
   everything on your card. It can all be switched off in Settings > Music & news.
+  When MusicBrainz or the Cover Art Archive does not answer, Orbit looks for the cover on the album's Wikipedia page
+  and then in Apple's iTunes Search, which see the same artist and album names. Apple's source has its own switch in
+  Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.
 - **Follow the sun** (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 - **Stars in the air** (on by default from 7.21; a one-time note has the off switch, and it is also in
@@ -178,7 +181,8 @@ to remove them from the DISC has been tested.
 ## Credits and third-party notices
 
 News by [Kagi News](https://news.kagi.com) (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
-Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive.
+Montserrat, Font Awesome and others. Online covers from MusicBrainz and the Cover Art Archive, with Wikipedia and
+Apple's iTunes Search as back-ups.
 Magazine texts from Wikipedia (CC BY-SA).
 `orbit-bluealsa` (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
 [source is on the third-party branch](https://github.com/wreedheid/Orbit/tree/third-party). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
