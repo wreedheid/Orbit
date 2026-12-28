@@ -41,8 +41,7 @@ The screens come from the desktop simulator, with a sample library and generated
 - Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
 - The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.
 - The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu.
-- Choose what shows behind it: a soft mist in your accent colour, LCD-style visualiser bars, a blurred
-  bleed of the album cover, or nothing extra.
+- A soft mist in your accent colour behind it, which you can switch off.
 - Square cover or a spinning round record, and two looks for a paused song.
 - Queue songs to play next, shuffle, repeat one or all, and a sleep timer that pauses or powers off.
 - Gapless playback, optional crossfade, and ReplayGain per track or per album.
@@ -116,7 +115,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.30.9](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.30.9.zip)**
+**[Download Orbit 7.31](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.31.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -232,7 +231,7 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   everything on your card. It can all be switched off in Settings > Music & news.
   For a cover, Orbit asks Apple's iTunes Search first (radio songs included), then MusicBrainz and the Cover Art Archive, then the
   album's Wikipedia page. Each one asked sees the same artist and album names. Apple's source has its own switch
-  in Settings. It is used outside Apple's stated promotional terms, and Orbit is not affiliated with or endorsed by Apple.
+  in Settings. Covers come from Apple's iTunes Search. Each one links to its album on Apple Music.
 - **Follow the sun** (100 % by day, dimming through dusk to 35 % at night) needs your place. You can type it on the setup page; otherwise the DISC can ask
   GeoJS once, which sees your public IP address. Only a position rounded to 0.1 degree is kept, on the DISC.
 - **Stars in the air** (on by default from 7.21; a one-time note has the off switch, and it is also in

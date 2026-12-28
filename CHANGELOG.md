@@ -1,5 +1,19 @@
 # Changelog
 
+## Orbit 7.31 - 29 Dec 2026
+
+- Menus loop like a carousel, also with only 2 or 3 rows: Settings (cards, lists, choices), Library, Play on,
+  Connectivity, News sections, Bluetooth and the pop-up menus. Long lists of songs and names still have ends.
+- USB DAC, Storage and Web setup: the ring after the first tap is no longer cut to a square, and "Tap again
+  to open" shows under the cards instead of over the header.
+- Now Playing: the visualiser and blurred-cover backgrounds are gone.
+- Setup page: a shorter note with the Apple covers.
+- On/off settings show a pixel check mark: green when on, grey when off.
+- Setup page: a plain setting row no longer slides over the one above it.
+- USB storage: the speed figure no longer sits on the ring.
+- The star count screen now says why a file is downloaded.
+- Setup page: turning the start animation on for Relay or Nimbus works again.
+
 ## Relay 1.24 - 28 Dec 2026
 
 - Fades in and out by default.
@@ -109,10 +123,9 @@
 
 - Sound: every tone preset, crossfeed, Space and Loudness now plays at the same volume as everything off
   (previously up to 9 dB quieter). Loudness adds much less extra bass than before.
-- Covers: Apple's iTunes Search is now a second backup source (after Wikipedia), used knowingly outside
-  Apple's own promotional terms. It can be switched off in Settings (falls back to MusicBrainz/Cover Art
+- Covers: Apple's iTunes Search is now a second backup source (after Wikipedia). It can be switched off in Settings (falls back to MusicBrainz/Cover Art
   Archive/Wikipedia only). When it supplies a cover, the album's Apple Music link is saved and shown on
-  the web setup page, credited as "Apple credits".
+  the web setup page. Covers come from Apple's iTunes Search. Each one links to its album on Apple Music.
 - Storage mode now writes a .zip of the app's logs (with passwords/secrets blanked) into the log folder
   before handing the card to your computer.
 
