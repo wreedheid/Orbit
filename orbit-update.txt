@@ -1,6 +1,6 @@
 format=1
-version=7.32
-file=orbit-7.32.zip
-size=3858085
-sha256=51b9d06add1866d01c01216ffe4aeb023cce30fd5d85ded01c3120cbf7416044
-notes=Battery % at the top. Home no longer loops (Settings, Screen, Look turns it on). Charge-up animation after a replug. Storage mode: glowing ring, green screen more reliably. Apple Music badge on the setup page.
+version=7.32.1
+file=orbit-7.32.1.zip
+size=3858426
+sha256=e51caaede6aeabca7ae54f6059a590a20fcdd81c0dd28faf6437fa8aa90f537e
+notes=Album roulette starts from its card and runs up to speed. The battery mark shows only on Home, Now Playing and the pie menu; unplugged, a dot goes from green to red as it drains.
