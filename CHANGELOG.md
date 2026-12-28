@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.22 - 28 Dec 2026
+
+- The track list scrolls again.
+
 ## Nimbus 1.13.1 - 28 Dec 2026
 
 - Caching now shows after connected, every time you reconnect
