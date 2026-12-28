@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.13 - 28 Dec 2026
+
+- The status label shows caching while data is saved after connecting
+
 ## Relay 1.20 (formerly Beam) - 28 Dec 2026
 
 - Beam is now called Relay. New intro and outro.
