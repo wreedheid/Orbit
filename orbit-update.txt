@@ -1,6 +1,6 @@
 format=1
-version=7.30.2
-file=orbit-7.30.2.zip
-size=3499309
-sha256=497de0714b6ca58685224bb9fc002c59f7a528f09acbc32318850cb0e8a5393a
-notes=Sound fix (match volume), Apple cover backup, Relay rename, storage-mode log zip
+version=7.30.3
+file=orbit-7.30.3.zip
+size=3506433
+sha256=fd9050b05cd7b3eee234d1da053da3917f97b4c3347d68633bbaa50b1b8ef264
+notes=Speed, hold-to-enable DAC/Storage/Web setup, LCD visualiser, blurred-cover Now Playing
