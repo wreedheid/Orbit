@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.30.9 - 28 Dec 2026
+
+- Fixed: opening Settings crashed Orbit when a menu layout had been saved on the setup page.
+
 ## Orbit 7.30.8 - 28 Dec 2026
 
 - Start and exit: a plain fade is now the default. The animations are still in Settings > Look.
