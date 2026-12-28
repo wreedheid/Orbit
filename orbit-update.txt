@@ -1,6 +1,6 @@
 format=1
-version=7.30.8
-file=orbit-7.30.8.zip
-size=3820081
-sha256=017ae3e05909c421d441729132e5db96454e2864737c0607c0a0ae7c2a350575
-notes=start and exit tunes fixed, Bluetooth messages, on/off switches, missing menu rows are back, fade in and out by default, radio covers, AirPlay wake, fewer MusicBrainz busy errors
+version=7.30.9
+file=orbit-7.30.9.zip
+size=3820739
+sha256=277ae126370c972788d7938686fc9f57533d904621ad85fe23ee2bfdbc2e5849
+notes=fixes a crash when opening Settings with a saved menu layout
