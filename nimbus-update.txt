@@ -1,6 +1,6 @@
 format=1
-version=1.13.2
-file=nimbus-1.13.2.zip
-size=2158890
-sha256=f251cb24e7555f36907cbb4b60f9bab4b24955d810aa1e7fed0d1a291611038c
-notes=UV page: the glow shows how strong the sun gets today, the glint shows the sun still to come
+version=1.14
+file=nimbus-1.14.zip
+size=2159144
+sha256=80709b5e72df58bbf1c0b9d6b0fd124d73660f435df083f9647cc2bb450b1361
+notes=Fade in and out is now the default (intro animation: switch it on under Brightness). Power ring as in Orbit
