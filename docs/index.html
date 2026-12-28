@@ -44,11 +44,12 @@ figcaption{color:var(--dim);font-size:14px;margin-top:10px}
 .glow{mix-blend-mode:screen;border-radius:0}
 .mist{position:fixed;inset:-25vmax;z-index:-1;pointer-events:none;overflow:hidden}
 .mist i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;opacity:.42;animation:drift 26s ease-in-out infinite alternate;will-change:transform}
-.mist i:nth-child(1){left:-10%;top:-5%;background:radial-gradient(closest-side,#4a5cff,transparent)}
-.mist i:nth-child(2){right:-8%;top:18%;background:radial-gradient(closest-side,#8d35e8,transparent);animation-duration:34s;animation-delay:-9s}
-.mist i:nth-child(3){left:5%;bottom:-8%;background:radial-gradient(closest-side,#128fb4,transparent);animation-duration:41s;animation-delay:-17s}
-.mist i:nth-child(4){right:12%;bottom:8%;background:radial-gradient(closest-side,#3b2bb0,transparent);animation-duration:30s;animation-delay:-4s}
-@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(14vmax,-9vmax) scale(1.18)}100%{transform:translate(-11vmax,12vmax) scale(.9)}}
+.mist i:nth-child(1){left:-10%;top:-5%;background:radial-gradient(closest-side,#5366ff,transparent);animation-duration:11s}
+.mist i:nth-child(2){right:-8%;top:18%;background:radial-gradient(closest-side,#a040ff,transparent);animation-name:drift2;animation-duration:14s;animation-delay:-5s}
+.mist i:nth-child(3){left:5%;bottom:-8%;background:radial-gradient(closest-side,#12a8cc,transparent);animation-duration:17s;animation-delay:-8s}
+.mist i:nth-child(4){right:12%;bottom:8%;background:radial-gradient(closest-side,#4a35d8,transparent);animation-name:drift2;animation-duration:9s;animation-delay:-3s}
+@keyframes drift{0%{transform:translate(0,0) scale(1);opacity:.35}33%{transform:translate(30vmax,8vmax) scale(1.3,.8);opacity:.6}66%{transform:translate(12vmax,30vmax) scale(.75,1.15);opacity:.35}100%{transform:translate(-14vmax,10vmax) scale(1.15);opacity:.55}}
+@keyframes drift2{0%{transform:translate(0,0) scale(1.1);opacity:.55}33%{transform:translate(-28vmax,14vmax) scale(.8,1.25);opacity:.3}66%{transform:translate(-10vmax,-24vmax) scale(1.3,.85);opacity:.6}100%{transform:translate(16vmax,-8vmax) scale(.9);opacity:.4}}
 @media(prefers-reduced-motion:reduce){.mist i{animation:none} html{scroll-behavior:auto}}
 @media(max-width:600px){nav{gap:14px;padding:12px 14px;font-size:15px} .card{padding:18px} .shots:not(.n1) figure{flex-basis:40%}}
 </style></head><body>
