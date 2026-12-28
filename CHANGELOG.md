@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.13.2 - 28 Dec 2026
+
+- UV page: the glow at the top now shows today's peak UV, and the glint shows the sun still to come.
+
 ## Orbit 7.30.4 - 28 Dec 2026
 
 - Covers: Apple's iTunes Search is now tried first (when switched on), ahead of MusicBrainz/Cover Art
