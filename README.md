@@ -30,16 +30,17 @@ Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the downlo
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.
 
-## Beam
+## Relay (formerly Beam)
 
-Beam is a separate, small app that shows your albums and plays them on a UPnP, Cast or AirPlay speaker. It is new.
+Relay is a separate, small app that shows your albums and plays them on a UPnP, Cast or AirPlay speaker. It is new.
+It was called Beam until version 1.19. Its folder on the card is still `apps/beam`, so updates and settings carry over.
 
-- From Orbit: Settings > Updates > **Install Beam**. Then open the File browser, go to
+- From Orbit: Settings > Updates > **Install Beam** (Orbit 7.30 still uses the old name). Then open the File browser, go to
   `apps/beam` and tap `app.json` once.
-- By hand: [download Beam 1.19](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.19.zip), copy
+- By hand: [download Relay 1.20](https://raw.githubusercontent.com/wreedheid/Orbit/updates/beam-1.20.zip), copy
   `apps/beam` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
-The same [terms](#terms) as for Orbit apply to Beam. Its third-party notices are inside the download.
+The same [terms](#terms) as for Orbit apply to Relay. Its third-party notices are inside the download.
 
 ## Nimbus
 
@@ -103,7 +104,7 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 - Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
   and then every hour. It does not switch Wi-Fi on by itself.
 - To check by hand: Settings > Updates > Check for updates.
-- Settings > Updates > **Update all** updates the installed apps (Beam, Nimbus) and then Orbit in one go.
+- Settings > Updates > **Update all** updates the installed apps (Relay, Nimbus) and then Orbit in one go.
 - Settings > Updates > **Services** shows which online services Orbit uses are up or down. Opening that page
   contacts each of them once, so each sees your public IP address.
 - Nothing is installed until you press **Install**. The battery must be at 30 % or more.
@@ -115,7 +116,7 @@ Version 6.7.3 or older: copy the new version to the card by hand, as under Insta
 
 ## Setup from a computer
 
-1. On the DISC: open Settings and tap **Web setup** at the top.
+1. On the DISC: open Settings and tap **Web setup** under the cards.
 2. On a computer on the same Wi-Fi, open the address the DISC shows.
 3. Press **Connect** on the page, check that both show the same five stars,
    then press **Allow** on the DISC.

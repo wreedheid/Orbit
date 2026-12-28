@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.20 (formerly Beam) - 28 Dec 2026
+
+- Beam is now called Relay. New intro and outro.
+
 ## Nimbus 1.12.2 - 27 Dec 2026
 
 - The connecting label sits a bit higher, clear of the city name
