@@ -1,6 +1,6 @@
 format=1
-version=1.12.2
-file=nimbus-1.12.2.zip
-size=2158346
-sha256=dea411dcc6124c5e0b114f4cd503bd5507d2cdae12b4b855c7fe32a042e832dc
-notes=The connecting label sits a bit higher, clear of the city name
+version=1.13
+file=nimbus-1.13.zip
+size=2158645
+sha256=606aa024b2680fd69d2b5ff08be5deb7fde39080ef311159035e34df3cde26d6
+notes=The status label shows caching while data is saved after connecting
