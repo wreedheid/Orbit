@@ -1,6 +1,6 @@
 format=1
-version=1.23
-file=relay-1.23.zip
-size=1438726
-sha256=e28bf398f35cde76d38756aebb3313f9ff6859d12b73f6f219c787a7b12bc553
-notes=Relay now lives in apps/relay. After updating, tap apps/relay/app.json once.
+version=1.24
+file=relay-1.24.zip
+size=1438560
+sha256=4cc6691d0aff3dbef22605f722be79c710942eb126a96bdd73c26a22f0668700
+notes=Fades in and out by default; the animation is on the Brightness screen. AirPlay tries harder to wake a speaker.
