@@ -91,7 +91,8 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 - Follow the sun: full brightness by day, dimming through dusk at night.
 - Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.
 - While charging: a charging screen, and after a minute a desk clock that dims at night.
-- Battery percentage at the top of Home and Now Playing, with a bolt while charging.
+- Battery percentage on Home, Now Playing and the pie menu, with a bolt while charging. Off the charger a dot
+  goes from green to red as the battery drains.
 - The Home list stops at both ends. Settings > Screen > Look > Home screen loops makes it go round.
 - Battery saver, a lower frame rate on battery, radios off when idle and power off when idle.
 - Start and exit with a plain fade and short sounds. The animations can be switched on in Settings > Look.
@@ -117,7 +118,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.32](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.32.zip)**
+**[Download Orbit 7.32.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.32.1.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)

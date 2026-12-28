@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.32.1 - 28 Dec 2026
+
+- Album roulette: the spin starts from the card as it stands, with a short run-up.
+- The battery and charging mark shows only on Home, Now Playing and the pie menu.
+- Off the charger it has a dot: green when full, fading through yellow and orange to red at 10 %.
+
 ## Orbit 7.32 - 28 Dec 2026
 
 - Battery % at the top of Home and Now Playing, with a bolt while charging. It was hidden there before.
