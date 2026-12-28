@@ -1,6 +1,6 @@
 format=1
-version=7.30.9
-file=orbit-7.30.9.zip
-size=3820739
-sha256=277ae126370c972788d7938686fc9f57533d904621ad85fe23ee2bfdbc2e5849
-notes=fixes a crash when opening Settings with a saved menu layout
+version=7.31
+file=orbit-7.31.zip
+size=3818948
+sha256=f80339e391ea42b9138a8f250b6774a185e10802aca2fb2ef8ac5ae2aa57d055
+notes=Menus loop like a carousel. Pixel check marks. Clean single tap on USB DAC, Storage and Web setup. Visualiser and blurred cover removed. Setup page fixes.
