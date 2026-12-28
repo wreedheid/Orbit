@@ -10,7 +10,7 @@ speakers or hearing are damaged. See [Terms](#terms).
 
 The screens come from the desktop simulator, with a sample library and generated covers.
 
-**Jump to:** [Download](#download) · [Features](#features) · [Controls](#controls) · [Relay](#relay-formerly-beam) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**Jump to:** [Download](#download) · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 ## Features
 
@@ -123,10 +123,10 @@ This has not been tried on a new DISC.
 
 ![The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather](orbit-apps.png)
 
-## Relay (formerly Beam)
+## Relay
 
 A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.
-It was called Beam until version 1.19. Its folder on the card is still `apps/beam`, so updates and settings carry over.
+Its folder on the card is `apps/beam`.
 
 - Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.
 - A player with track list, volume screen and progress round the rim.

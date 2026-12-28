@@ -42,7 +42,7 @@
 
 - The status label shows caching while data is saved after connecting
 
-## Relay 1.20 (formerly Beam) - 28 Dec 2026
+## Relay 1.20 - 28 Dec 2026
 
 - Beam is now called Relay. New intro and outro.
 
@@ -60,11 +60,11 @@
 - Follow the sun no longer darkens so early: full by day, dimming through dusk to 35 % at night.
 - Setup page: the menu editor describes the new layout.
 
-## Beam 1.19 - 27 Dec 2026
+## Relay 1.19 - 27 Dec 2026
 
 - New: A-Z jump on Albums. Covers now match Orbit, including the ones you picked there.
 
-## Beam 1.18 - 27 Dec 2026
+## Relay 1.18 - 27 Dec 2026
 
 - Songs without ReplayGain tags play at an even volume once Orbit 7.29 has measured them. Fast volume key presses no longer get lost.
 
@@ -87,7 +87,7 @@
 - Fixed: the roulette shows all its covers, long titles stay on one line, the charge mark keeps clear
   of artwork, the desk clock mist sits further in.
 
-## Beam 1.17 - 27 Dec 2026
+## Relay 1.17 - 27 Dec 2026
 
 - Power taps: exit only when you stop at 3, power off on the 6th. Stopping at 4 or 5 does nothing.
 
@@ -105,7 +105,7 @@
 
 - Power taps fill a ring round the rim; 3 taps exit, 6 power off (was 5).
 
-## Beam 1.16 - 27 Dec 2026
+## Relay 1.16 - 27 Dec 2026
 
 - Power taps now fill a ring round the edge. 3 taps exit, 3 more power off.
 
@@ -122,24 +122,24 @@
 
 - Fade in now takes as long as fade out.
 
-## Beam 1.15 - 26 Dec 2026
+## Relay 1.15 - 26 Dec 2026
 
-- The fade in now takes as long as the fade out, with a fix aimed at the white flash when Beam starts.
+- The fade in now takes as long as the fade out, with a fix aimed at the white flash when Relay starts.
 
 ## Orbit 7.25 - 26 Dec 2026
 
 - Fades (with the startup or exit animation off) are slower. The fade in no longer jumps in.
 - On exit or power off from the pie menu, the menu stays on screen and fades with everything else.
-- New Beam icon on the install page.
+- New Relay icon on the install page.
 
 ## Nimbus 1.11.2 - 26 Dec 2026
 
 - Slower fade out with the menu in view.
 - A real fade in instead of a pop.
 
-## Beam 1.14 - 26 Dec 2026
+## Relay 1.14 - 26 Dec 2026
 
-- Softer, slower fades with intro and outro off. The pie menu stays visible while Beam fades out.
+- Softer, slower fades with intro and outro off. The pie menu stays visible while Relay fades out.
 
 ## Orbit 7.24 - 26 Dec 2026
 
@@ -150,9 +150,9 @@
 
 - With intro and outro off, the app now fades in and fades out to black.
 
-## Beam 1.13 - 26 Dec 2026
+## Relay 1.13 - 26 Dec 2026
 
-- New icon. With intro and outro off, Beam now fades in and out. Brightness screen text no longer overlaps.
+- New icon. With intro and outro off, Relay now fades in and out. Brightness screen text no longer overlaps.
 
 ## Orbit 7.23 - 26 Dec 2026
 
@@ -163,7 +163,7 @@
 
 - New switch on the Brightness screen: intro and outro on or off.
 
-## Beam 1.12 - 26 Dec 2026
+## Relay 1.12 - 26 Dec 2026
 
 - Intro and outro can be switched off, on the Brightness screen.
 
@@ -222,11 +222,11 @@ keeps drifting when paused.
 
 - Brightness screen: the back button sits a bit lower.
 
-## Beam 1.11 - 26 Dec 2026
+## Relay 1.11 - 26 Dec 2026
 
 - The back button on the Brightness and volume screens sits a bit lower.
 
-## Beam 1.10 - 26 Dec 2026
+## Relay 1.10 - 26 Dec 2026
 
 - Wakes sleeping speakers. Brightness fixed. Back button, Disconnect in the menu, cover opens the track list. Even volume between albums.
 
@@ -260,7 +260,7 @@ keeps drifting when paused.
 - While the charger is in (Online covers on, Wi-Fi up), the magazines of your
   whole library are fetched in the background and kept on the card.
 
-## Beam 1.9 - 26 Dec 2026
+## Relay 1.9 - 26 Dec 2026
 
 - The aurora keeps moving while you scroll. Softer glow round Connect.
 
@@ -301,17 +301,17 @@ keeps drifting when paused.
 
 ## Orbit 7.11.1 - 26 Dec 2026
 
-- Settings > Updates > Update all: updates the installed apps (Beam, Nimbus) and then Orbit in one go.
+- Settings > Updates > Update all: updates the installed apps (Relay, Nimbus) and then Orbit in one go.
 - Album magazine: a swipe that starts on the empty back cover turns the page.
 - The story and artist pages load before the back cover.
 - It says so when the back cover could not be fetched.
 
-## Beam 1.8 - 26 Dec 2026
+## Relay 1.8 - 26 Dec 2026
 
 - Moving aurora mist in the background.
 - New glass Connect button with an aurora rim.
 
-## Beam 1.7 - 26 Dec 2026
+## Relay 1.7 - 26 Dec 2026
 
 - Back and forward buttons in the album view, as in Orbit.
 
@@ -338,7 +338,7 @@ keeps drifting when paused.
 
 ## Orbit 7.10.1 - 26 Dec 2026
 
-- Updates: Beam shows its current icon and description.
+- Updates: Relay shows its current icon and description.
 
 ## Nimbus 1.6 - 26 Dec 2026
 
@@ -360,21 +360,21 @@ keeps drifting when paused.
 
 - The comet on the charging screen has smooth edges.
 - Battery: the percentage now comes from the DISC's own battery gauge.
-- Updates has its own place on the first Settings page, with Orbit, Beam
+- Updates has its own place on the first Settings page, with Orbit, Relay
   and Nimbus together.
 - Cover flow: holding an album offers the Magazine or Add to playlist.
 
-## Beam 1.6 - 25 Dec 2026
+## Relay 1.6 - 25 Dec 2026
 
 - Brightness in the swipe-down menu.
 - Battery percentage from the DISC fuel gauge.
 - Smoother rings.
 
-## Beam 1.5.3 - 25 Dec 2026
+## Relay 1.5.3 - 25 Dec 2026
 
 - New icon: speaker in the Orbit ring
 
-## Beam 1.5.2 - 25 Dec 2026
+## Relay 1.5.2 - 25 Dec 2026
 
 - Joins whichever saved Wi-Fi network is in range
 
@@ -392,7 +392,7 @@ keeps drifting when paused.
 
 - New look: the answer in clock times; Every screen redrawn, black with one ring; Pollen removed
 
-## Beam 1.5.1 - 25 Dec 2026
+## Relay 1.5.1 - 25 Dec 2026
 
 - Volume moves in steps of 5
 
@@ -427,9 +427,9 @@ keeps drifting when paused.
 
 ## 7.8 - 25 Dec 2026
 
-- A fuller Beam page: your version and the newest one, what's new, a
+- A fuller Relay page: your version and the newest one, what's new, a
   progress ring with Cancel, and clear steps when it is done.
-- Orbit now tells you when a newer Beam is out.
+- Orbit now tells you when a newer Relay is out.
 - The layered menu look is for Settings only.
 - A speaker chosen while nothing plays no longer plays on the DISC instead.
 
@@ -440,36 +440,36 @@ keeps drifting when paused.
 - The screen you came from is named above the title.
 - Artists A-Z: smoother picking, and no scroll line over the letters.
 
-## Beam 1.5 - 25 Dec 2026
+## Relay 1.5 - 25 Dec 2026
 
 - Now plays to UPnP and Cast speakers as well as AirPlay, in one speaker list.
 - Hold a speaker name to use AirPlay for albums without gaps.
 
-## Beam 1.4.1 - 25 Dec 2026
+## Relay 1.4.1 - 25 Dec 2026
 
 - New icon.
 
-## Beam 1.4 - 25 Dec 2026
+## Relay 1.4 - 25 Dec 2026
 
 - Album player with back and next, track list, volume screen, new icon.
 
-## Beam 1.3 - 25 Dec 2026
+## Relay 1.3 - 25 Dec 2026
 
 - Fix: on some network speakers the volume keys now set the speaker's own volume.
 
-## Beam 1.2 - 25 Dec 2026
+## Relay 1.2 - 25 Dec 2026
 
 - Cancel button on the speaker screen.
 - Aurora glow round the swipe-down menu.
 
-## Beam 1.1 - 25 Dec 2026
+## Relay 1.1 - 25 Dec 2026
 
 - Speaker search is now just the ring and the words; stronger ring colours; no comet.
 
 ## 7.6.2 - 25 Dec 2026
 
-- Install Beam, the separate AirPlay album app, from Settings > About Orbit.
-- First public Beam (1.0).
+- Install Relay, the separate AirPlay album app, from Settings > About Orbit.
+- First public Relay (1.0).
 
 ## 7.6.1 - 25 Dec 2026
 
