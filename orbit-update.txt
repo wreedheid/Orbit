@@ -1,6 +1,6 @@
 format=1
-version=7.30.5
-file=orbit-7.30.5.zip
-size=3510692
-sha256=0b7b92123f7fa39de9d741644f7c6b4073995671ddd1d230c8ea91a145a9031e
-notes=7.30.5: calmer Settings menu - no depth rings, box only on the centred row, soft gradient + quiet stars on deeper screens
+version=7.30.7
+file=orbit-7.30.7.zip
+size=3511546
+sha256=550089179d313baa4ee34293f7cf23a5c4fe2037b00305eadb0337aab6cbc186
+notes=7.30.7: bug fixes, Relay moves to apps/relay
