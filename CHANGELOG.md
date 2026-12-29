@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.25 - 29 Dec 2026
+
+- New intro and outro. Turn it on under Brightness.
+
 ## Orbit 7.33 - 29 Dec 2026
 
 - Now Playing: hold previous or next to seek (5 seconds a step, then 10). A tap still skips.
