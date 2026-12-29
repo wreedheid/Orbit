@@ -28,7 +28,8 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ![Cover flow and the album magazine](pictures/strip-covers.png)
 
-- **Cover flow:** flick through your albums. Buttons jump to the start and the end.
+- **Cover flow:** flick through your albums. The covers sit in CD jewel cases, turned away at the sides; Settings can show
+  them as plain square covers instead. Buttons jump to the start and the end.
 - **Album roulette:** the first card of the cover flow. The covers flip past and the album they land on plays.
 - **Choose a cover:** hold an album > Cover, and pick the picture from the file, the folder or online.
 - Missing covers can be fetched online. Covers are prepared in the background and kept on the card.
@@ -52,7 +53,8 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ### Sound
 - Five-slider equaliser with presets (Flat, Bass boost, Warm, Analytical, Bright, Vocal, V-shape, Harman-ish,
-  Late night). You can add your own in a text file.
+  Late night).
+- A parametric equaliser on the setup page: up to 10 bands with frequency, gain and Q, saved as your own presets.
 - Crossfeed for headphones, Space (Off, Room, Wide) and loudness that follows the volume.
 - The sound settings are matched in volume, so switching them does not jump in level.
 - DAC filter choice, low or high gain, and DAC power saving.
@@ -80,6 +82,7 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 - Change the settings of the DISC from a bigger screen.
 - Play the music on the DISC in your browser.
 - Make and edit playlists, and search and save radio stations.
+- Shape the sound with the parametric equaliser.
 - Rearrange the menus by drag and drop: move, hide and rename entries.
 - Download the logs, or upload an update.
 - A tab each for Relay and Nimbus, when installed: brightness, screen-off, startup animation and uninstall.
@@ -122,7 +125,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.38](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.38.zip)**
+**[Download Orbit 7.39](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.39.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)

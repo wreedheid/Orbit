@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.39 - 29 Dec 2026
+
+- Cover flow: covers sit in CD jewel cases and the ones at the side are turned away, with a reflection. Square corners, so nothing of a cover is cut off.
+- Settings > Music & news > Library > Jewel cases: off shows the plain square covers, turned the same way.
+- Setup page: a new Equalizer tab. A parametric EQ with up to 10 bands (frequency, gain, Q), saved as your own presets.
+
 ## Orbit 7.38 - 29 Dec 2026
 
 - Updates and app installs put every file in place or none, one install at a time. The roll-back after a bad update now works on every start.
