@@ -1,6 +1,6 @@
 format=1
-version=1.24
-file=relay-1.24.zip
-size=1438560
-sha256=4cc6691d0aff3dbef22605f722be79c710942eb126a96bdd73c26a22f0668700
-notes=Fades in and out by default; the animation is on the Brightness screen. AirPlay tries harder to wake a speaker.
+version=1.25
+file=relay-1.25.zip
+size=1466875
+sha256=a96405d435c1bacc676a3374ee9a71a2838bec7b0e6cc15e6df0a4c1629c05ac
+notes=A new intro and outro: two satellites write the name and take it away again. Turn it on under Brightness.
