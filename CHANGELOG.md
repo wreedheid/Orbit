@@ -1,5 +1,16 @@
 # Changelog
 
+## Orbit 7.36 - 29 Dec 2026
+
+- Storage mode: after Eject and Done, Orbit opens again without restarting the DISC. (The DISC's own screen shows for a few seconds in between.)
+- Storage screen: only the glowing ring, and clearer words when the computer has not ejected yet.
+- Bluetooth: a full page shows connecting, pairing, connected, or could not connect with Try again.
+- AirPlay: a speaker that takes the call but does not answer yet (still waking) is tried again.
+
+## Relay 1.27 - 29 Dec 2026
+
+- AirPlay: a speaker that is still waking up is tried again.
+
 ## Orbit 7.35 - 29 Dec 2026
 
 - Wi-Fi and Bluetooth connect and reconnect faster; a dropped Wi-Fi goes straight back to the last network.

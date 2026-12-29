@@ -66,7 +66,7 @@ The screens come from the desktop simulator, with a sample library and generated
 - USB DAC, Storage and Web setup open on a double tap, so a stray touch does not start them.
 - **USB DAC:** use the DISC as your computer's sound card. It follows the computer's sample rate.
 - **USB storage:** open the card on your computer without taking it out. Orbit first puts a zip of its logs
-  on the card, with passwords blanked.
+  on the card, with passwords blanked. After you eject it and tap Done, Orbit opens again.
 
 ### Radio and news
 - Built-in stations: KINK and its Distortion, 80s and 90s channels, Cream, Poolsuite FM, Radio Paradise
@@ -122,7 +122,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.35](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.35.zip)**
+**[Download Orbit 7.36](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.36.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -144,7 +144,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - It does not play on the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.26](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.26.zip),
+`app.json` once. By hand: [download Relay 1.27](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.27.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
