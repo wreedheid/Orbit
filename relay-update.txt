@@ -1,6 +1,6 @@
 format=1
-version=1.28
-file=relay-1.28.zip
-size=1475103
-sha256=8757b91d43622970a896da73a4a20d4a48a58d1ccbef2ceb10cfd4d81925f756
-notes=A cancelled speaker no longer starts playing later; cleaner AirPlay sound between songs; safer updates.
+version=1.29
+file=relay-1.29.zip
+size=1492605
+sha256=328007c382455dabbce3e5139f1c0720d92892d2297458ca797d0081f6c84685
+notes=Cover styles as in Orbit: jewel case with gloss, square, file or MiniDisc. Swipe down, Display, Cover style.
