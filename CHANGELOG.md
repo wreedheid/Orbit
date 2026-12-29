@@ -1,5 +1,14 @@
 # Changelog
 
+## Orbit 7.33 - 29 Dec 2026
+
+- Now Playing: hold previous or next to seek (5 seconds a step, then 10). A tap still skips.
+- Now Playing: the whole top (battery mark and format line) opens the sound info. The battery mark no longer opens the charging screen.
+- Pie menu: dots instead of check marks. Grey is off; a ring is on but not connected yet; filled is connected (Wi-Fi green, Bluetooth blue). Airplane mode shows yellow.
+- Wi-Fi and Bluetooth switch off after 5 minutes of dark screen (Settings > System > Power > Radios off when idle).
+- Updates download only the files that changed, from the next update on.
+- Small battery savings while the screen is off.
+
 ## Orbit 7.32.1 - 28 Dec 2026
 
 - Album roulette: the spin starts from the card as it stands, with a short run-up.

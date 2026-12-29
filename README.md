@@ -40,7 +40,8 @@ The screens come from the desktop simulator, with a sample library and generated
 
 - Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
 - The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.
-- The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu.
+- The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu, or hold previous or next. Tap the top
+  of the screen for details about the sound.
 - A soft mist in your accent colour behind it, which you can switch off.
 - Square cover or a spinning round record, and two looks for a paused song.
 - Queue songs to play next, shuffle, repeat one or all, and a sleep timer that pauses or powers off.
@@ -94,7 +95,8 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 - Battery percentage on Home, Now Playing and the pie menu, with a bolt while charging. Off the charger a dot
   goes from green to red as the battery drains.
 - The Home list stops at both ends. Settings > Screen > Look > Home screen loops makes it go round.
-- Battery saver, a lower frame rate on battery, radios off when idle and power off when idle.
+- Battery saver, a lower frame rate on battery, Wi-Fi and Bluetooth off after five minutes of dark screen when idle,
+  and power off when idle.
 - Start and exit with a plain fade and short sounds. The animations can be switched on in Settings > Look.
 
 ## Controls
@@ -118,7 +120,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.32.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.32.1.zip)**
+**[Download Orbit 7.33](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.33.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -203,6 +205,7 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 - Settings > Updates > **Services** shows which online services Orbit uses are up or down. Opening that page
   contacts each of them once, so each sees your public IP address.
 - Nothing is installed until you press **Install**. The battery must be at 30 % or more.
+- Updates from 7.33 on download only the files that changed. The full zip is still there for installing by hand.
 - The download must come over a verified connection and match the listed size and checksum.
   Updates are not signed, so you are trusting this GitHub account.
 - If a new version fails to start twice in a row, the previous one is put back.
