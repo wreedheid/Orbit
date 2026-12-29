@@ -1,6 +1,6 @@
 format=1
-version=1.26
-file=relay-1.26.zip
-size=1467882
-sha256=024be28fd53f281ff89dbab4d5bbd250f6b48f4cc791142d490fb4d0ec09f937
-notes=Wi-Fi connects faster; 60 fps while you touch the screen.
+version=1.27
+file=relay-1.27.zip
+size=1469422
+sha256=26c21b15b227da583c2cbe6c537b0cac940916e6dbc6e2a04f7cc3db0203fd64
+notes=AirPlay: a speaker that is still waking up is tried again.
