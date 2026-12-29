@@ -1,6 +1,6 @@
 format=1
-version=1.14
-file=nimbus-1.14.zip
-size=2159144
-sha256=80709b5e72df58bbf1c0b9d6b0fd124d73660f435df083f9647cc2bb450b1361
-notes=Fade in and out is now the default (intro animation: switch it on under Brightness). Power ring as in Orbit
+version=1.15
+file=nimbus-1.15.zip
+size=2175250
+sha256=72ad78b2e883328e2a924f130d699695489bb08d6437a90b04c5c6b92a670db3
+notes=Wi-Fi connects faster; 60 fps while you touch the screen; less work with the screen off.
