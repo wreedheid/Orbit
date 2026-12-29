@@ -141,6 +141,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 
 - Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.
 - A player with track list, volume screen and progress round the rim.
+- The same cover styles as Orbit (jewel case, square, file, MiniDisc): swipe down, **Display**, **Cover style**.
 - **Even volume** sends the music over AirPlay with ReplayGain applied. Hold the speaker's name for
   **full quality**, where a UPnP or Cast speaker fetches your file itself.
 - It never turns a speaker up by itself: on connecting it lowers a loud speaker to 25.
@@ -148,7 +149,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - It does not play on the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.28](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.28.zip),
+`app.json` once. By hand: [download Relay 1.29](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.29.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.

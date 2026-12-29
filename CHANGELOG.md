@@ -1,5 +1,12 @@
 # Changelog
 
+## Relay 1.29 - 29 Dec 2026
+
+- Cover styles as in Orbit: jewel case with a soft gloss, square, file or MiniDisc. Covers at the side are turned away, with a reflection.
+- Swipe down, Display, Cover style. Until you choose one, Relay uses the style set in Orbit.
+- MiniDisc also shows in the player, with the disc turning while a song plays.
+- Brightness moved into the same Display menu.
+
 ## Orbit 7.40 - 29 Dec 2026
 
 - Settings > Music & news > Library > Cover style: Jewel case, Square, File or MiniDisc. MiniDisc also shows on Now Playing, with the disc turning while a song plays.
