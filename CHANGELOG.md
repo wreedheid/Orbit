@@ -1,5 +1,11 @@
 # Changelog
 
+## Orbit 7.40 - 29 Dec 2026
+
+- Settings > Music & news > Library > Cover style: Jewel case, Square, File or MiniDisc. MiniDisc also shows on Now Playing, with the disc turning while a song plays.
+- Jewel cases have a soft gloss.
+- News sections and Settings lists stop at the ends instead of going round. Longer Settings lists end in a "Go to top" button.
+
 ## Orbit 7.39 - 29 Dec 2026
 
 - Cover flow: covers sit in CD jewel cases and the ones at the side are turned away, with a reflection. Square corners, so nothing of a cover is cut off.

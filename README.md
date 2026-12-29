@@ -28,8 +28,9 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ![Cover flow and the album magazine](pictures/strip-covers.png)
 
-- **Cover flow:** flick through your albums. The covers sit in CD jewel cases, turned away at the sides; Settings can show
-  them as plain square covers instead. Buttons jump to the start and the end.
+- **Cover flow:** flick through your albums. Show covers in CD jewel cases, as plain squares, as files or as
+  MiniDiscs, turned away at the sides. MiniDisc also shows on Now Playing, with the disc turning. Buttons jump to the
+  start and the end.
 - **Album roulette:** the first card of the cover flow. The covers flip past and the album they land on plays.
 - **Choose a cover:** hold an album > Cover, and pick the picture from the file, the folder or online.
 - Missing covers can be fetched online. Covers are prepared in the background and kept on the card.
@@ -120,12 +121,12 @@ Double tap **Web setup** on the DISC, and visit the address it shows.
 | Power in the round menu: tap 3 times | Exit Orbit |
 | Power in the round menu: tap 6 times | Power off |
 
-Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & news and System. Their lists loop past either end, and
+Settings are cards you flick through: Sound, Updates, Connect, Screen, Music & news and System. Longer lists end in a Go to top button, and
 System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.39](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.39.zip)**
+**[Download Orbit 7.40](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.40.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
