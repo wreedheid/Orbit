@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.37 - 29 Dec 2026
+
+- Smoother animations: Orbit no longer waits too long between frames (30 frames a second came out as 24).
+- Less work for every frame: the mist, the rings and glows, and turning the picture take fewer steps. It looks the same.
+
 ## Orbit 7.36 - 29 Dec 2026
 
 - Storage mode: after Eject and Done, Orbit opens again without restarting the DISC. (The DISC's own screen shows for a few seconds in between.)
