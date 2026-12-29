@@ -1,6 +1,10 @@
 format=1
-version=7.32.1
-file=orbit-7.32.1.zip
-size=3858426
-sha256=e51caaede6aeabca7ae54f6059a590a20fcdd81c0dd28faf6437fa8aa90f537e
-notes=Album roulette starts from its card and runs up to speed. The battery mark shows only on Home, Now Playing and the pie menu; unplugged, a dot goes from green to red as it drains.
+version=7.33
+file=orbit-7.33.zip
+size=3861489
+sha256=2c3df7ae9047ab1f0ae9d1d4ad2640d53b8f40392ffc0eb2dbfae20745c2a853
+notes=Pie menu dots. Hold previous or next to seek. Tap the top of Now Playing for sound info. Radios off after 5 min of dark screen. Smaller updates from now on.
+slim_file=orbit-7.33-slim.zip
+slim_size=1858538
+slim_sha256=3cdbb9cbc5ecd0c28ddf6decbcabdd7522ffec8a0e8179bc13d914e9f3557f39
+slim_keep=kit-usb.sh:0908dfb858825ef334d418c3cb239d7aeffc3667b31691de02d5219bacc96ca1,orbit-bluealsa:fa960da1fe48bba5fd9b6344f52f060aa18de6be7cd5ad661f9fe14ec1680d28,icon.png:d1c05aa7f82a6f5738ccbf522cd087bf6b09c4d912280d1499e3b4faf714dc21,THIRD-PARTY-NOTICES.md:31cceb1a0fcfdc70c4766d692117698b6c94e56c20d1fe1f37177edcd2ddb532,README.txt:64649e5caa5ae8623de77d2eeeddcd26a4af3d7f4978aa4b02019eae3f20bf8e,kit-probe.sh:1f0c3c3cab26a2786245fbae23acd559e494d96429bf3315e6aef3a6cc768226,cacert.pem:bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1,assets.pak:c1731905228a8f82c6052d4a2bc8b4519e54484dfaceefc7ca85d1f29c9d78f7
