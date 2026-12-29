@@ -1,6 +1,6 @@
 format=1
-version=1.27
-file=relay-1.27.zip
-size=1469422
-sha256=26c21b15b227da583c2cbe6c537b0cac940916e6dbc6e2a04f7cc3db0203fd64
-notes=AirPlay: a speaker that is still waking up is tried again.
+version=1.28
+file=relay-1.28.zip
+size=1475103
+sha256=8757b91d43622970a896da73a4a20d4a48a58d1ccbef2ceb10cfd4d81925f756
+notes=A cancelled speaker no longer starts playing later; cleaner AirPlay sound between songs; safer updates.

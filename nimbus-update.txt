@@ -1,6 +1,6 @@
 format=1
-version=1.15
-file=nimbus-1.15.zip
-size=2175250
-sha256=72ad78b2e883328e2a924f130d699695489bb08d6437a90b04c5c6b92a670db3
-notes=Wi-Fi connects faster; 60 fps while you touch the screen; less work with the screen off.
+version=1.16
+file=nimbus-1.16.zip
+size=2181877
+sha256=43f1235e3dccd4ad7b39fe6fc52173ce654dafa1d293a13a2725d7b38d1ec889
+notes=Weather warnings also show after the screen was off; better retry without a connection.
