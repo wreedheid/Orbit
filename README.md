@@ -122,7 +122,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.37](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.37.zip)**
+**[Download Orbit 7.38](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.38.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -144,7 +144,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - It does not play on the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.27](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.27.zip),
+`app.json` once. By hand: [download Relay 1.28](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.28.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -163,7 +163,7 @@ A separate, small weather app made for the round screen. No account or key neede
 - Forecasts from Open-Meteo (KNMI's model in and around the Netherlands), with MET Norway as back-up.
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.15](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.15.zip),
+`app.json` once. By hand: [download Nimbus 1.16](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.16.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to

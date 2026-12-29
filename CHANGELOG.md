@@ -1,5 +1,26 @@
 # Changelog
 
+## Orbit 7.38 - 29 Dec 2026
+
+- Updates and app installs put every file in place or none, one install at a time. The roll-back after a bad update now works on every start.
+- A full card or a read error no longer empties playlists, stations or recent songs. Folders that cannot be read keep their songs.
+- USB DAC: the music player stays off the output, and volume and filter start right.
+- Softer start of playback, seeking at the end of a song works, fixes for Bluetooth, DAC wake-up, crossfade and AirPlay.
+- Setup page: changes are applied with the screen off, and "saved" means saved on the card.
+- Faster with big libraries; fixes for covers, lyrics and even volume.
+- Battery saver no longer turns the screen off when no buttons are found.
+
+## Relay 1.28 - 29 Dec 2026
+
+- Giving up on a speaker no longer lets it start playing later.
+- AirPlay: each song starts clean, and untouched 16-bit music is sent as it is.
+- Safer installs and saves, and a softer start of playback.
+
+## Nimbus 1.16 - 29 Dec 2026
+
+- A weather warning that arrived with the screen off or on another page shows when you are back.
+- After a failed download it waits properly before trying again.
+
 ## Orbit 7.37 - 29 Dec 2026
 
 - Smoother animations: Orbit no longer waits too long between frames (30 frames a second came out as 24).
