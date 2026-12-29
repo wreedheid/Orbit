@@ -72,7 +72,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - Built-in stations: KINK and its Distortion, 80s and 90s channels, Cream, Poolsuite FM, Radio Paradise
   (also in FLAC), FIP, Groove Salad and Space Station Soma.
 - Search for more stations on the setup page, or add your own in a text file.
-- **News:** today's stories in English from Kagi News, in the sections you pick. Read while the music plays.
+- **News:** today's stories in English from Kagi News, in the sections you pick. Read while the music plays. Stories are kept on
+  the card, so News opens at once, also without Wi-Fi.
 
 ### From your computer
 Double tap **Web setup** on the DISC, and visit the address it shows.
@@ -121,7 +122,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.34](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.34.zip)**
+**[Download Orbit 7.35](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.35.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
@@ -143,7 +144,7 @@ A separate, small app that shows your albums and plays them on an AirPlay, Cast 
 - It does not play on the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.25](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.25.zip),
+`app.json` once. By hand: [download Relay 1.26](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.26.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -162,7 +163,7 @@ A separate, small weather app made for the round screen. No account or key neede
 - Forecasts from Open-Meteo (KNMI's model in and around the Netherlands), with MET Norway as back-up.
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.14](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.14.zip),
+`app.json` once. By hand: [download Nimbus 1.15](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.15.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to

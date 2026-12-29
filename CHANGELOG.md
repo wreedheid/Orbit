@@ -1,5 +1,24 @@
 # Changelog
 
+## Orbit 7.35 - 29 Dec 2026
+
+- Wi-Fi and Bluetooth connect and reconnect faster; a dropped Wi-Fi goes straight back to the last network.
+- 60 frames a second while you touch the screen (not with a lower frame rate or Battery saver chosen).
+- News is kept on the card: it opens at once, also without Wi-Fi.
+- Settings > Updates > Services: Apple and the weather services are added.
+- Less work while the screen is off, and a lighter ring on Now Playing.
+
+## Relay 1.26 - 29 Dec 2026
+
+- Wi-Fi connects faster.
+- 60 frames a second while you touch the screen.
+
+## Nimbus 1.15 - 29 Dec 2026
+
+- Wi-Fi connects faster.
+- 60 frames a second while you touch the screen.
+- Less work with the screen off.
+
 ## Orbit 7.34 - 29 Dec 2026
 
 - Now Playing: hold the cover to swap the four side buttons for the magazine (story, artist, tracks, info). Hold again to go back. A tap still opens the folder.
