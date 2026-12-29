@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.34 - 29 Dec 2026
+
+- Now Playing: hold the cover to swap the four side buttons for the magazine (story, artist, tracks, info). Hold again to go back. A tap still opens the folder.
+- Magazine info page: shows the album's size instead of the record label.
+
 ## Relay 1.25 - 29 Dec 2026
 
 - New intro and outro. Turn it on under Brightness.

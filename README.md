@@ -32,7 +32,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Album roulette:** the first card of the cover flow. The covers flip past and the album they land on plays.
 - **Choose a cover:** hold an album > Cover, and pick the picture from the file, the folder or online.
 - Missing covers can be fetched online. Covers are prepared in the background and kept on the card.
-- **Album magazine:** a page for the record with round buttons for the story, the artist, the tracks and the facts.
+- **Album magazine:** a page for the record with round buttons for the story, the artist, the tracks and the facts. Hold the cover on
+  Now Playing to get those buttons there, and hold again to go back.
 
 ### Now Playing
 
@@ -120,7 +121,7 @@ System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.33](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.33.zip)**
+**[Download Orbit 7.34](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.34.zip)**
 
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
