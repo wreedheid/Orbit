@@ -1,6 +1,6 @@
 format=1
-version=1.29
-file=relay-1.29.zip
-size=1492605
-sha256=328007c382455dabbce3e5139f1c0720d92892d2297458ca797d0081f6c84685
-notes=Cover styles as in Orbit: jewel case with gloss, square, file or MiniDisc. Swipe down, Display, Cover style.
+version=1.30
+file=relay-1.30.zip
+size=1493296
+sha256=670ecc5a5a49088f94b8b5c18e6ba3cdf85e83df21e3cdeb2a779a6d3085e34b
+notes=Centred track list, a Top button on longer lists, Title Case labels.

@@ -1,6 +1,6 @@
 format=1
-version=1.16
-file=nimbus-1.16.zip
-size=2181877
-sha256=43f1235e3dccd4ad7b39fe6fc52173ce654dafa1d293a13a2725d7b38d1ec889
-notes=Weather warnings also show after the screen was off; better retry without a connection.
+version=1.17
+file=nimbus-1.17.zip
+size=2182475
+sha256=da8543709dd6d46fe0e5bbd75a1eebfc060fd6efd35e7c3720fa3f11fe458697
+notes=A Top button on longer lists, Title Case labels.
