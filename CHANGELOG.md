@@ -1,5 +1,22 @@
 # Changelog
 
+## Orbit 7.41 - 30 Dec 2026
+
+- New order in Settings: Sound, Screen, Music & News, Connectivity, Updates, System. Some rows moved, and some pie wedges too.
+- Lists are centred. Every longer list has a "Top" button once you have scrolled.
+- Short lists scroll again (Brightness, Library, Restore Radio Stations can be reached).
+- Each Settings group has its own Aurora colour, with the group's name above a sub-list.
+- USB DAC, Storage and Web Setup show a green ring while they start.
+- Title Case labels, also on the setup page.
+
+## Relay 1.30 - 30 Dec 2026
+
+- Centred track list, a Top button on longer lists, Title Case labels.
+
+## Nimbus 1.17 - 30 Dec 2026
+
+- A Top button on longer lists, Title Case labels.
+
 ## Relay 1.29 - 29 Dec 2026
 
 - Cover styles as in Orbit: jewel case with a soft gloss, square, file or MiniDisc. Covers at the side are turned away, with a reflection.
