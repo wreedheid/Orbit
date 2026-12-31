@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.33 - 31 Dec 2026
+
+- Player cover: Square, Square Glow Edge, Gloss (the default, now without a frame) or Gloss Glow Edge, under Display > Player Cover.
+
 ## Orbit 7.45 - 31 Dec 2026
 
 - Now Playing Cover has four choices: Square, Square Glow Edge, Gloss and Gloss Glow Edge. The glow takes your colour palette. Fine Edge and Gallery Mount become Square Glow Edge; Gloss loses its frame.

@@ -153,7 +153,8 @@ This has not been tried on a new DISC.
 
 - **Swipe, tap Connect, pick a speaker.**
 - **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
-- **Player** with a glossy cover, progress round the rim, elapsed and remaining time, and a volume screen.
+- **Player** with progress round the rim, elapsed and remaining time, and a volume screen.
+- **Four player covers:** Square, Square Glow Edge, Gloss or Gloss Glow Edge, under **Display**, **Player Cover**.
 - **Speaker cards** that show where the music is playing.
 - **Track list** with the album cover.
 - **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
@@ -164,7 +165,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.32](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.32.zip),
+`app.json` once. By hand: [download Relay 1.33](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.33.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
