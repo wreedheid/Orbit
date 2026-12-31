@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.44](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.44.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.45](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -47,10 +47,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
-- **Five cover looks:** Square, Fine Edge, Gallery Mount, Gloss or MiniDisc, under Screen > Look. Your artwork is not
-  trimmed by rounded corners.
-
-![The five cover looks on Now Playing](pictures/banner-npcover.jpg)
+- **Four cover looks:** Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen > Look. The glow takes your
+  colour palette.
 - **Queue,** repeat one or all, and a sleep timer.
 - **Gapless,** optional crossfade and ReplayGain. With ReplayGain on, untagged songs are measured while charging.
 
@@ -131,7 +129,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.44](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.44.zip)**
+**[Download Orbit 7.45](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>

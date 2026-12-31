@@ -1,5 +1,13 @@
 # Changelog
 
+## Orbit 7.45 - 31 Dec 2026
+
+- Now Playing Cover has four choices: Square, Square Glow Edge, Gloss and Gloss Glow Edge. The glow takes your colour palette. Fine Edge and Gallery Mount become Square Glow Edge; Gloss loses its frame.
+- The MiniDisc is no longer a Now Playing cover. It stays in Cover Flow.
+- Dot style: the dot sits closer to its words and a little lower.
+- Two shorter lines: Online Covers and Headphone Volume.
+- Setup page: Relay has a Player Cover choice (for the next Relay).
+
 ## Nimbus 1.20 - 31 Dec 2026
 
 - Calmer design for the rain page (thin ring and weather card), the next 12 hours (temperature line and hourly rain) and Stars tonight (clear-sky line).
