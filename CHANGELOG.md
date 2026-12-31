@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.35 - 31 Dec 2026
+
+- A more vivid glow round the player cover.
+
 ## Orbit 7.46.1 - 31 Dec 2026
 
 - The glow round covers picks stronger colours: the cover's own hues at full brightness, also on light covers.
