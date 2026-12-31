@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.46.1 - 31 Dec 2026
+
+- The glow round covers picks stronger colours: the cover's own hues at full brightness, also on light covers.
+
 ## Orbit 7.46 - 31 Dec 2026
 
 - A card that has become read-only (pulled out while in use, for example) is now reported on screen, with a
