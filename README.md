@@ -49,6 +49,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - **A soft mist** round the cover, in your accent colour.
 - **Four cover looks:** Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen > Look. The glow takes your
   colour palette.
+
+![The four cover looks on Now Playing](pictures/banner-npcover.jpg)
 - **Queue,** repeat one or all, and a sleep timer.
 - **Gapless,** optional crossfade and ReplayGain. With ReplayGain on, untagged songs are measured while charging.
 
