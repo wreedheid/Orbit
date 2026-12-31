@@ -1,6 +1,6 @@
 format=1
-version=1.33
-file=relay-1.33.zip
-size=1488470
-sha256=a4d74a31e450cfba0aa021722bac7e503cbeed04f3889948f0efffac4c9fcecc
-notes=Player cover: Square, Square Glow Edge, Gloss or Gloss Glow Edge. Pick it under Display.
+version=1.34
+file=relay-1.34.zip
+size=1491683
+sha256=65991ac0c436a4f8116421f5d94d5e70d842bb05ad24f2ecf9a4b2615de55b1e
+notes=The cover glow takes its colours from the album art. A warning if the card turns read-only. Safer saves.
