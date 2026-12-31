@@ -1,5 +1,12 @@
 # Changelog
 
+## Nimbus 1.19 - 31 Dec 2026
+
+- New look on every page.
+- Tap Sun and Moon for a ring view.
+- Official warnings for the US, Canada, New Zealand and Hong Kong, next to Europe.
+- US and Hong Kong weather services as a last backup for the forecast.
+
 ## Orbit 7.43 - 31 Dec 2026
 
 - Choose how the cover looks on Now Playing: Square, Fine Edge, Gallery Mount, Gloss or MiniDisc. Screen > Look > Now Playing Cover.

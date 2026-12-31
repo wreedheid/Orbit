@@ -197,20 +197,30 @@ copy <code>apps/relay</code> to the TF card, and add FiiO's <code>libdisc_hw.so.
 <li><strong>Rain ring:</strong> the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".</li>
 <li><strong>Weather that moves:</strong> rain, snow, clouds, fog, sun or stars.</li>
 <li><strong>More pages:</strong> 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.</li>
-<li><strong>Warnings:</strong> official ones, in Europe.</li>
+<li><strong>Warnings:</strong> official ones for Europe, the US, Canada, New Zealand and Hong Kong.</li>
+<li><strong>Backup forecasts:</strong> other weather services step in when the first does not answer.</li>
+<li><strong>Sun and moon:</strong> tap for a ring view with the golden hour and the moon.</li>
 <li><strong>Several places,</strong> picked by the Wi-Fi network you are on if you like.</li>
 <li><strong>Keeps the last forecast</strong> for when you are offline.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Nimbus</strong>. Then open the File browser, go to <code>apps/nimbus</code> and tap
-<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.18.zip">download Nimbus 1.18</a>,
+<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.19.zip">download Nimbus 1.19</a>,
 copy <code>apps/nimbus</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <details>
 <summary>What Nimbus sends online</summary>
-<p>To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
-<a href="https://open-meteo.com">Open-Meteo</a>, sends it to <a href="https://api.met.no">MET Norway</a> when Open-Meteo does not answer, asks MeteoAlarm for
-warnings, and sends the names you search for to Open-Meteo. If you say yes to <strong>Near you</strong> (off until then), it also sends the addresses
-of nearby Wi-Fi routers, their signal strength, and your internet address to <a href="https://beacondb.net">beaconDB</a> to estimate where you are;
-the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
+<ul>
+<li><strong>Forecast and air quality:</strong> the position of the place you pick (Amsterdam until you pick one) goes to
+  <a href="https://open-meteo.com">Open-Meteo</a>.</li>
+<li><strong>Backup forecast:</strong> if Open-Meteo does not answer, the position goes to <a href="https://api.met.no">MET Norway</a>. If that fails too, in the
+  US it goes to the <a href="https://api.weather.gov">National Weather Service</a>, and in Hong Kong the Observatory is asked.</li>
+<li><strong>Warnings:</strong> depending on where the place is, MeteoAlarm (by country), the US National Weather Service (the position),
+  Environment and Climate Change Canada (an area around the position), MetService in New Zealand or the Hong Kong Observatory
+  (both send their list without being told where you are).</li>
+<li><strong>Searching for a place</strong> sends the name you type to Open-Meteo.</li>
+<li><strong>Near you</strong> (off until you say yes) sends the addresses of nearby Wi-Fi routers, their signal strength, and your internet address
+  to <a href="https://beacondb.net">beaconDB</a> to estimate where you are. The result is rounded to about a kilometre.</li>
+</ul>
+<p>Each service also sees your public IP address. Forecasts and warnings can be wrong or late: check your national weather service
 before relying on them.</p>
 </details>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Data credits and third-party notices are inside the download.</p></div></section>

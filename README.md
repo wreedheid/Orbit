@@ -174,24 +174,33 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 - **Rain ring:** the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".
 - **Weather that moves:** rain, snow, clouds, fog, sun or stars.
 - **More pages:** 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.
-- **Warnings:** official ones, in Europe.
+- **Warnings:** official ones for Europe, the US, Canada, New Zealand and Hong Kong.
+- **Backup forecasts:** other weather services step in when the first does not answer.
+- **Sun and moon:** tap for a ring view with the golden hour and the moon.
 - **Several places,** picked by the Wi-Fi network you are on if you like.
 - **Keeps the last forecast** for when you are offline.
 
 ![Nimbus: 5 days, air quality and the round menu](pictures/banner-nimbus-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.18](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.18.zip),
+`app.json` once. By hand: [download Nimbus 1.19](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.19.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">
 <summary>What Nimbus sends online</summary>
 
-To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
-[Open-Meteo](https://open-meteo.com), sends it to [MET Norway](https://api.met.no) when Open-Meteo does not answer, asks MeteoAlarm for
-warnings, and sends the names you search for to Open-Meteo. If you say yes to **Near you** (off until then), it also sends the addresses
-of nearby Wi-Fi routers, their signal strength, and your internet address to [beaconDB](https://beacondb.net) to estimate where you are;
-the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
+- **Forecast and air quality:** the position of the place you pick (Amsterdam until you pick one) goes to
+  [Open-Meteo](https://open-meteo.com).
+- **Backup forecast:** if Open-Meteo does not answer, the position goes to [MET Norway](https://api.met.no). If that fails too, in the
+  US it goes to the [National Weather Service](https://api.weather.gov), and in Hong Kong the Observatory is asked.
+- **Warnings:** depending on where the place is, MeteoAlarm (by country), the US National Weather Service (the position),
+  Environment and Climate Change Canada (an area around the position), MetService in New Zealand or the Hong Kong Observatory
+  (both send their list without being told where you are).
+- **Searching for a place** sends the name you type to Open-Meteo.
+- **Near you** (off until you say yes) sends the addresses of nearby Wi-Fi routers, their signal strength, and your internet address
+  to [beaconDB](https://beacondb.net) to estimate where you are. The result is rounded to about a kilometre.
+
+Each service also sees your public IP address. Forecasts and warnings can be wrong or late: check your national weather service
 before relying on them.
 
 </details>
