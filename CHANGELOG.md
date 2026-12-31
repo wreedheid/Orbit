@@ -1,5 +1,12 @@
 # Changelog
 
+## Relay 1.32 - 31 Dec 2026
+
+- Progress line and song times in the player, and a glossy cover.
+- New speaker cards.
+- Track list with cover art, and full song titles.
+- Pie menu fix.
+
 ## Nimbus 1.19 - 31 Dec 2026
 
 - New look on every page.

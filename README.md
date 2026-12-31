@@ -149,18 +149,22 @@ This has not been tried on a new DISC.
 
 **Your albums on your speakers.** A small companion app for AirPlay, Cast and UPnP.
 
-![Relay: cover styles, albums and the display menu](pictures/banner-relay.jpg)
+![Relay: the player, the albums and the speaker cards](pictures/banner-relay.jpg)
 
 - **Swipe, tap Connect, pick a speaker.**
 - **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
-- **Player** with track list, volume screen and progress round the rim.
+- **Player** with a glossy cover, progress round the rim, elapsed and remaining time, and a volume screen.
+- **Speaker cards** that show where the music is playing.
+- **Track list** with the album cover.
 - **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
 - **No surprises:** connecting starts at 25 or lower, and Relay never turns a speaker up by itself.
 - **Shares** Orbit's covers and saved Wi-Fi networks.
 - Relay does not play through the DISC's own headphone output.
 
+![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
+
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.31](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.31.zip),
+`app.json` once. By hand: [download Relay 1.32](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.32.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
