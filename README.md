@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.45](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.46](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.46.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -28,6 +28,7 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Six ways in:** Artists, Albums, Genres, Favorites, Playlists and Folders.
 - **A-Z dial on Artists:** slide along the bottom, let go, you are there.
 - **Ready fast:** the card is read once, and new music is found in the background.
+- **Card first aid:** if the card turns read-only, Orbit says so and offers a **Repair Card** button.
 
 ### Covers
 
@@ -47,8 +48,8 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
-- **Four cover looks:** Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen > Look. The glow takes your
-  colour palette.
+- **Four cover looks:** Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen > Look. The glow takes its
+  colours from the album art.
 
 ![The four cover looks on Now Playing](pictures/banner-npcover.jpg)
 - **Queue,** repeat one or all, and a sleep timer.
@@ -131,7 +132,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.45](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip)**
+**[Download Orbit 7.46](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.46.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -302,6 +303,7 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   Settings > System > About Orbit): once a week the DISC fetches a
   tiny file from GitHub so that it is counted, and reads the total back. No name or ID is sent; GitHub sees your
   public IP address.
+- **Poolsuite FM:** for a song without a cover, the DISC fetches Poolsuite's logo from poolsuite.net.
 
 </details>
 
@@ -343,7 +345,8 @@ Montserrat, Font Awesome and others. Online covers from Apple's iTunes Search, M
 Cover Art Archive, and Wikipedia.
 Magazine texts from Wikipedia (CC BY-SA).
 `orbit-bluealsa` (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
-[source is on the third-party branch](https://github.com/wreedheid/Orbit/tree/third-party). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+[source is on the third-party branch](https://github.com/wreedheid/Orbit/tree/third-party), as is the source of
+`fsck.fat` (card repair, from dosfstools, GNU GPL 3). See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ## Terms
 

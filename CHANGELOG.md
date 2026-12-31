@@ -1,5 +1,21 @@
 # Changelog
 
+## Orbit 7.46 - 31 Dec 2026
+
+- A card that has become read-only (pulled out while in use, for example) is now reported on screen, with a
+  Repair Card button. The repair checks the card while nothing uses it; if the DISC will not let go of it, nothing is
+  changed.
+- Failed updates and installs say what went wrong and what to do. The logs say more too.
+- Updates and settings are written to the card at once. A damaged Relay or Nimbus file is put back to the version
+  before.
+- The glow round the Now Playing cover takes its colours from the album art, and stays clear on dark and light covers.
+- USB modes ask a computer or phone for less power.
+- Now Playing: the format dot is as big as the battery dot, with the same glow.
+- Sound screen: a small arrow at the bottom shows there is more to scroll to.
+- Radio: the Up Next button is gone again (radio has no queue).
+- Album page, album booklet and finale: square covers in the style chosen for Now Playing. Lists keep round ones.
+- Poolsuite FM: the song's cover like other stations, else Poolsuite's logo (fetched from poolsuite.net).
+
 ## Relay 1.34 - 31 Dec 2026
 
 - The Glow Edge player covers take their colours from the album art.

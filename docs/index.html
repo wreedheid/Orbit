@@ -47,7 +47,7 @@ footer{text-align:center;color:#a6abc8;font-size:14px;padding:48px 0 0}
 <li><strong>Sends sound out:</strong> Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.</li>
 <li><strong>Updates</strong> over Wi-Fi.</li>
 </ul></div>
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip">Download Orbit 7.45</a><a class="btn alt" href="#features">See the features</a></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.46.zip">Download Orbit 7.46</a><a class="btn alt" href="#features">See the features</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
@@ -57,6 +57,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>Six ways in:</strong> Artists, Albums, Genres, Favorites, Playlists and Folders.</li>
 <li><strong>A-Z dial on Artists:</strong> slide along the bottom, let go, you are there.</li>
 <li><strong>Ready fast:</strong> the card is read once, and new music is found in the background.</li>
+<li><strong>Card first aid:</strong> if the card turns read-only, Orbit says so and offers a <strong>Repair Card</strong> button.</li>
 </ul></div></article><article class="feature"><h3>Covers</h3><p><img loading="lazy" alt="Cover styles and the album magazine" src="pictures/banner-covers.jpg" /></p><div class="card "><ul>
 <li><strong>Cover flow in four styles:</strong> CD jewel case, square, file or MiniDisc.</li>
 <li><strong>Album roulette:</strong> let the covers fly past and play where they land.</li>
@@ -69,8 +70,8 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>Sound details:</strong> tap the top of the screen.</li>
 <li><strong>A soft mist</strong> round the cover, in your accent colour.</li>
 <li>
-<p><strong>Four cover looks:</strong> Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen &gt; Look. The glow takes your
-  colour palette.</p>
+<p><strong>Four cover looks:</strong> Square, Square Glow Edge, Gloss or Gloss Glow Edge, under Screen &gt; Look. The glow takes its
+  colours from the album art.</p>
 </li>
 <li>
 <p><strong>Queue,</strong> repeat one or all, and a sleep timer.</p>
@@ -173,7 +174,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tbody>
 </table>
 <p>Settings are cards you flick through: Sound, Screen, Music &amp; News, Connectivity, Updates and System. System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.45.zip">Download Orbit 7.45</a></p><details>
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.46.zip">Download Orbit 7.46</a></p><details>
 <summary>About the FiiO hardware library</summary>
 <p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
@@ -300,6 +301,7 @@ album names, for your whole library while charging.</p>
   Settings &gt; System &gt; About Orbit): once a week the DISC fetches a
   tiny file from GitHub so that it is counted, and reads the total back. No name or ID is sent; GitHub sees your
   public IP address.</li>
+<li><strong>Poolsuite FM:</strong> for a song without a cover, the DISC fetches Poolsuite's logo from poolsuite.net.</li>
 </ul>
 </details></div></section>
 <section id="good-to-know"><h2>Good to know</h2><div class="card "><ul>
@@ -329,7 +331,8 @@ Montserrat, Font Awesome and others. Online covers from Apple's iTunes Search, M
 Cover Art Archive, and Wikipedia.
 Magazine texts from Wikipedia (CC BY-SA).
 <code>orbit-bluealsa</code> (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
-<a href="https://github.com/wreedheid/Orbit/tree/third-party">source is on the third-party branch</a>. See <a href="https://github.com/wreedheid/Orbit/blob/main/THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>.</p></div></section>
+<a href="https://github.com/wreedheid/Orbit/tree/third-party">source is on the third-party branch</a>, as is the source of
+<code>fsck.fat</code> (card repair, from dosfstools, GNU GPL 3). See <a href="https://github.com/wreedheid/Orbit/blob/main/THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>.</p></div></section>
 <section id="terms"><h2>Terms</h2><div class="card "><ul>
 <li>Orbit is free for personal use.</li>
 <li>Do not redistribute it, in whole or in part. Link to this page instead.</li>
