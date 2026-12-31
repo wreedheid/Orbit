@@ -1,6 +1,6 @@
 format=1
-version=1.34
-file=relay-1.34.zip
-size=1491683
-sha256=65991ac0c436a4f8116421f5d94d5e70d842bb05ad24f2ecf9a4b2615de55b1e
-notes=The cover glow takes its colours from the album art. A warning if the card turns read-only. Safer saves.
+version=1.35
+file=relay-1.35.zip
+size=1493706
+sha256=c1cb4ac40ca8b057d2657f1911297bacca691655f348cb688d8f915d5f379aef
+notes=A more vivid cover glow in Square Glow Edge and Gloss Glow Edge.
