@@ -1,6 +1,6 @@
 format=1
-version=1.20
-file=nimbus-1.20.zip
-size=2194999
-sha256=7768ccb2403a596921d5d7d6d1ae961e092131403a5ec5d8fb6fe3546841bf4e
-notes=Calmer design for the rain page, 12 hours and Stars tonight. The status pill now has its own room.
+version=1.20.1
+file=nimbus-1.20.1.zip
+size=2201841
+sha256=543ba3a22708f6164a97d07ab5ae589af08cabd791c470efb7b79a8d3e766015
+notes=Drag the dot on the rain ring back to the top to see now again. A read-only card is now reported.
