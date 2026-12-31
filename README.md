@@ -299,7 +299,7 @@ and what happened.
 
 **Do not attach logs or the log zip to an issue.** Issues are public, and logs can contain
 personal details such as network names, device names, addresses and file names.
-Say in the issue that you have logs, and we will arrange a private way to send them.
+Say in the issue that you have logs, and we will arrange a private way to send them (preferably via Reddit or Discord).
 
 ## Going back to stock
 
