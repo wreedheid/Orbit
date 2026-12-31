@@ -1,6 +1,6 @@
 format=1
-version=1.31
-file=relay-1.31.zip
-size=1484958
-sha256=562c0efd3eae08f0946734a1ba7ad8158ae7ae50c0c996311ef115c6c2f462b4
-notes=Long press on power exits. No Top button. See-through icon. Smoother cover flow.
+version=1.32
+file=relay-1.32.zip
+size=1489195
+sha256=5701eface7a011873638e272e3dade276859334cff39fe5b182e1275eddd871b
+notes=Progress line and song times. New speaker cards. Track list with cover art. Glossy cover. Pie menu fix.
