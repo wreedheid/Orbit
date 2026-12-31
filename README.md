@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.42](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.42.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.43](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.43.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -34,7 +34,6 @@ The screens come from the desktop simulator, with a sample library and generated
 ![Cover styles and the album magazine](pictures/banner-covers.jpg)
 
 - **Cover flow in four styles:** CD jewel case, square, file or MiniDisc.
-- **In MiniDisc style,** the disc spins on Now Playing.
 - **Album roulette:** let the covers fly past and play where they land.
 - **Album magazine:** story, artist, tracks and facts for the record. Hold the cover on Now Playing to reach it.
 - **Missing covers** can be fetched online, or picked by you: hold an album > Cover.
@@ -48,6 +47,10 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
+- **Five cover looks:** Square, Fine Edge, Gallery Mount, Gloss or MiniDisc, under Screen > Look. Your artwork is not
+  trimmed by rounded corners.
+
+![The five cover looks on Now Playing](pictures/banner-npcover.jpg)
 - **Queue,** repeat one or all, and a sleep timer.
 - **Gapless,** optional crossfade and ReplayGain. With ReplayGain on, untagged songs are measured while charging.
 
@@ -128,7 +131,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.42](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.42.zip)**
+**[Download Orbit 7.43](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.43.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>

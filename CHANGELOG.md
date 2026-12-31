@@ -1,5 +1,10 @@
 # Changelog
 
+## Orbit 7.43 - 31 Dec 2026
+
+- Choose how the cover looks on Now Playing: Square, Fine Edge, Gallery Mount, Gloss or MiniDisc. Screen > Look > Now Playing Cover.
+- The rounded cover is gone, so nothing is trimmed off your artwork.
+
 ## Orbit 7.42 - 31 Dec 2026
 
 - Holding the power button now exits Orbit (Relay 1.31 and Nimbus 1.18 too).
