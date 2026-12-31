@@ -1,6 +1,6 @@
 format=1
-version=1.30
-file=relay-1.30.zip
-size=1493296
-sha256=670ecc5a5a49088f94b8b5c18e6ba3cdf85e83df21e3cdeb2a779a6d3085e34b
-notes=Centred track list, a Top button on longer lists, Title Case labels.
+version=1.31
+file=relay-1.31.zip
+size=1484958
+sha256=562c0efd3eae08f0946734a1ba7ad8158ae7ae50c0c996311ef115c6c2f462b4
+notes=Long press on power exits. No Top button. See-through icon. Smoother cover flow.

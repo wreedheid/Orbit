@@ -1,6 +1,6 @@
 format=1
-version=1.17
-file=nimbus-1.17.zip
-size=2182475
-sha256=da8543709dd6d46fe0e5bbd75a1eebfc060fd6efd35e7c3720fa3f11fe458697
-notes=A Top button on longer lists, Title Case labels.
+version=1.18
+file=nimbus-1.18.zip
+size=2178058
+sha256=06d8ba12cc50d3321c3548bd9915d56c9cb40dd07c8dbdd95bca70a458c6aaa1
+notes=Long press on power exits. No Top button. See-through icon.
