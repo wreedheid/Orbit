@@ -189,7 +189,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.19](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.19.zip),
+`app.json` once. By hand: [download Nimbus 1.19.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.19.1.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

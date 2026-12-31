@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.19.1 - 31 Dec 2026
+
+- The lit part of the sun ring is now the time left.
+- Golden hour is drawn at its real time.
+- Stars tonight has crisper clouds, with a star band at the clear spell.
+
 ## Orbit 7.44 - 31 Dec 2026
 
 - Dot style: the dot now sits in front of the small line, so names have the whole width.
