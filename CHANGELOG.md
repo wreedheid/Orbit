@@ -1,5 +1,11 @@
 # Changelog
 
+## Relay 1.34 - 31 Dec 2026
+
+- The Glow Edge player covers take their colours from the album art.
+- A warning if the card turns read-only.
+- Saves are written to the card at once.
+
 ## Nimbus 1.20.1 - 31 Dec 2026
 
 - The dot on the rain ring can be dragged back to the top to show now again.
