@@ -9,7 +9,7 @@
 - **Sends sound anywhere:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.41](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.42](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.42.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -95,12 +95,14 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 
 ![Settings in their Aurora colours, and the charging screen](pictures/banner-looks.jpg)
 
-- **Aurora:** every Settings group has its own colour.
+- **Aurora:** every Settings group has its own colour, or pick one of five palettes for Settings.
+- **On/off your way:** a switch, or a dot.
 - **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
 - **Follow the sun:** bright by day, dim at night.
 - **While charging:** a charging screen, then a desk clock.
 - **Battery at a glance:** percentage with a bolt, or a dot that turns from green to red.
 - **Saves power:** dims first, lowers the frame rate on battery, and can switch radios or the DISC off when idle.
+- **Smooth cover flow:** aims for 60 frames a second while it glides.
 - **Start and exit** with a plain fade, or switch the animations on.
 
 ## Controls
@@ -116,15 +118,15 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 | Play key: once, twice, three times | Play or pause, next, previous |
 | Volume keys | Volume, press or hold |
 | Power key | Screen on and off, as the DISC normally does |
+| Hold the power button | Exit Orbit, Relay or Nimbus |
 | Power in the round menu: tap 3 times | Exit Orbit |
 | Power in the round menu: tap 6 times | Power off |
 
-Settings are cards you flick through: Sound, Screen, Music & News, Connectivity, Updates and System. Longer lists have a Top button, and
-System > Beta holds experiments, starting with a short sleep test.
+Settings are cards you flick through: Sound, Screen, Music & News, Connectivity, Updates and System. System > Beta holds experiments, starting with a short sleep test.
 
 ## Download
 
-**[Download Orbit 7.41](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip)**
+**[Download Orbit 7.42](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.42.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -153,7 +155,7 @@ This has not been tried on a new DISC.
 - Relay does not play through the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.30](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.30.zip),
+`app.json` once. By hand: [download Relay 1.31](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.31.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -172,7 +174,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 - **Keeps the last forecast** for when you are offline.
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.17](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.17.zip),
+`app.json` once. By hand: [download Nimbus 1.18](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.18.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

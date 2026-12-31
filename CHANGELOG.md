@@ -1,5 +1,24 @@
 # Changelog
 
+## Orbit 7.42 - 31 Dec 2026
+
+- Holding the power button now exits Orbit (Relay 1.31 and Nimbus 1.18 too).
+- On/off settings show a switch, and flipping it says what it does. Or pick the pie menu's dot: Screen > Look > On/Off Style.
+- Five colour palettes for Settings: Screen > Look > Colour Palette.
+- The "Top" button is gone.
+- List text is centred properly.
+- Launcher icons are see-through like the DISC's own.
+- Cover flow aims for 60 frames a second while it glides.
+- Pie menu: wedges no longer go missing after a sub-menu.
+
+## Relay 1.31 - 31 Dec 2026
+
+- Holding the power button exits. No Top button. See-through icon. Smoother cover flow.
+
+## Nimbus 1.18 - 31 Dec 2026
+
+- Holding the power button exits. No Top button. See-through icon.
+
 ## Orbit 7.41 - 30 Dec 2026
 
 - New order in Settings: Sound, Screen, Music & News, Connectivity, Updates, System. Some rows moved, and some pie wedges too.
