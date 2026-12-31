@@ -1,6 +1,6 @@
 format=1
-version=1.19
-file=nimbus-1.19.zip
-size=2196081
-sha256=cd90036d7450d8f24806728d6496e6626f4aea169a1c5f68013236e460330afb
-notes=New look on every page. Tap sun and moon for a ring view. Warnings for US, Canada, NZ, Hong Kong.
+version=1.19.1
+file=nimbus-1.19.1.zip
+size=2195425
+sha256=ea742804c9b95a85212cdaa634eb23aa56c88ffeb589edc2ffafda45a6f75482
+notes=Sun ring now shows the time left, with golden hour at its real time. Crisper clouds on Stars.
