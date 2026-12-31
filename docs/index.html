@@ -3,135 +3,110 @@
 <title>Orbit: a music player for the FiiO SNOWSKY DISC</title>
 <meta name="description" content="Orbit is an unofficial music player for the FiiO SNOWSKY DISC, with its companion apps Relay and Nimbus.">
 <style>
-:root{--a:#9aa8ff;--b:#b56bff;--t:#3fd0e0;--ink:#eef0fc;--dim:#a6abc8}
 *{box-sizing:border-box}
-html{background:#000;scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:transparent;color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
-a{color:var(--a)}
-nav{position:sticky;top:0;z-index:2;display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:14px 20px;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);border-bottom:1px solid #1b1d2e}
-nav a{text-decoration:none;color:var(--dim);font-weight:600} nav a:hover{color:var(--ink)}
-main{max-width:980px;margin:0 auto;padding:0 18px 60px}
+html{background:#02030a;scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;color:#eef0fc;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif}
+a{color:#a9b6ff}
+#aurora{position:fixed;left:0;top:0;width:100vw;height:100lvh;z-index:-1;pointer-events:none;filter:blur(9px);transform:scale(1.08)}
+nav{position:sticky;top:0;z-index:2;display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding:14px 20px;background:rgba(2,3,10,.82);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(130,140,220,.18)}
+nav a{text-decoration:none;color:#aab0ce;font-weight:600;font-size:15px}
+main{max-width:920px;margin:0 auto;padding:0 18px 60px}
 img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:18px}
-.hero{text-align:center;padding:18px 0 8px} .hero img{max-width:720px;width:100%}
 h1{position:absolute;left:-9999px}
-.btn{display:inline-block;padding:14px 30px;border-radius:40px;font-weight:700;text-decoration:none;color:#000;background:linear-gradient(90deg,var(--t),var(--a),var(--b));box-shadow:0 0 34px rgba(150,120,255,.55)}
-.btn.alt{background:none;color:var(--ink);border:1px solid #3a3f66;box-shadow:none}
-.note{color:var(--dim);font-size:14px;max-width:640px;margin:18px auto 0}
-h2{font-size:30px;text-align:center}
-h3{margin:0 0 8px;font-size:21px;color:var(--a)}
-.card{background:rgba(9,10,19,.68);border:1px solid rgba(120,130,220,.22);border-radius:22px;padding:22px 24px;margin:16px 0;box-shadow:0 0 40px rgba(90,70,230,.10)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px} .grid .card{margin:0}
-.card ul{padding-left:20px;margin:0} .card li{margin:5px 0}
-table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #1e2136;vertical-align:top} th{color:var(--dim)}
+.hero{text-align:center;padding:14px 0 0}
+.hero>p:first-of-type img,.hero .art{border:1px solid rgba(130,140,220,.22)}
+.pitch{max-width:640px;margin:26px auto 0;text-align:left}
+.pitch>p:first-child{text-align:center;font-size:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0}
+.btn{display:inline-block;padding:14px 30px;border-radius:40px;font-weight:700;text-decoration:none;color:#02030a;background:linear-gradient(90deg,#4ff0c0,#62b4ff,#b98bff);box-shadow:0 0 30px rgba(110,130,255,.5)}
+.btn.alt{background:rgba(9,10,22,.6);color:#eef0fc;border:1px solid #3a3f66;box-shadow:none}
+.note{color:#a6abc8;font-size:14px;max-width:640px;margin:0 auto}
+section{margin:72px 0 0}
+h2{font-size:34px;text-align:center;letter-spacing:-.01em;margin:0 0 18px}
+h3{margin:40px 0 14px;font-size:23px;text-align:center;background:linear-gradient(90deg,#4ff0c0,#62b4ff,#b98bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{text-align:center;font-size:20px;margin:0 0 18px}
+.card{background:rgba(8,10,24,.66);border:1px solid rgba(130,140,220,.22);border-radius:22px;padding:20px 24px;margin:14px 0}
+.card>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
+ul,ol{padding-left:20px}li{margin:7px 0}
+details{margin:12px 0}summary{cursor:pointer;color:#a9b6ff;font-weight:600}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #1e2136;vertical-align:top}th{color:#a6abc8}
 code{background:#161828;border-radius:6px;padding:1px 6px;font-size:.9em;overflow-wrap:anywhere}
-.relay h3,.relay h2{color:#c9a0ff} .nimbus h2{color:#8fd0ff}
+.window{margin:18px auto 0;max-width:720px}.window img{border:1px solid #343a62}
 .center{text-align:center}
-footer{text-align:center;color:var(--dim);font-size:14px;padding:30px 0}
-section{margin:56px 0} section h2{margin:0 0 20px} section.hero{margin:0}
-.card>:first-child,.card .text>:first-child{margin-top:0} .card>:last-child,.card .text>:last-child{margin-bottom:0}
-.card p,.card ul,.card ol{margin:12px 0}
-.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
-.row{display:flex;flex-direction:column;gap:22px} .row .text{flex:1.15;min-width:0}
-@media(min-width:760px){.row{flex-direction:row;align-items:center} .row:nth-of-type(even){flex-direction:row-reverse} .row .shots{flex:1} .row .shots.n2{flex-direction:column} .row .shots.n2 figure{flex:none;width:72%} .row .shots.n2 figure:nth-child(1){align-self:flex-start} .row .shots.n2 figure:nth-child(2){align-self:flex-end;margin-top:-6%}}
-.shots{display:flex;flex-wrap:wrap;gap:22px 16px;justify-content:center}
-figure{margin:0;flex:1 1 140px;max-width:280px;text-align:center}
-figure img{width:100%;aspect-ratio:1;border-radius:50%;border:2px solid #343a62;box-shadow:0 0 26px rgba(130,110,255,.55),0 0 70px rgba(60,190,220,.25)}
-figcaption{color:var(--dim);font-size:14px;margin-top:10px}
-.n1 figure{flex:0 1 300px}
-.window{max-width:760px;flex:none;margin:26px auto 0} .window img{aspect-ratio:auto;height:auto;border-radius:0 0 14px 14px;border-width:1px}
-.dots{display:flex;gap:7px;padding:10px 14px;background:#171a2c;border-radius:14px 14px 0 0} .dots i{width:11px;height:11px;border-radius:50%;background:#4a4f78}
-.wide{padding:0 0 26px}
-.glow{mix-blend-mode:screen;border-radius:0}
-.mist{position:fixed;inset:-25vmax;z-index:-1;pointer-events:none;overflow:hidden}
-.mist i{position:absolute;width:90vmax;height:90vmax;border-radius:50%;opacity:.42;animation:drift 26s ease-in-out infinite alternate;will-change:transform}
-.mist i:nth-child(1){left:-10%;top:-5%;background:radial-gradient(closest-side,#5366ff,transparent);animation-duration:11s}
-.mist i:nth-child(2){right:-8%;top:18%;background:radial-gradient(closest-side,#a040ff,transparent);animation-name:drift2;animation-duration:14s;animation-delay:-5s}
-.mist i:nth-child(3){left:5%;bottom:-8%;background:radial-gradient(closest-side,#12a8cc,transparent);animation-duration:17s;animation-delay:-8s}
-.mist i:nth-child(4){right:12%;bottom:8%;background:radial-gradient(closest-side,#4a35d8,transparent);animation-name:drift2;animation-duration:9s;animation-delay:-3s}
-@keyframes drift{0%{transform:translate(0,0) scale(1);opacity:.35}33%{transform:translate(30vmax,8vmax) scale(1.3,.8);opacity:.6}66%{transform:translate(12vmax,30vmax) scale(.75,1.15);opacity:.35}100%{transform:translate(-14vmax,10vmax) scale(1.15);opacity:.55}}
-@keyframes drift2{0%{transform:translate(0,0) scale(1.1);opacity:.55}33%{transform:translate(-28vmax,14vmax) scale(.8,1.25);opacity:.3}66%{transform:translate(-10vmax,-24vmax) scale(1.3,.85);opacity:.6}100%{transform:translate(16vmax,-8vmax) scale(.9);opacity:.4}}
-@media(prefers-reduced-motion:reduce){.mist i{animation:none} html{scroll-behavior:auto}}
-@media(max-width:600px){nav{gap:14px;padding:12px 14px;font-size:15px} .card{padding:18px} .shots:not(.n1) figure{flex-basis:40%}}
+footer{text-align:center;color:#a6abc8;font-size:14px;padding:48px 0 0}
+@media(max-width:600px){h2{font-size:28px}.card{padding:18px}main{padding:0 14px 50px}}
 </style></head><body>
-<div class="mist" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<nav><a href="#top">Orbit</a><a href="#download">Download</a><a href="#features">Features</a><a href="#controls">Controls</a><a href="#relay">Relay</a><a href="#nimbus">Nimbus</a><a href="#install">Install</a><a href="#going-online">Privacy</a><a href="https://github.com/wreedheid/Orbit">GitHub</a></nav>
+<canvas id="aurora" aria-hidden="true"></canvas>
+<nav><a href="#top">Orbit</a><a href="#features">Features</a><a href="#controls">Controls</a><a href="#download">Download</a><a href="#relay">Relay</a><a href="#nimbus">Nimbus</a><a href="#install">Install</a><a href="#going-online">Privacy</a><a href="https://github.com/wreedheid/Orbit">GitHub</a></nav>
 <main id="top">
-<div class="hero"><h1>Orbit, a music player for the FiiO SNOWSKY DISC</h1>
-<img class="glow" src="orbit-hero.png" width="1200" height="1500" alt="Orbit screens on one glowing ring">
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip">Download Orbit 7.41</a><a class="btn alt" href="#features">See what it does</a></div>
+<div class="hero"><h1>Orbit, a music player for the FiiO SNOWSKY DISC</h1><p><img loading="lazy" alt="Orbit, a music player for the FiiO SNOWSKY DISC: Now Playing, cover flow and the album magazine under an aurora" src="orbit-hero.png" /></p>
+<div class="pitch"><p><strong>Your files. A round screen built around them.</strong> Orbit is a music player for the FiiO SNOWSKY DISC.</p>
+<ul>
+<li><strong>Plays your library:</strong> FLAC, ALAC, WAV, DSD, Opus and more, gapless.</li>
+<li><strong>Covers you can flick through:</strong> jewel cases, MiniDiscs and a magazine page for each album.</li>
+<li><strong>Sends sound anywhere:</strong> Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.</li>
+<li><strong>Updates</strong> over Wi-Fi.</li>
+</ul></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip">Download Orbit 7.41</a><a class="btn alt" href="#features">See the features</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
-<section id="features"><h2>Features</h2><div class="card row"><div class="text"><h3>Your library</h3><ul>
-<li>Plays the files on your TF card. It picks up FLAC, MP3, WAV, AAC and M4A, ALAC, Ogg, Opus, APE, WavPack,
-  AIFF, DSD and WMA files. Decoding is done by the DISC's own library, and not every format has been tried.</li>
-<li>Browse by Artists, Albums, Genres, Favorites, Playlists or Folders.</li>
-<li>A-Z dial for long artist lists: slide along the bottom and let go.</li>
-<li>The first start reads the whole card. Later starts are quick, and new music is found in the background.</li>
-</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/home.jpg" alt="Home menu"><figcaption>Home menu</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/az.jpg" alt="A-Z dial"><figcaption>A-Z dial</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Covers</h3><ul>
-<li><strong>Cover flow:</strong> flick through your albums. Show covers in CD jewel cases, as plain squares, as files or as
-  MiniDiscs, turned away at the sides. MiniDisc also shows on Now Playing, with the disc turning. Buttons jump to the
-  start and the end.</li>
-<li><strong>Album roulette:</strong> the first card of the cover flow. The covers flip past and the album they land on plays.</li>
-<li><strong>Choose a cover:</strong> hold an album &gt; Cover, and pick the picture from the file, the folder or online.</li>
-<li>Missing covers can be fetched online. Covers are prepared in the background and kept on the card.</li>
-<li><strong>Album magazine:</strong> a page for the record with round buttons for the story, the artist, the tracks and the facts. Hold the cover on
-  Now Playing to get those buttons there, and hold again to go back.</li>
-</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/coverflow.jpg" alt="Cover flow"><figcaption>Cover flow</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/magazine.jpg" alt="Album magazine"><figcaption>Album magazine</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Now Playing</h3><ul>
-<li>Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.</li>
-<li>The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.</li>
-<li>The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu, or hold previous or next. Tap the top
-  of the screen for details about the sound.</li>
-<li>A soft mist in your accent colour behind it, which you can switch off.</li>
-<li>Square cover or a spinning round record, and two looks for a paused song.</li>
-<li>Queue songs to play next, shuffle, repeat one or all, and a sleep timer that pauses or powers off.</li>
-<li>Gapless playback, optional crossfade, and ReplayGain per track or per album.</li>
-<li>Songs without ReplayGain tags can be measured while charging, so they play at an even volume.</li>
-<li>A short animation when an album ends.</li>
-</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/nowplaying.jpg" alt="Now Playing"><figcaption>Now Playing</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Sound</h3><ul>
-<li>Five-slider equaliser with presets (Flat, Bass boost, Warm, Analytical, Bright, Vocal, V-shape, Harman-ish,
-  Late night).</li>
-<li>A parametric equaliser on the setup page: up to 10 bands with frequency, gain and Q, saved as your own presets.</li>
-<li>Crossfeed for headphones, Space (Off, Room, Wide) and loudness that follows the volume.</li>
-<li>The sound settings are matched in volume, so switching them does not jump in level.</li>
-<li>DAC filter choice, low or high gain, and DAC power saving.</li>
-<li>Volume limit, and a remembered volume for each output.</li>
-</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/eq.jpg" alt="Equaliser"><figcaption>Equaliser</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Headphones and speakers</h3><ul>
-<li>Bluetooth: scan and tap to pair. Battery level of the headphones, and song info on car and speaker screens,
-  where the device supports it.</li>
-<li>Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.</li>
-<li>Send music to a network speaker with AirPlay, Chromecast or UPnP.</li>
-<li>USB DAC, Storage and Web setup open on a double tap, so a stray touch does not start them.</li>
-<li><strong>USB DAC:</strong> use the DISC as your computer's sound card. It follows the computer's sample rate.</li>
-<li><strong>USB storage:</strong> open the card on your computer without taking it out. Orbit first puts a zip of its logs
-  on the card, with passwords blanked. After you eject it and tap Done, Orbit opens again.</li>
-</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/usbdac.jpg" alt="USB DAC"><figcaption>USB DAC</figcaption></figure></div></div><div class="card row"><div class="text"><h3>Radio and news</h3><ul>
-<li>Built-in stations: KINK and its Distortion, 80s and 90s channels, Cream, Poolsuite FM, Radio Paradise
-  (also in FLAC), FIP, Groove Salad and Space Station Soma.</li>
-<li>Search for more stations on the setup page, or add your own in a text file.</li>
-<li><strong>News:</strong> today's stories in English from Kagi News, in the sections you pick. Read while the music plays. Stories are kept on
-  the card, so News opens at once, also without Wi-Fi.</li>
-</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/radio.jpg" alt="Internet radio"><figcaption>Internet radio</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/news.jpg" alt="News"><figcaption>News</figcaption></figure></div></div><div class="card "><div class="row"><div class="text"><h3>From your computer</h3><p>Double tap <strong>Web setup</strong> on the DISC, and visit the address it shows.</p>
+<section id="features"><h2>Features</h2><article class="feature"><h3>Your library</h3><p><img loading="lazy" alt="Home menu, cover flow and the A-Z dial" src="pictures/banner-library.jpg" /></p><div class="card "><ul>
+<li><strong>Every format on your card:</strong> FLAC, MP3, WAV, AAC, M4A, ALAC, Ogg, Opus, APE, WavPack, AIFF, DSD and WMA.
+  The DISC's own library decodes them, and not every format has been tried.</li>
+<li><strong>Six ways in:</strong> Artists, Albums, Genres, Favorites, Playlists and Folders.</li>
+<li><strong>A-Z dial:</strong> slide along the bottom, let go, you are there.</li>
+<li><strong>Ready fast:</strong> the card is read once, and new music is found in the background.</li>
+</ul></div></article><article class="feature"><h3>Covers</h3><p><img loading="lazy" alt="Cover styles and the album magazine" src="pictures/banner-covers.jpg" /></p><div class="card "><ul>
+<li><strong>Cover flow in four styles:</strong> CD jewel case, square, file or MiniDisc.</li>
+<li><strong>In MiniDisc style,</strong> the disc spins on Now Playing.</li>
+<li><strong>Album roulette:</strong> let the covers fly past and play where they land.</li>
+<li><strong>Album magazine:</strong> story, artist, tracks and facts for the record. Hold the cover on Now Playing to reach it.</li>
+<li><strong>Missing covers</strong> can be fetched online, or picked by you: hold an album &gt; Cover.</li>
+</ul></div></article><article class="feature"><h3>Now Playing</h3><p><img loading="lazy" alt="Equaliser, Now Playing and the USB DAC screen" src="pictures/banner-playing.jpg" /></p><div class="card "><ul>
+<li><strong>Bit-perfect at a glance:</strong> a green dot next to the format.</li>
+<li><strong>One tap away:</strong> shuffle, repeat, favourite and the track list.</li>
+<li><strong>Seek</strong> from the round menu, or hold previous or next.</li>
+<li><strong>Sound details:</strong> tap the top of the screen.</li>
+<li><strong>Your mood:</strong> square cover or round record, with a soft mist in your accent colour.</li>
+<li><strong>Queue,</strong> repeat one or all, and a sleep timer.</li>
+<li><strong>Gapless,</strong> optional crossfade and ReplayGain. Untagged songs can be measured while charging.</li>
+</ul></div></article><article class="feature"><h3>Sound</h3><div class="card "><ul>
+<li><strong>Five-slider equaliser</strong> with nine presets.</li>
+<li><strong>Parametric EQ</strong> from your computer: up to 10 bands, saved as your own presets.</li>
+<li><strong>Crossfeed, Space and Loudness,</strong> level-matched so switching does not jump.</li>
+<li><strong>DAC filter,</strong> low or high gain and DAC power saving.</li>
+<li><strong>Volume limit,</strong> and a remembered volume for each output.</li>
+</ul></div></article><article class="feature"><h3>Headphones and speakers</h3><div class="card "><ul>
+<li><strong>Bluetooth:</strong> scan, tap, paired. LDAC, AAC and SBC, with aptX HD and aptX as an option.</li>
+<li><strong>Headphone battery level</strong> and song info on car and speaker screens, where the device supports it.</li>
+<li><strong>Network speakers:</strong> AirPlay, Chromecast and UPnP.</li>
+<li><strong>USB DAC:</strong> your computer's sound card, following its sample rate.</li>
+<li><strong>USB storage:</strong> open the card from your computer without taking it out. A zip of the logs, passwords blanked,
+  is put on it first.</li>
+<li><strong>No accidents:</strong> USB DAC, Storage and Web setup open on a double tap.</li>
+</ul></div></article><article class="feature"><h3>Radio and news</h3><p><img loading="lazy" alt="Web setup, internet radio and news" src="pictures/banner-radio.jpg" /></p><div class="card "><ul>
+<li><strong>Built-in stations:</strong> KINK and its channels, Cream, Poolsuite FM, Radio Paradise (also FLAC), FIP,
+  Groove Salad and Space Station Soma.</li>
+<li><strong>Add your own:</strong> search on the setup page, or use a text file.</li>
+<li><strong>News from Kagi:</strong> today's stories in English, read while the music plays, also without Wi-Fi.</li>
+</ul></div></article><article class="feature"><h3>From your computer</h3><div class="card "><p>Double tap <strong>Web setup</strong> on the DISC and visit the address it shows.</p>
 <ul>
-<li>Change the settings of the DISC from a bigger screen.</li>
-<li>Play the music on the DISC in your browser.</li>
-<li>Make and edit playlists, and search and save radio stations.</li>
-<li>Shape the sound with the parametric equaliser.</li>
-<li>Rearrange the menus by drag and drop: move, hide and rename entries.</li>
-<li>Download the logs, or upload an update.</li>
-<li>A tab each for Relay and Nimbus, when installed: brightness, screen-off, startup animation and uninstall.</li>
-</ul></div><div class="shots n1 "><figure><img loading="lazy" width="540" height="540" src="screens/websetup.jpg" alt="Web setup"><figcaption>Web setup</figcaption></figure></div></div><figure class="window"><div class="dots"><i></i><i></i><i></i></div><a href="screens/webconfig.jpg"><img loading="lazy" width="1100" height="980" src="screens/webconfig.jpg" alt="The Orbit setup page in a computer browser"></a><figcaption>The setup page in your browser (sample values)</figcaption></figure></div><div class="card row"><div class="text"><h3>Screen, power and looks</h3><ul>
-<li>Accent colours: White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
-<li>Follow the sun: full brightness by day, dimming through dusk at night.</li>
-<li>Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.</li>
-<li>While charging: a charging screen, and after a minute a desk clock that dims at night.</li>
-<li>Battery percentage on Home, Now Playing and the pie menu, with a bolt while charging. Off the charger a dot
-  goes from green to red as the battery drains.</li>
-<li>The Home list stops at both ends. Settings &gt; Screen &gt; Look &gt; Home screen loops makes it go round.</li>
-<li>Battery saver, a lower frame rate on battery, Wi-Fi and Bluetooth off after five minutes of dark screen when idle,
-  and power off when idle.</li>
-<li>Start and exit with a plain fade and short sounds. The animations can be switched on in Settings &gt; Look.</li>
-</ul></div><div class="shots n2 "><figure><img loading="lazy" width="540" height="540" src="screens/settings.jpg" alt="Settings"><figcaption>Settings</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/charging.jpg" alt="Charging"><figcaption>Charging</figcaption></figure></div></div></section>
+<li><strong>All your settings</strong> on a big screen.</li>
+<li><strong>Listen in the browser</strong> to the music on the DISC.</li>
+<li><strong>Playlists and radio stations:</strong> make, search, save.</li>
+<li><strong>Your own menus:</strong> drag to move, hide or rename.</li>
+<li><strong>Logs and updates:</strong> download or upload.</li>
+<li><strong>Relay and Nimbus tabs</strong> when they are installed.</li>
+</ul></div><figure class="window"><p><img loading="lazy" alt="The setup page in a computer browser, with sample values" src="pictures/webconfig.jpg" /></p></figure></article><article class="feature"><h3>Screen, power and looks</h3><p><img loading="lazy" alt="Settings in their Aurora colours, and the charging screen" src="pictures/banner-looks.jpg" /></p><div class="card "><ul>
+<li><strong>Aurora:</strong> every Settings group has its own colour.</li>
+<li><strong>Seven accents:</strong> White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
+<li><strong>Follow the sun:</strong> bright by day, dim at night.</li>
+<li><strong>While charging:</strong> a charging screen, then a desk clock.</li>
+<li><strong>Battery at a glance:</strong> percentage with a bolt, or a dot that turns from green to red.</li>
+<li><strong>Saves power:</strong> dims first, lowers the frame rate on battery, and can switch radios or the DISC off when idle.</li>
+<li><strong>Start and exit</strong> with a plain fade, or switch the animations on.</li>
+</ul></div></article></section>
 <section id="controls"><h2>Controls</h2><div class="card "><table>
 <thead>
 <tr>
@@ -188,51 +163,52 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </table>
 <p>Settings are cards you flick through: Sound, Screen, Music &amp; News, Connectivity, Updates and System. Longer lists have a Top button, and
 System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip">Download Orbit 7.41</a></p><p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip">Download Orbit 7.41</a></p><details>
+<summary>About the FiiO hardware library</summary>
+<p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
 says the DISC firmware already installs it, so the download should work as it is.
-This has not been tried on a new DISC.</p></div></section>
-<section class="center wide"><p><img loading="lazy" class="glow" alt="The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather" src="orbit-apps.png" /></p></section>
-<section id="relay" class="relay"><h2>Relay</h2><div class="shots n3 "><figure><img loading="lazy" width="540" height="540" src="screens/relay.jpg" alt="Your albums"><figcaption>Your albums</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/relay-player.jpg" alt="Player"><figcaption>Player</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/relay-volume.jpg" alt="Speaker volume"><figcaption>Speaker volume</figcaption></figure></div><div class="card "><p>A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.</p>
-<ul>
-<li>Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.</li>
-<li>A player with track list, volume screen and progress round the rim.</li>
-<li>The same cover styles as Orbit (jewel case, square, file, MiniDisc): swipe down, <strong>Display</strong>, <strong>Cover style</strong>.</li>
-<li><strong>Even volume</strong> sends the music over AirPlay with ReplayGain applied. Hold the speaker's name for
-  <strong>full quality</strong>, where a UPnP or Cast speaker fetches your file itself.</li>
-<li>It never turns a speaker up by itself: on connecting it lowers a loud speaker to 25.</li>
-<li>Shows the same covers as Orbit and uses the Wi-Fi networks Orbit saved.</li>
-<li>It does not play on the DISC's own headphone output.</li>
+This has not been tried on a new DISC.</p>
+</details></div><p><img loading="lazy" alt="The three apps: Orbit for your music, Relay for your speakers, Nimbus for the weather" src="orbit-apps.png" /></p></section>
+<section id="relay"><h2>Relay</h2><p class="lead"><strong>Your albums on your speakers.</strong> A small companion app for AirPlay, Cast and UPnP.</p><p><img loading="lazy" alt="Relay: cover styles, albums and the display menu" src="pictures/banner-relay.jpg" /></p><div class="card "><ul>
+<li><strong>Swipe, tap Connect, pick a speaker.</strong></li>
+<li><strong>The same four cover styles</strong> as Orbit: swipe down, <strong>Display</strong>, <strong>Cover style</strong>.</li>
+<li><strong>Player</strong> with track list, volume screen and progress round the rim.</li>
+<li><strong>Even volume</strong> over AirPlay with ReplayGain, or hold the speaker's name for <strong>full quality</strong> (UPnP and Cast).</li>
+<li><strong>No surprises:</strong> a loud speaker is turned down to 25 when you connect, never up.</li>
+<li><strong>Shares</strong> Orbit's covers and saved Wi-Fi networks.</li>
+<li>Relay does not play through the DISC's own headphone output.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Relay</strong>. Then open the File browser, go to <code>apps/relay</code> and tap
 <code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.30.zip">download Relay 1.30</a>,
 copy <code>apps/relay</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Third-party notices are inside the download.</p></div></section>
-<section id="nimbus" class="nimbus"><h2>Nimbus</h2><div class="shots n4 "><figure><img loading="lazy" width="540" height="540" src="screens/nimbus.jpg" alt="Rain ring"><figcaption>Rain ring</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-snow.jpg" alt="Snow"><figcaption>Snow</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-sun.jpg" alt="Sun strength"><figcaption>Sun strength</figcaption></figure><figure><img loading="lazy" width="540" height="540" src="screens/nimbus-air.jpg" alt="Air quality"><figcaption>Air quality</figcaption></figure></div><div class="card "><p>A separate, small weather app made for the round screen. No account or key needed.</p>
-<ul>
-<li><strong>Rain and snow ring:</strong> the next 2 hours round the rim, with an answer in the middle such as "Rain at 16:00".
-  Drag round the rim to look ahead.</li>
-<li>Moving weather behind it: rain, snow, clouds, fog, sun or stars.</li>
-<li>More pages: next 12 hours, 5 days, sun strength, air quality, sun and moon, and whether tonight is good for stargazing.</li>
-<li>Official weather warnings in Europe.</li>
-<li>Several places, and it can pick the place that belongs to the Wi-Fi network you are on.</li>
-<li>Keeps the last forecast, so it still shows something without a connection.</li>
-<li>Forecasts from Open-Meteo (KNMI's model in and around the Netherlands), with MET Norway as back-up.</li>
+<section id="nimbus"><h2>Nimbus</h2><p class="lead"><strong>The weather, drawn for a round screen.</strong> No account, no key.</p><p><img loading="lazy" alt="Nimbus: snow, the rain ring and sun strength" src="pictures/banner-nimbus.jpg" /></p><div class="card "><ul>
+<li><strong>Rain ring:</strong> the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".</li>
+<li><strong>Weather that moves:</strong> rain, snow, clouds, fog, sun or stars.</li>
+<li><strong>More pages:</strong> 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.</li>
+<li><strong>Warnings:</strong> official ones, in Europe.</li>
+<li><strong>Several places,</strong> picked by the Wi-Fi network you are on if you like.</li>
+<li><strong>Keeps the last forecast</strong> for when you are offline.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Nimbus</strong>. Then open the File browser, go to <code>apps/nimbus</code> and tap
 <code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.17.zip">download Nimbus 1.17</a>,
 copy <code>apps/nimbus</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
+<details>
+<summary>What Nimbus sends online</summary>
 <p>To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
 <a href="https://open-meteo.com">Open-Meteo</a>, sends it to <a href="https://api.met.no">MET Norway</a> when Open-Meteo does not answer, asks MeteoAlarm for
 warnings, and sends the names you search for to Open-Meteo. If you say yes to <strong>Near you</strong> (off until then), it also sends the addresses
 of nearby Wi-Fi routers, their signal strength, and your internet address to <a href="https://beacondb.net">beaconDB</a> to estimate where you are;
 the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
 before relying on them.</p>
+</details>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Data credits and third-party notices are inside the download.</p></div></section>
-<section id="need" class=""><h2>What you need</h2><div class="card "><ul>
+<section id="what-you-need"><h2>What you need</h2><div class="card "><ul>
 <li>A SNOWSKY DISC with firmware 2.73 or later</li>
 <li>A TF card with your music</li>
-</ul></div></section><section id="install" class=""><h2>Install</h2><div class="card "><ol>
+</ul></div></section>
+<section id="install"><h2>Install</h2><div class="card "><ol>
 <li>Unzip the download. (Safari may already have done this.)</li>
 <li>Copy the folder <code>apps/orbit</code> to the TF card, so that it sits at <code>apps/orbit/</code>.
    If that folder already exists, copy the files <strong>into</strong> it. Do not replace the folder:
@@ -244,7 +220,16 @@ before relying on them.</p>
 <p>If Orbit does not start, copy <code>libdisc_hw.so.1</code> from the <code>lib</code> folder of the
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application">DISC app SDK</a>
 into <code>apps/orbit/</code> and try again.</p>
-<p>The first start reads the whole card, so it takes longer than later starts.</p></div></section><section id="updates" class=""><h2>Updates</h2><div class="card "><p>From version 6.7.5, Orbit can update itself over Wi-Fi.</p>
+<p>The first start reads the whole card, so it takes longer than later starts.</p></div></section>
+<section id="updates"><h2>Updates</h2><div class="card "><ul>
+<li><strong>Automatic check,</strong> on by default.</li>
+<li><strong>Update all</strong> fetches Relay, Nimbus and Orbit in one go.</li>
+<li><strong>Small downloads:</strong> only the files that changed.</li>
+<li><strong>You decide:</strong> nothing is installed until you press Install.</li>
+</ul>
+<details>
+<summary>How updating works, in detail</summary>
+<p>From version 6.7.5, Orbit can update itself over Wi-Fi.</p>
 <ul>
 <li>Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
   and then every hour. It does not switch Wi-Fi on by itself.</li>
@@ -258,7 +243,9 @@ into <code>apps/orbit/</code> and try again.</p>
   Updates are not signed, so you are trusting this GitHub account.</li>
 <li>If a new version fails to start twice in a row, the previous one is put back.</li>
 </ul>
-<p>Version 6.7.3 or older: copy the new version to the card by hand, as under Install.</p></div></section><section id="setup-from-a-computer" class=""><h2>Setup from a computer</h2><div class="card "><ol>
+<p>Version 6.7.3 or older: copy the new version to the card by hand, as under Install.</p>
+</details></div></section>
+<section id="setup-from-a-computer"><h2>Setup from a computer</h2><div class="card "><ol>
 <li>On the DISC: open Settings and double tap <strong>Web setup</strong> under the cards.</li>
 <li>On a computer on the same Wi-Fi, open the address the DISC shows.</li>
 <li>Press <strong>Connect</strong> on the page, check that both show the same five stars,
@@ -268,7 +255,13 @@ into <code>apps/orbit/</code> and try again.</p>
 address on the DISC is the fallback.</p>
 <p>The page can change settings, search radio stations and manage playlists, and its Music tab plays
 the music on the DISC in your browser. It can also be
-used over HTTPS with the DISC's own certificate; the page explains how to trust it.</p></div></section><section id="going-online" class=""><h2>Privacy: going online</h2><div class="card "><p>Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:</p>
+used over HTTPS with the DISC's own certificate; the page explains how to trust it.</p></div></section>
+<section id="going-online"><h2>Going online</h2><div class="card "><p>Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. Online covers,
+Follow the sun and the user count send a little more. Each can be switched off. Online covers sends artist and
+album names, for your whole library while charging.</p>
+<details>
+<summary>Exactly what is sent, and to whom</summary>
+<p>Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:</p>
 <ul>
 <li><strong>Online covers</strong> (for albums without one, and for radio songs) sends the artist and the album or song
   name to MusicBrainz and the Cover Art Archive. The album magazine also gets the label and date there, and
@@ -284,18 +277,22 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
   Settings &gt; System &gt; About Orbit): once a week the DISC fetches a
   tiny file from GitHub so that it is counted, and reads the total back. No name or ID is sent; GitHub sees your
   public IP address.</li>
-</ul></div></section><section id="good" class=""><h2>Good to know</h2><div class="card "><ul>
+</ul>
+</details></div></section>
+<section id="good-to-know"><h2>Good to know</h2><div class="card "><ul>
 <li>Orbit is developed on one DISC. Installing it on someone else's has not been tried.</li>
 <li>Deep sleep is switched off, because it made the DISC restart.</li>
 <li>Features are built and checked in a simulator first. Not every one has been tried on a real DISC.</li>
 <li>Starting straight into Orbit at power-on is not available.</li>
 <li>If something goes wrong, <code>apps/orbit/orbit.log</code> records what happened.</li>
 </ul>
-<p>What changed in each version is in the <a href="https://github.com/wreedheid/Orbit/blob/main/CHANGELOG.md">changelog</a>.</p></div></section><section id="bug" class=""><h2>Reporting a bug</h2><div class="card "><p><a href="https://github.com/wreedheid/Orbit/issues">Open an issue</a> with your Orbit version, what you did
+<p>What changed in each version is in the <a href="https://github.com/wreedheid/Orbit/blob/main/CHANGELOG.md">changelog</a>.</p></div></section>
+<section id="reporting-a-bug"><h2>Reporting a bug</h2><div class="card "><p><a href="https://github.com/wreedheid/Orbit/issues">Open an issue</a> with your Orbit version, what you did
 and what happened.</p>
 <p><strong>Do not attach logs or the log zip to an issue.</strong> Issues are public, and logs can contain
 personal details such as network names, device names, addresses and file names.
-Say in the issue that you have logs, and we will arrange a private way to send them.</p></div></section><section id="stock" class=""><h2>Going back to stock</h2><div class="card "><p>Orbit does not replace or modify the DISC's firmware. It runs as an app from the TF card.</p>
+Say in the issue that you have logs, and we will arrange a private way to send them.</p></div></section>
+<section id="going-back-to-stock"><h2>Going back to stock</h2><div class="card "><p>Orbit does not replace or modify the DISC's firmware. It runs as an app from the TF card.</p>
 <ol>
 <li>Leave Orbit.</li>
 <li>On the DISC, go to Settings &gt; App management and remove Orbit. This removes it from the launcher.</li>
@@ -303,12 +300,14 @@ Say in the issue that you have logs, and we will arrange a private way to send t
 </ol>
 <p>Orbit also keeps a few things on the DISC itself, in <code>/usr/data/disckit</code> (such as saved
 Wi-Fi keys and speaker pairings). Deleting the card folder does not remove them, and no way
-to remove them from the DISC has been tested.</p></div></section><section id="credits" class=""><h2>Credits</h2><div class="card "><p>News by <a href="https://news.kagi.com">Kagi News</a> (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
+to remove them from the DISC has been tested.</p></div></section>
+<section id="credits-and-third-party-notices"><h2>Credits and third-party notices</h2><div class="card "><p>News by <a href="https://news.kagi.com">Kagi News</a> (CC BY-NC 4.0). Built with LVGL, FreeType, Mbed TLS,
 Montserrat, Font Awesome and others. Online covers from Apple's iTunes Search, MusicBrainz and the
 Cover Art Archive, and Wikipedia.
 Magazine texts from Wikipedia (CC BY-SA).
 <code>orbit-bluealsa</code> (the optional all-codecs Bluetooth service) is a separate program under the GNU GPL; its
-<a href="https://github.com/wreedheid/Orbit/tree/third-party">source is on the third-party branch</a>. See <a href="https://github.com/wreedheid/Orbit/blob/main/THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>.</p></div></section><section id="terms" class=""><h2>Terms</h2><div class="card "><ul>
+<a href="https://github.com/wreedheid/Orbit/tree/third-party">source is on the third-party branch</a>. See <a href="https://github.com/wreedheid/Orbit/blob/main/THIRD-PARTY-NOTICES.md">THIRD-PARTY-NOTICES.md</a>.</p></div></section>
+<section id="terms"><h2>Terms</h2><div class="card "><ul>
 <li>Orbit is free for personal use.</li>
 <li>Do not redistribute it, in whole or in part. Link to this page instead.</li>
 <li>It is provided "as is", without warranty of any kind. To the extent the law allows, the author
@@ -318,5 +317,19 @@ Magazine texts from Wikipedia (CC BY-SA).
   "do not redistribute" lines above do not apply to <code>orbit-bluealsa</code>, which is under the GPL.</li>
 </ul>
 <p>These terms are meant to be opened up once Orbit is stable.</p></div></section>
-<footer>Unofficial. Not affiliated with or endorsed by FiiO. <a href="https://github.com/wreedheid/Orbit">Source page on GitHub</a></footer>
-</main></body></html>
+<footer>Unofficial. Not affiliated with or endorsed by FiiO. <a href="https://github.com/wreedheid/Orbit">View on GitHub</a></footer>
+</main><script>
+(function(){var c=document.getElementById('aurora'),g=c.getContext('2d'),W=150,H=260;c.width=W;c.height=H;
+var R=[[.20,.050,1.1,.23,.20,[[60,240,150],[40,200,230],[110,120,255]],.60],
+       [.46,.070,1.6,-.17,.17,[[40,170,255],[125,120,255],[200,100,255]],.46],
+       [.76,.060,1.3,.13,.19,[[30,210,200],[90,120,255],[235,100,205]],.38]];
+function n(x){return .5+.25*Math.sin(x)+.25*Math.sin(x*2.31+1.7)}
+function draw(t){g.globalCompositeOperation='source-over';g.fillStyle='#02030a';g.fillRect(0,0,W,H);g.globalCompositeOperation='lighter';
+ R.forEach(function(r,k){for(var x=0;x<W;x+=1){var u=x/W,y=H*(r[0]+r[1]*Math.sin(u*r[2]*6.283+t*r[3]*3)+r[1]*.6*Math.sin(u*r[2]*14+k-t*r[3]*5));
+  var up=H*r[4]*(.45+1.1*n(u*8+t*.6+k*5)),ray=.35+.65*n(u*71-t*1.3+k*9),a=r[6]*ray*(.55+.45*n(u*7-t*.35+k));
+  var i=u<.5?0:1,f=u<.5?u*2:(u-.5)*2,p=r[5][i],q=r[5][i+1],col=[0,1,2].map(function(j){return Math.round(p[j]+(q[j]-p[j])*f)}).join(',');
+  var gr=g.createLinearGradient(0,y-up,0,y+up*.45);gr.addColorStop(0,'rgba('+col+',0)');gr.addColorStop(.69,'rgba('+col+','+a.toFixed(3)+')');gr.addColorStop(1,'rgba('+col+',0)');
+  g.fillStyle=gr;g.fillRect(x,y-up,1,up*1.45)}})}
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,last=0;
+draw(2);if(!still)(function loop(ms){requestAnimationFrame(loop);if(ms-last<40||document.hidden)return;last=ms;draw(2+ms/1000*.55)})(0)})();
+</script></body></html>

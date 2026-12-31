@@ -1,109 +1,107 @@
 # Orbit
-Orbit Player for the Snowsky Disc
 
-A music player for the FiiO SNOWSKY DISC that plays the files on your TF card.
+![Orbit, a music player for the FiiO SNOWSKY DISC: Now Playing, cover flow and the album magazine under an aurora](orbit-hero.png)
+
+**Your files. A round screen built around them.** Orbit is a music player for the FiiO SNOWSKY DISC.
+
+- **Plays your library:** FLAC, ALAC, WAV, DSD, Opus and more, gapless.
+- **Covers you can flick through:** jewel cases, MiniDiscs and a magazine page for each album.
+- **Sends sound anywhere:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
+- **Updates** over Wi-Fi.
+
+**[Download Orbit 7.41](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See [Terms](#terms).
 
-![Orbit on the SNOWSKY DISC: Now Playing, cover flow, album magazine, equaliser, settings and the charging screen on one ring](orbit-hero.png)
-
 The screens come from the desktop simulator, with a sample library and generated covers.
-
-**Jump to:** [Download](#download) · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 ## Features
 
 ### Your library
 
-![The home menu and the A-Z dial](pictures/strip-library.png)
+![Home menu, cover flow and the A-Z dial](pictures/banner-library.jpg)
 
-- Plays the files on your TF card. It picks up FLAC, MP3, WAV, AAC and M4A, ALAC, Ogg, Opus, APE, WavPack,
-  AIFF, DSD and WMA files. Decoding is done by the DISC's own library, and not every format has been tried.
-- Browse by Artists, Albums, Genres, Favorites, Playlists or Folders.
-- A-Z dial for long artist lists: slide along the bottom and let go.
-- The first start reads the whole card. Later starts are quick, and new music is found in the background.
+- **Every format on your card:** FLAC, MP3, WAV, AAC, M4A, ALAC, Ogg, Opus, APE, WavPack, AIFF, DSD and WMA.
+  The DISC's own library decodes them, and not every format has been tried.
+- **Six ways in:** Artists, Albums, Genres, Favorites, Playlists and Folders.
+- **A-Z dial:** slide along the bottom, let go, you are there.
+- **Ready fast:** the card is read once, and new music is found in the background.
 
 ### Covers
 
-![Cover flow and the album magazine](pictures/strip-covers.png)
+![Cover styles and the album magazine](pictures/banner-covers.jpg)
 
-- **Cover flow:** flick through your albums. Show covers in CD jewel cases, as plain squares, as files or as
-  MiniDiscs, turned away at the sides. MiniDisc also shows on Now Playing, with the disc turning. Buttons jump to the
-  start and the end.
-- **Album roulette:** the first card of the cover flow. The covers flip past and the album they land on plays.
-- **Choose a cover:** hold an album > Cover, and pick the picture from the file, the folder or online.
-- Missing covers can be fetched online. Covers are prepared in the background and kept on the card.
-- **Album magazine:** a page for the record with round buttons for the story, the artist, the tracks and the facts. Hold the cover on
-  Now Playing to get those buttons there, and hold again to go back.
+- **Cover flow in four styles:** CD jewel case, square, file or MiniDisc.
+- **In MiniDisc style,** the disc spins on Now Playing.
+- **Album roulette:** let the covers fly past and play where they land.
+- **Album magazine:** story, artist, tracks and facts for the record. Hold the cover on Now Playing to reach it.
+- **Missing covers** can be fetched online, or picked by you: hold an album > Cover.
 
 ### Now Playing
 
-![Now Playing and the equaliser](pictures/strip-sound.png)
+![Equaliser, Now Playing and the USB DAC screen](pictures/banner-playing.jpg)
 
-- Cover, title and artist, with shuffle, repeat, favourite and the track list one tap away.
-- The format of the song is shown at the top. A green dot next to it means it reaches the output bit-perfect.
-- The rim shows the progress. To seek, swipe down from the top and pick Seek in the round menu, or hold previous or next. Tap the top
-  of the screen for details about the sound.
-- A soft mist in your accent colour behind it, which you can switch off.
-- Square cover or a spinning round record, and two looks for a paused song.
-- Queue songs to play next, shuffle, repeat one or all, and a sleep timer that pauses or powers off.
-- Gapless playback, optional crossfade, and ReplayGain per track or per album.
-- Songs without ReplayGain tags can be measured while charging, so they play at an even volume.
-- A short animation when an album ends.
+- **Bit-perfect at a glance:** a green dot next to the format.
+- **One tap away:** shuffle, repeat, favourite and the track list.
+- **Seek** from the round menu, or hold previous or next.
+- **Sound details:** tap the top of the screen.
+- **Your mood:** square cover or round record, with a soft mist in your accent colour.
+- **Queue,** repeat one or all, and a sleep timer.
+- **Gapless,** optional crossfade and ReplayGain. Untagged songs can be measured while charging.
 
 ### Sound
-- Five-slider equaliser with presets (Flat, Bass boost, Warm, Analytical, Bright, Vocal, V-shape, Harman-ish,
-  Late night).
-- A parametric equaliser on the setup page: up to 10 bands with frequency, gain and Q, saved as your own presets.
-- Crossfeed for headphones, Space (Off, Room, Wide) and loudness that follows the volume.
-- The sound settings are matched in volume, so switching them does not jump in level.
-- DAC filter choice, low or high gain, and DAC power saving.
-- Volume limit, and a remembered volume for each output.
+
+- **Five-slider equaliser** with nine presets.
+- **Parametric EQ** from your computer: up to 10 bands, saved as your own presets.
+- **Crossfeed, Space and Loudness,** level-matched so switching does not jump.
+- **DAC filter,** low or high gain and DAC power saving.
+- **Volume limit,** and a remembered volume for each output.
 
 ### Headphones and speakers
-- Bluetooth: scan and tap to pair. Battery level of the headphones, and song info on car and speaker screens,
-  where the device supports it.
-- Choice of Bluetooth quality, and an optional switch that adds aptX HD and aptX next to LDAC, AAC and SBC.
-- Send music to a network speaker with AirPlay, Chromecast or UPnP.
-- USB DAC, Storage and Web setup open on a double tap, so a stray touch does not start them.
-- **USB DAC:** use the DISC as your computer's sound card. It follows the computer's sample rate.
-- **USB storage:** open the card on your computer without taking it out. Orbit first puts a zip of its logs
-  on the card, with passwords blanked. After you eject it and tap Done, Orbit opens again.
+
+- **Bluetooth:** scan, tap, paired. LDAC, AAC and SBC, with aptX HD and aptX as an option.
+- **Headphone battery level** and song info on car and speaker screens, where the device supports it.
+- **Network speakers:** AirPlay, Chromecast and UPnP.
+- **USB DAC:** your computer's sound card, following its sample rate.
+- **USB storage:** open the card from your computer without taking it out. A zip of the logs, passwords blanked,
+  is put on it first.
+- **No accidents:** USB DAC, Storage and Web setup open on a double tap.
 
 ### Radio and news
-- Built-in stations: KINK and its Distortion, 80s and 90s channels, Cream, Poolsuite FM, Radio Paradise
-  (also in FLAC), FIP, Groove Salad and Space Station Soma.
-- Search for more stations on the setup page, or add your own in a text file.
-- **News:** today's stories in English from Kagi News, in the sections you pick. Read while the music plays. Stories are kept on
-  the card, so News opens at once, also without Wi-Fi.
+
+![Web setup, internet radio and news](pictures/banner-radio.jpg)
+
+- **Built-in stations:** KINK and its channels, Cream, Poolsuite FM, Radio Paradise (also FLAC), FIP,
+  Groove Salad and Space Station Soma.
+- **Add your own:** search on the setup page, or use a text file.
+- **News from Kagi:** today's stories in English, read while the music plays, also without Wi-Fi.
 
 ### From your computer
-Double tap **Web setup** on the DISC, and visit the address it shows.
-- Change the settings of the DISC from a bigger screen.
-- Play the music on the DISC in your browser.
-- Make and edit playlists, and search and save radio stations.
-- Shape the sound with the parametric equaliser.
-- Rearrange the menus by drag and drop: move, hide and rename entries.
-- Download the logs, or upload an update.
-- A tab each for Relay and Nimbus, when installed: brightness, screen-off, startup animation and uninstall.
+
+Double tap **Web setup** on the DISC and visit the address it shows.
+
+- **All your settings** on a big screen.
+- **Listen in the browser** to the music on the DISC.
+- **Playlists and radio stations:** make, search, save.
+- **Your own menus:** drag to move, hide or rename.
+- **Logs and updates:** download or upload.
+- **Relay and Nimbus tabs** when they are installed.
 
 ![The setup page in a computer browser, with sample values](pictures/webconfig.jpg)
 
 ### Screen, power and looks
 
-![Settings cards and the charging screen](pictures/strip-screen.png)
+![Settings in their Aurora colours, and the charging screen](pictures/banner-looks.jpg)
 
-- Accent colours: White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
-- Follow the sun: full brightness by day, dimming through dusk at night.
-- Screen-off time, dim before the screen goes off, and double tap to wake it for a while afterwards.
-- While charging: a charging screen, and after a minute a desk clock that dims at night.
-- Battery percentage on Home, Now Playing and the pie menu, with a bolt while charging. Off the charger a dot
-  goes from green to red as the battery drains.
-- The Home list stops at both ends. Settings > Screen > Look > Home screen loops makes it go round.
-- Battery saver, a lower frame rate on battery, Wi-Fi and Bluetooth off after five minutes of dark screen when idle,
-  and power off when idle.
-- Start and exit with a plain fade and short sounds. The animations can be switched on in Settings > Look.
+- **Aurora:** every Settings group has its own colour.
+- **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
+- **Follow the sun:** bright by day, dim at night.
+- **While charging:** a charging screen, then a desk clock.
+- **Battery at a glance:** percentage with a bolt, or a dot that turns from green to red.
+- **Saves power:** dims first, lowers the frame rate on battery, and can switch radios or the DISC off when idle.
+- **Start and exit** with a plain fade, or switch the animations on.
 
 ## Controls
 
@@ -128,25 +126,31 @@ System > Beta holds experiments, starting with a short sleep test.
 
 **[Download Orbit 7.41](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.41.zip)**
 
+<details markdown="1">
+<summary>About the FiiO hardware library</summary>
+
 Orbit uses FiiO's hardware library `libdisc_hw.so.1`, which is not in the download. The
 [DISC app SDK documentation](https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md)
 says the DISC firmware already installs it, so the download should work as it is.
 This has not been tried on a new DISC.
 
-![The three apps: Orbit for your music, Relay to send it to a speaker, Nimbus for the weather](orbit-apps.png)
+</details>
+
+![The three apps: Orbit for your music, Relay for your speakers, Nimbus for the weather](orbit-apps.png)
 
 ## Relay
 
-A separate, small app that shows your albums and plays them on an AirPlay, Cast or UPnP speaker.
+**Your albums on your speakers.** A small companion app for AirPlay, Cast and UPnP.
 
-- Swipe through your covers, tap Connect and pick a speaker. A-Z dial for jumping through the albums.
-- A player with track list, volume screen and progress round the rim.
-- The same cover styles as Orbit (jewel case, square, file, MiniDisc): swipe down, **Display**, **Cover style**.
-- **Even volume** sends the music over AirPlay with ReplayGain applied. Hold the speaker's name for
-  **full quality**, where a UPnP or Cast speaker fetches your file itself.
-- It never turns a speaker up by itself: on connecting it lowers a loud speaker to 25.
-- Shows the same covers as Orbit and uses the Wi-Fi networks Orbit saved.
-- It does not play on the DISC's own headphone output.
+![Relay: cover styles, albums and the display menu](pictures/banner-relay.jpg)
+
+- **Swipe, tap Connect, pick a speaker.**
+- **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
+- **Player** with track list, volume screen and progress round the rim.
+- **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
+- **No surprises:** a loud speaker is turned down to 25 when you connect, never up.
+- **Shares** Orbit's covers and saved Wi-Fi networks.
+- Relay does not play through the DISC's own headphone output.
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
 `app.json` once. By hand: [download Relay 1.30](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.30.zip),
@@ -156,20 +160,23 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 
 ## Nimbus
 
-A separate, small weather app made for the round screen. No account or key needed.
+**The weather, drawn for a round screen.** No account, no key.
 
-- **Rain and snow ring:** the next 2 hours round the rim, with an answer in the middle such as "Rain at 16:00".
-  Drag round the rim to look ahead.
-- Moving weather behind it: rain, snow, clouds, fog, sun or stars.
-- More pages: next 12 hours, 5 days, sun strength, air quality, sun and moon, and whether tonight is good for stargazing.
-- Official weather warnings in Europe.
-- Several places, and it can pick the place that belongs to the Wi-Fi network you are on.
-- Keeps the last forecast, so it still shows something without a connection.
-- Forecasts from Open-Meteo (KNMI's model in and around the Netherlands), with MET Norway as back-up.
+![Nimbus: snow, the rain ring and sun strength](pictures/banner-nimbus.jpg)
+
+- **Rain ring:** the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".
+- **Weather that moves:** rain, snow, clouds, fog, sun or stars.
+- **More pages:** 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.
+- **Warnings:** official ones, in Europe.
+- **Several places,** picked by the Wi-Fi network you are on if you like.
+- **Keeps the last forecast** for when you are offline.
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
 `app.json` once. By hand: [download Nimbus 1.17](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.17.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
+
+<details markdown="1">
+<summary>What Nimbus sends online</summary>
 
 To get the weather, Nimbus sends the position of the place you pick (Amsterdam until you pick one) to
 [Open-Meteo](https://open-meteo.com), sends it to [MET Norway](https://api.met.no) when Open-Meteo does not answer, asks MeteoAlarm for
@@ -177,6 +184,8 @@ warnings, and sends the names you search for to Open-Meteo. If you say yes to **
 of nearby Wi-Fi routers, their signal strength, and your internet address to [beaconDB](https://beacondb.net) to estimate where you are;
 the result is rounded to about a kilometre. Forecasts can be wrong or late: check your national weather service
 before relying on them.
+
+</details>
 
 The same [terms](#terms) as for Orbit apply. Data credits and third-party notices are inside the download.
 
@@ -203,6 +212,14 @@ The first start reads the whole card, so it takes longer than later starts.
 
 ## Updates
 
+- **Automatic check,** on by default.
+- **Update all** fetches Relay, Nimbus and Orbit in one go.
+- **Small downloads:** only the files that changed.
+- **You decide:** nothing is installed until you press Install.
+
+<details markdown="1">
+<summary>How updating works, in detail</summary>
+
 From version 6.7.5, Orbit can update itself over Wi-Fi.
 
 - Automatic update check is on by default. Orbit looks at every start, once Wi-Fi is up,
@@ -218,6 +235,8 @@ From version 6.7.5, Orbit can update itself over Wi-Fi.
 - If a new version fails to start twice in a row, the previous one is put back.
 
 Version 6.7.3 or older: copy the new version to the card by hand, as under Install.
+
+</details>
 
 ## Setup from a computer
 
@@ -235,6 +254,13 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 
 ## Going online
 
+Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. Online covers,
+Follow the sun and the user count send a little more. Each can be switched off. Online covers sends artist and
+album names, for your whole library while charging.
+
+<details markdown="1">
+<summary>Exactly what is sent, and to whom</summary>
+
 Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:
 
 - **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
@@ -251,6 +277,8 @@ Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the s
   Settings > System > About Orbit): once a week the DISC fetches a
   tiny file from GitHub so that it is counted, and reads the total back. No name or ID is sent; GitHub sees your
   public IP address.
+
+</details>
 
 ## Good to know
 
