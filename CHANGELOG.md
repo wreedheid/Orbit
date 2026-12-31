@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.20 - 31 Dec 2026
+
+- Calmer design for the rain page (thin ring and weather card), the next 12 hours (temperature line and hourly rain) and Stars tonight (clear-sky line).
+- The status label has its own room.
+- No more drifting clouds or sparkles.
+
 ## Nimbus 1.19.1 - 31 Dec 2026
 
 - The lit part of the sun ring is now the time left.
