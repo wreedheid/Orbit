@@ -1,6 +1,6 @@
 format=1
-version=1.32
-file=relay-1.32.zip
-size=1489195
-sha256=5701eface7a011873638e272e3dade276859334cff39fe5b182e1275eddd871b
-notes=Progress line and song times. New speaker cards. Track list with cover art. Glossy cover. Pie menu fix.
+version=1.33
+file=relay-1.33.zip
+size=1488470
+sha256=a4d74a31e450cfba0aa021722bac7e503cbeed04f3889948f0efffac4c9fcecc
+notes=Player cover: Square, Square Glow Edge, Gloss or Gloss Glow Edge. Pick it under Display.
