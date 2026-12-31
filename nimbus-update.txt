@@ -1,6 +1,6 @@
 format=1
-version=1.18
-file=nimbus-1.18.zip
-size=2178058
-sha256=06d8ba12cc50d3321c3548bd9915d56c9cb40dd07c8dbdd95bca70a458c6aaa1
-notes=Long press on power exits. No Top button. See-through icon.
+version=1.19
+file=nimbus-1.19.zip
+size=2196081
+sha256=cd90036d7450d8f24806728d6496e6626f4aea169a1c5f68013236e460330afb
+notes=New look on every page. Tap sun and moon for a ring view. Warnings for US, Canada, NZ, Hong Kong.
