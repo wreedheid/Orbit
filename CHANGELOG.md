@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.20.1 - 31 Dec 2026
+
+- The dot on the rain ring can be dragged back to the top to show now again.
+- Nimbus warns when the card is read-only, and writes its saves through to the card.
+
 ## Relay 1.33 - 31 Dec 2026
 
 - Player cover: Square, Square Glow Edge, Gloss (the default, now without a frame) or Gloss Glow Edge, under Display > Player Cover.
