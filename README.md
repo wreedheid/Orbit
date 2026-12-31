@@ -6,7 +6,7 @@
 
 - **Plays your library:** FLAC, ALAC, WAV, DSD, Opus and more, gapless.
 - **Covers you can flick through:** jewel cases, MiniDiscs and a magazine page for each album.
-- **Sends sound anywhere:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
+- **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
 **[Download Orbit 7.42](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.42.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
@@ -21,12 +21,12 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ### Your library
 
-![Home menu, cover flow and the A-Z dial](pictures/banner-library.jpg)
+![Home menu, cover flow and Now Playing](pictures/banner-library.jpg)
 
 - **Every format on your card:** FLAC, MP3, WAV, AAC, M4A, ALAC, Ogg, Opus, APE, WavPack, AIFF, DSD and WMA.
   The DISC's own library decodes them, and not every format has been tried.
 - **Six ways in:** Artists, Albums, Genres, Favorites, Playlists and Folders.
-- **A-Z dial:** slide along the bottom, let go, you are there.
+- **A-Z dial on Artists:** slide along the bottom, let go, you are there.
 - **Ready fast:** the card is read once, and new music is found in the background.
 
 ### Covers
@@ -47,13 +47,13 @@ The screens come from the desktop simulator, with a sample library and generated
 - **One tap away:** shuffle, repeat, favourite and the track list.
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
-- **Your mood:** square cover or round record, with a soft mist in your accent colour.
+- **A soft mist** round the cover, in your accent colour.
 - **Queue,** repeat one or all, and a sleep timer.
-- **Gapless,** optional crossfade and ReplayGain. Untagged songs can be measured while charging.
+- **Gapless,** optional crossfade and ReplayGain. With ReplayGain on, untagged songs are measured while charging.
 
 ### Sound
 
-- **Five-slider equaliser** with nine presets.
+- **Five-slider equaliser** with eight presets, or off.
 - **Parametric EQ** from your computer: up to 10 bands, saved as your own presets.
 - **Crossfeed, Space and Loudness,** level-matched so switching does not jump.
 - **DAC filter,** low or high gain and DAC power saving.
@@ -71,7 +71,7 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ### Radio and news
 
-![Web setup, internet radio and news](pictures/banner-radio.jpg)
+![Internet radio and news](pictures/banner-radio.jpg)
 
 - **Built-in stations:** KINK and its channels, Cream, Poolsuite FM, Radio Paradise (also FLAC), FIP,
   Groove Salad and Space Station Soma.
@@ -82,12 +82,12 @@ The screens come from the desktop simulator, with a sample library and generated
 
 Double tap **Web setup** on the DISC and visit the address it shows.
 
-- **All your settings** on a big screen.
+- **Most settings** on a big screen.
 - **Listen in the browser** to the music on the DISC.
 - **Playlists and radio stations:** make, search, save.
 - **Your own menus:** drag to move, hide or rename.
 - **Logs and updates:** download or upload.
-- **Relay and Nimbus tabs** when they are installed.
+- **Tabs for Relay and Nimbus** settings.
 
 ![The setup page in a computer browser, with sample values](pictures/webconfig.jpg)
 
@@ -100,12 +100,14 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 - **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
 - **Follow the sun:** bright by day, dim at night.
 - **While charging:** a charging screen, then a desk clock.
-- **Battery at a glance:** percentage with a bolt, or a dot that turns from green to red.
-- **Saves power:** dims first, lowers the frame rate on battery, and can switch radios or the DISC off when idle.
-- **Smooth cover flow:** aims for 60 frames a second while it glides.
+- **Battery at a glance** on Home and Now Playing: the percentage, with a dot from green to red, or a bolt while charging.
+- **Saves power:** can dim before the screen goes off, lower the frame rate on battery, and switch radios or the DISC
+  off when idle.
 - **Start and exit** with a plain fade, or switch the animations on.
 
 ## Controls
+
+![The round menu, a Settings group and the equaliser](pictures/banner-menus.jpg)
 
 | Do this | And |
 | --- | --- |
@@ -150,7 +152,7 @@ This has not been tried on a new DISC.
 - **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
 - **Player** with track list, volume screen and progress round the rim.
 - **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
-- **No surprises:** a loud speaker is turned down to 25 when you connect, never up.
+- **No surprises:** connecting starts at 25 or lower, and Relay never turns a speaker up by itself.
 - **Shares** Orbit's covers and saved Wi-Fi networks.
 - Relay does not play through the DISC's own headphone output.
 
@@ -164,7 +166,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 
 **The weather, drawn for a round screen.** No account, no key.
 
-![Nimbus: snow, the rain ring and sun strength](pictures/banner-nimbus.jpg)
+![Nimbus: the next 12 hours, the rain ring, and sun and moon](pictures/banner-nimbus.jpg)
 
 - **Rain ring:** the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".
 - **Weather that moves:** rain, snow, clouds, fog, sun or stars.
@@ -172,6 +174,8 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 - **Warnings:** official ones, in Europe.
 - **Several places,** picked by the Wi-Fi network you are on if you like.
 - **Keeps the last forecast** for when you are offline.
+
+![Nimbus: 5 days, air quality and the round menu](pictures/banner-nimbus-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
 `app.json` once. By hand: [download Nimbus 1.18](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.18.zip),
