@@ -17,3 +17,10 @@ For AAC and LDAC the program loads, at run time, libraries that are part of the 
 (LDAC, Apache 2.0, Sony). They are not included here or in Orbit's download. To build, only their public headers are
 needed: `fetch.sh` downloads fdk-aac 2.0.1 and libldac 2.0.2.3 from the Ubuntu archive, and `build.sh` makes empty
 stand-in libraries with the same names for the linker.
+
+# Source for fsck.fat
+
+`fsck.fat` is the card repair program that Orbit uses from 7.46. It is a separate program, taken unchanged from
+dosfstools 4.2 (https://github.com/dosfstools/dosfstools), licensed under the **GNU GPL, version 3 or later**
+(`GPL-3.0.txt`). Orbit's own terms do not apply to it. The source is `dosfstools-4.2.tar.gz`, and `build-fsck.sh`
+builds it with the MIPS compiler from the DISC app SDK.
