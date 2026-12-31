@@ -1,5 +1,12 @@
 # Changelog
 
+## Orbit 7.44 - 31 Dec 2026
+
+- Dot style: the dot now sits in front of the small line, so names have the whole width.
+- Four settings have shorter names: DAC Radios Off, Always-On Setup, Volume Memory, Battery Frame Saver.
+- Changing On/Off Style redraws the list at once.
+- Pie menu: a radio that is off has a grey icon, and the wheel follows Wi-Fi and Bluetooth while it is open.
+
 ## Relay 1.32 - 31 Dec 2026
 
 - Progress line and song times in the player, and a glossy cover.
