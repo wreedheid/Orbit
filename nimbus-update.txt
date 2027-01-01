@@ -1,6 +1,6 @@
 format=1
-version=1.22
-file=nimbus-1.22.zip
-size=5843328
-sha256=634d7c4269e679bd31215adc426ef21efc490057bf0c2fc4022ba7388de4e5cd
-notes=Quiet weather sounds on the 3.5 and 4.4 mm jacks. Play/pause mutes them; press twice to update.
+version=1.22.1
+file=nimbus-1.22.1.zip
+size=2205779
+sha256=1a36177790b1d1ae905a3435a9d3d5e725575b37eb6146ad25d5b67ef0967548
+notes=Weather sounds removed. Play/pause updates the weather on one press again.
