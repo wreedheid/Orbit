@@ -1,6 +1,6 @@
 format=1
-version=1.37
-file=relay-1.37.zip
-size=1496298
-sha256=5b9fa2b5958776ae0ce0d9d8547f5a5e1b4d27b6dc64592b81e611352b7caf57
-notes=Brightness ring fine-tunes like volume. Previous works with Repeat All. Fixed a hard edge in the background. The clock is set over Wi-Fi.
+version=1.37.1
+file=relay-1.37.1.zip
+size=1496323
+sha256=99b8685b5962d6313fc3fdcd5fcb76f7f69503b64dc06e10fb8a485adc03cd8d
+notes=Previous on the first song now goes to the last. The brightness ring goes down to 1.

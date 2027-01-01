@@ -1,6 +1,6 @@
 format=1
-version=1.21
-file=nimbus-1.21.zip
-size=2205048
-sha256=fbc12831e601ecdec17212f20da1cd618551aa0dde75cef364ae7305e34ecfe3
-notes=Brightness ring fine-tunes like volume. The moon fades into the horizon. The clock is set over Wi-Fi.
+version=1.21.1
+file=nimbus-1.21.1.zip
+size=2205623
+sha256=098e86a9c4801c89e6b724edaecf52a2d5a2b75fd0156e8ff71c1dd3591a46f7
+notes=The moon fades in when it is below the horizon. The brightness ring goes down to 1. The stars graph shows 'clear' at the top.
