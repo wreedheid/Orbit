@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.22 - 1 Jan 2027
+
+- Quiet weather sounds that match the weather, on the 3.5 and 4.4 mm jacks only, on by default. Recording credits are in the download.
+- Play/pause mutes the sounds. Press it twice to update now.
+
 ## Orbit 7.48.1 - 1 Jan 2027
 
 - Brightness: the ring now goes down to 1, for the night. Buttons and keys keep steps of 10, and a start is never darker than 10.
