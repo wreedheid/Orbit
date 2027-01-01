@@ -1,5 +1,24 @@
 # Changelog
 
+## Orbit 7.48 - 1 Jan 2027
+
+- Brightness: drag the ring (or up and down in the middle) to fine-tune in steps of 1, as with the volume.
+- Repeat All: previous on the first song now goes to the last one. With shuffle on, previous also gets you back to the song you just heard when the list starts over.
+- Clock: with Wi-Fi on, the time and date are set from time.apple.com (or time.windows.com, or pool.ntp.org), for the DISC itself too. The time zone stays the DISC's.
+
+## Relay 1.37 - 1 Jan 2027
+
+- The brightness ring fine-tunes like the volume.
+- Previous works with Repeat All.
+- Fixed a hard edge in the background glow.
+- The clock is set from a time server when Wi-Fi is up.
+
+## Nimbus 1.21 - 1 Jan 2027
+
+- The brightness ring fine-tunes like the volume.
+- The moon fades into the horizon.
+- The clock is set from a time server when Wi-Fi is up.
+
 ## Orbit 7.47.1 - 1 Jan 2027
 
 - Hairline and Hairline + Gloss now change the cover only: the buttons beside it, the battery, the format line and the times are back. The cover is the same size as the others, with a little more room round the line.

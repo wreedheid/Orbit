@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.47.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.48](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -132,7 +132,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.47.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.1.zip)**
+**[Download Orbit 7.48](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -167,7 +167,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.36.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.36.1.zip),
+`app.json` once. By hand: [download Relay 1.37](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -192,12 +192,14 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.20.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.20.1.zip),
+`app.json` once. By hand: [download Nimbus 1.21](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.21.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">
 <summary>What Nimbus sends online</summary>
 
+- **Clock:** while Wi-Fi is on, Nimbus asks time.apple.com (or time.windows.com, or pool.ntp.org) for the time about
+  once an hour and sets the DISC's clock. The server sees your public IP address.
 - **Forecast and air quality:** the position of the place you pick (Amsterdam until you pick one) goes to
   [Open-Meteo](https://open-meteo.com).
 - **Backup forecast:** if Open-Meteo does not answer, the position goes to [MET Norway](https://api.met.no). If that fails too, in the
@@ -283,13 +285,16 @@ used over HTTPS with the DISC's own certificate; the page explains how to trust 
 
 Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. Online covers,
 Follow the sun and the user count send a little more. Each can be switched off. Online covers sends artist and
-album names, for your whole library while charging.
+album names, for your whole library while charging. Orbit, Relay and Nimbus also set the clock from a time server.
 
 <details markdown="1">
 <summary>Exactly what is sent, and to whom</summary>
 
 Orbit uses Wi-Fi only for what you use: radio, news, speakers, updates and the setup page. In addition:
 
+- **Clock** (Orbit, Relay and Nimbus): while Wi-Fi is on, the app asks a time server about once an hour:
+  time.apple.com, or time.windows.com or pool.ntp.org if that does not answer. The server sees your public IP
+  address. The DISC's clock is set from the answer; the time zone stays as it is.
 - **Online covers** (for albums without one, and for radio songs) sends the artist and the album or song
   name to MusicBrainz and the Cover Art Archive. The album magazine also gets the label and date there, and
   gets its story and artist texts from Wikipedia. This is fetched ahead when an album starts playing and, while
