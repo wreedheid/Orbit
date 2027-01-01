@@ -1,5 +1,9 @@
 # Changelog
 
+## Nimbus 1.22.2 - 2 Jan 2027
+
+- One press on play/pause now updates the weather. The DISC reports one press as a double, so it did not before.
+
 ## Orbit 7.48.2 - 2 Jan 2027
 
 - The volume ring now stops at Maximum Volume, as the buttons do.
