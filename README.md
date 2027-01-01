@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.47](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.47.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -43,15 +43,13 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ![Equaliser, Now Playing and the USB DAC screen](pictures/banner-playing.jpg)
 
-- **A quiet screen by default:** the Hairline covers show a larger cover, the song, the transport buttons and a heart.
-  Shuffle, repeat and the track list are in the swipe-down menu under **Mode**.
-- **Or everything in view:** with the Square and Gloss covers, shuffle, repeat, favourite and the track list are one
-  tap away, and a green dot next to the format marks bit-perfect playback.
+- **Bit-perfect at a glance:** a green dot next to the format.
+- **One tap away:** shuffle, repeat, favourite and the track list.
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
 - **Six cover looks:** Hairline, Hairline + Gloss, Square, Square Glow Edge, Gloss and Gloss Glow Edge, under
-  Screen > Look. The two Glow Edge looks take their colours from the album art.
+  Screen > Look. Hairline, a thin line round the cover, is the default. The two Glow Edge looks take their colours from the album art.
 
 ![The six cover looks on Now Playing](pictures/banner-npcover.jpg)
 - **Queue,** repeat one or all, and a sleep timer.
@@ -106,7 +104,7 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 - **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
 - **Follow the sun:** bright by day, dim at night.
 - **While charging:** a charging screen, then a desk clock.
-- **Battery at a glance** on Home and on Now Playing with the Square and Gloss covers: the percentage, with a dot from green to red, or a bolt while charging.
+- **Battery at a glance** on Home and Now Playing: the percentage, with a dot from green to red, or a bolt while charging.
 - **Saves power:** can dim before the screen goes off, lower the frame rate on battery, and switch radios or the DISC
   off when idle.
 - **Start and exit** with a plain fade, or switch the animations on.
@@ -134,7 +132,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.47](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.zip)**
+**[Download Orbit 7.47.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.47.1.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -156,10 +154,9 @@ This has not been tried on a new DISC.
 
 - **Swipe, tap Connect, pick a speaker.**
 - **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
-- **Player** with progress round the rim and a volume screen.
+- **Player** with progress round the rim, elapsed and remaining time, and a volume screen.
 - **Six player covers** under **Display**, **Player Cover**: Hairline (the default), Hairline + Gloss, Square,
-  Square Glow Edge, Gloss and Gloss Glow Edge. The Glow Edge looks take their colours from the album art, and the
-  Square and Gloss looks show elapsed and remaining time.
+  Square Glow Edge, Gloss and Gloss Glow Edge. The Glow Edge looks take their colours from the album art.
 - **Speaker cards** that show where the music is playing.
 - **Track list** with the album cover.
 - **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
@@ -170,7 +167,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.36](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.36.zip),
+`app.json` once. By hand: [download Relay 1.36.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.36.1.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.

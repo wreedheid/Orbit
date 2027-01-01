@@ -1,5 +1,13 @@
 # Changelog
 
+## Orbit 7.47.1 - 1 Jan 2027
+
+- Hairline and Hairline + Gloss now change the cover only: the buttons beside it, the battery, the format line and the times are back. The cover is the same size as the others, with a little more room round the line.
+
+## Relay 1.36.1 - 1 Jan 2027
+
+- Hairline and Hairline + Gloss now change the cover only: the song times are back, with a little more room round the line.
+
 ## Orbit 7.47 - 1 Jan 2027
 
 - Two new Now Playing covers, Hairline and Hairline + Gloss: a larger cover in a thin line and a quiet screen with just the song, the transport buttons and a heart on top. Shuffle, repeat and the list are in the swipe-down menu under Mode. Hairline is selected once with this update; the other covers are still there, unchanged.
