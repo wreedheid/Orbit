@@ -1,5 +1,20 @@
 # Changelog
 
+## Orbit 7.48.1 - 1 Jan 2027
+
+- Brightness: the ring now goes down to 1, for the night. Buttons and keys keep steps of 10, and a start is never darker than 10.
+
+## Relay 1.37.1 - 1 Jan 2027
+
+- Previous on the first song now goes to the last one.
+- The brightness ring goes down to 1.
+
+## Nimbus 1.21.1 - 1 Jan 2027
+
+- The moon fades in when it is below the horizon.
+- The brightness ring goes down to 1.
+- The stars graph shows "clear" at the top.
+
 ## Orbit 7.48 - 1 Jan 2027
 
 - Brightness: drag the ring (or up and down in the middle) to fine-tune in steps of 1, as with the volume.

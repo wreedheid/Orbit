@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.48](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.48.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -132,7 +132,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.48](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.zip)**
+**[Download Orbit 7.48.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.1.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -167,7 +167,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.37](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.zip),
+`app.json` once. By hand: [download Relay 1.37.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.1.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -192,7 +192,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.21](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.21.zip),
+`app.json` once. By hand: [download Nimbus 1.21.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.21.1.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">
