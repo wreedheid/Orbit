@@ -180,8 +180,6 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 
 - **Rain ring:** the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".
 - **Weather that moves:** rain or snow falls, sun beams turn, stars glint.
-- **Weather you can hear:** a quiet sound to match, such as rain, wind, birds or crickets. Only with headphones or a
-  cable in the 3.5 or 4.4 mm jack, on by default, and play/pause mutes it.
 - **More pages:** 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.
 - **Warnings:** official ones for Europe, the US, Canada, New Zealand and Hong Kong.
 - **Backup forecasts:** other weather services step in when the first does not answer.
@@ -194,7 +192,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.22](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.22.zip),
+`app.json` once. By hand: [download Nimbus 1.22.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.22.1.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

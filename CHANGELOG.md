@@ -1,5 +1,10 @@
 # Changelog
 
+## Nimbus 1.22.1 - 1 Jan 2027
+
+- The weather sounds are removed again.
+- One press on play/pause updates now and shows a message.
+
 ## Nimbus 1.22 - 1 Jan 2027
 
 - Quiet weather sounds that match the weather, on the 3.5 and 4.4 mm jacks only, on by default. Recording credits are in the download.
