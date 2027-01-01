@@ -1,6 +1,6 @@
 format=1
-version=1.36.1
-file=relay-1.36.1.zip
-size=1493724
-sha256=3a675219ec43c56001bb934c0f9d8e8e979a20cfe7f1157e7289ea79bd3b6871
-notes=Hairline covers now change the cover only: the song times are back, with a little more room round the line.
+version=1.37
+file=relay-1.37.zip
+size=1496298
+sha256=5b9fa2b5958776ae0ce0d9d8547f5a5e1b4d27b6dc64592b81e611352b7caf57
+notes=Brightness ring fine-tunes like volume. Previous works with Repeat All. Fixed a hard edge in the background. The clock is set over Wi-Fi.

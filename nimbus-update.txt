@@ -1,6 +1,6 @@
 format=1
-version=1.20.1
-file=nimbus-1.20.1.zip
-size=2201841
-sha256=543ba3a22708f6164a97d07ab5ae589af08cabd791c470efb7b79a8d3e766015
-notes=Drag the dot on the rain ring back to the top to see now again. A read-only card is now reported.
+version=1.21
+file=nimbus-1.21.zip
+size=2205048
+sha256=fbc12831e601ecdec17212f20da1cd618551aa0dde75cef364ae7305e34ecfe3
+notes=Brightness ring fine-tunes like volume. The moon fades into the horizon. The clock is set over Wi-Fi.
