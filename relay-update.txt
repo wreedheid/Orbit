@@ -1,6 +1,6 @@
 format=1
-version=1.35
-file=relay-1.35.zip
-size=1493706
-sha256=c1cb4ac40ca8b057d2657f1911297bacca691655f348cb688d8f915d5f379aef
-notes=A more vivid cover glow in Square Glow Edge and Gloss Glow Edge.
+version=1.36
+file=relay-1.36.zip
+size=1493514
+sha256=2db2a1c58baa29364dbc15582d6c9d88d89ec9c00ef263f90d3ab0ee4639e840
+notes=Two new player covers, Hairline and Hairline + Gloss. Hairline is selected once; the other covers are unchanged.
