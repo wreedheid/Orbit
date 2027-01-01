@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.48.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.48.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.2.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -132,7 +132,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.48.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.1.zip)**
+**[Download Orbit 7.48.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.2.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>

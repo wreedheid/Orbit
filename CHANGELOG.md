@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.48.2 - 2 Jan 2027
+
+- The volume ring now stops at Maximum Volume, as the buttons do.
+
 ## Nimbus 1.22.1 - 1 Jan 2027
 
 - The weather sounds are removed again.
