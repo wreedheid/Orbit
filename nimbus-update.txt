@@ -1,6 +1,6 @@
 format=1
-version=1.22.1
-file=nimbus-1.22.1.zip
-size=2205779
-sha256=1a36177790b1d1ae905a3435a9d3d5e725575b37eb6146ad25d5b67ef0967548
-notes=Weather sounds removed. Play/pause updates the weather on one press again.
+version=1.22.2
+file=nimbus-1.22.2.zip
+size=2205771
+sha256=764ef3aebe386cb9361d2f44fcd7e43062bb34e42579436ee45b1970755603a7
+notes=One press of play/pause now updates the weather.
