@@ -1,6 +1,6 @@
 format=1
-version=1.36
-file=relay-1.36.zip
-size=1493514
-sha256=2db2a1c58baa29364dbc15582d6c9d88d89ec9c00ef263f90d3ab0ee4639e840
-notes=Two new player covers, Hairline and Hairline + Gloss. Hairline is selected once; the other covers are unchanged.
+version=1.36.1
+file=relay-1.36.1.zip
+size=1493724
+sha256=3a675219ec43c56001bb934c0f9d8e8e979a20cfe7f1157e7289ea79bd3b6871
+notes=Hairline covers now change the cover only: the song times are back, with a little more room round the line.
