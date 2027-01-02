@@ -1,6 +1,6 @@
 format=1
-version=1.37.2
-file=relay-1.37.2.zip
-size=1496340
-sha256=26f9b9178c68bc1bed11884e4b79e881c3ec98e9e83b9ec8af63fe9a0db3570e
-notes=One press of play/pause now pauses instead of skipping. Press twice for the next song.
+version=1.37.3
+file=relay-1.37.3.zip
+size=1496360
+sha256=f4371c5604e5956c78e6ce6302d0c86388a5493043269469ba64792609d770e5
+notes=Skipping with play/pause while paused now starts playing, as in Orbit.
