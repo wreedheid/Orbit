@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.49.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.49.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -107,6 +107,7 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 - **Aurora:** every Settings group has its own colour, or pick one of five palettes for Settings.
 - **On/off your way:** a switch, or a dot.
 - **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
+- **Or Album Cover:** the accent and the mist take their colour from what is playing.
 - **Follow the sun:** bright by day, dim at night.
 - **While charging:** a charging screen, then a desk clock. The power key fades it out and back in.
 - **Battery at a glance** on Home and Now Playing: the percentage, with a dot from green to red, or a bolt while charging.
@@ -137,7 +138,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.49.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip)**
+**[Download Orbit 7.49.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>

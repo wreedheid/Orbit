@@ -1,5 +1,9 @@
 # Changelog
 
+## Orbit 7.49.2 - 2 Jan 2027
+
+- Accent Colour has a new choice, Album Cover: the accent and the mist take their colour from the cover of what is playing. A cover without colour gives white.
+
 ## Orbit 7.49.1 - 2 Jan 2027
 
 - The album's track list now looks like your Now Playing style. On Rails and Obsidian a light runs once over the selected track when the list comes to rest.
