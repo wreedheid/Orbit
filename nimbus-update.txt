@@ -1,6 +1,6 @@
 format=1
-version=1.23
-file=nimbus-1.23.zip
-size=2205669
-sha256=9a42fdc7c108436862014a3f326e8cdb547f5803831e654f9273da742669c8ee
-notes=Fades in and out like Orbit when intro and outro are off.
+version=1.23.1
+file=nimbus-1.23.1.zip
+size=2206611
+sha256=071292ef02f96e10bb3abd19df8f4b59ed795a4149bd8e49780b43ab96f3804d
+notes=Holding the power key fades out. Once after updating: tap apps/nimbus/app.json on the DISC.

@@ -1,6 +1,6 @@
 format=1
-version=1.38
-file=relay-1.38.zip
-size=1502397
-sha256=d7da3e71a8691ba4aaa4a131adf910bb2d3c3ded6f5706b89afccf0305285c32
-notes=Fades in and out like Orbit when intro and outro are off.
+version=1.38.1
+file=relay-1.38.1.zip
+size=1502842
+sha256=260a5a17fd8a908ec6670c53f0af6cd60109a55c0f9e8f265004667aa1758942
+notes=Holding the power key fades out. Once after updating: tap apps/relay/app.json on the DISC.
