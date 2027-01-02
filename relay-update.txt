@@ -1,6 +1,6 @@
 format=1
-version=1.37.1
-file=relay-1.37.1.zip
-size=1496323
-sha256=99b8685b5962d6313fc3fdcd5fcb76f7f69503b64dc06e10fb8a485adc03cd8d
-notes=Previous on the first song now goes to the last. The brightness ring goes down to 1.
+version=1.37.2
+file=relay-1.37.2.zip
+size=1496340
+sha256=26f9b9178c68bc1bed11884e4b79e881c3ec98e9e83b9ec8af63fe9a0db3570e
+notes=One press of play/pause now pauses instead of skipping. Press twice for the next song.
