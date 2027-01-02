@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.48.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.2.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.49](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -34,7 +34,11 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ![Cover styles and the album magazine](pictures/banner-covers.jpg)
 
-- **Cover flow in four styles:** CD jewel case, square, file or MiniDisc.
+- **Cover flow in seven styles:** CD jewel case, file, MiniDisc (the disc turns), Gloss, Obsidian, Rails or
+  Match Cover.
+
+![Cover flow in Gloss, Obsidian, Rails and Match Cover](pictures/banner-flow.jpg)
+
 - **Album roulette:** let the covers fly past and play where they land.
 - **Album magazine:** story, artist, tracks and facts for the record. Hold the cover on Now Playing to reach it.
 - **Missing covers** can be fetched online, or picked by you: hold an album > Cover.
@@ -48,10 +52,10 @@ The screens come from the desktop simulator, with a sample library and generated
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
-- **Six cover looks:** Hairline, Hairline + Gloss, Square, Square Glow Edge, Gloss and Gloss Glow Edge, under
-  Screen > Look. Hairline, a thin line round the cover, is the default. The two Glow Edge looks take their colours from the album art.
+- **Six styles:** Gloss (the default), Void, Rails, Match Cover, Obsidian and Outline, under Settings > Screen >
+  Look > Now Playing Style. Every button stays where it was.
 
-![The six cover looks on Now Playing](pictures/banner-npcover.jpg)
+![The six Now Playing styles](pictures/banner-npcover.jpg)
 - **Queue,** repeat one or all, and a sleep timer.
 - **Gapless,** optional crossfade and ReplayGain. With ReplayGain on, untagged songs are measured while charging.
 
@@ -132,7 +136,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.48.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.48.2.zip)**
+**[Download Orbit 7.49](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -153,7 +157,7 @@ This has not been tried on a new DISC.
 ![Relay: the player, the albums and the speaker cards](pictures/banner-relay.jpg)
 
 - **Swipe, tap Connect, pick a speaker.**
-- **The same four cover styles** as Orbit: swipe down, **Display**, **Cover style**.
+- **Four cover flow styles:** Jewel Case, Square, File or MiniDisc: swipe down, **Display**, **Cover style**.
 - **Player** with progress round the rim, elapsed and remaining time, and a volume screen.
 - **Six player covers** under **Display**, **Player Cover**: Hairline (the default), Hairline + Gloss, Square,
   Square Glow Edge, Gloss and Gloss Glow Edge. The Glow Edge looks take their colours from the album art.
@@ -167,7 +171,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.37.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.3.zip),
+`app.json` once. By hand: [download Relay 1.38](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -192,7 +196,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.22.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.22.2.zip),
+`app.json` once. By hand: [download Nimbus 1.23](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

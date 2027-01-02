@@ -1,5 +1,20 @@
 # Changelog
 
+## Orbit 7.49 - 2 Jan 2027
+
+- Now Playing has six styles (Settings > Screen > Look > Now Playing Style): Gloss, Void, Rails, Match Cover, Obsidian and Outline. Gloss is the default. Every button stays where it was.
+- The six styles replace the Now Playing Cover setting.
+- Cover Flow, MiniDisc: the disc in the middle card turns while you look.
+- Cover Flow (Cover Style) gets Gloss, Obsidian, Rails and Match Cover. Square is gone; if you used it you now have Gloss.
+
+## Relay 1.38 - 2 Jan 2027
+
+- Fades in and out like Orbit when intro and outro are off.
+
+## Nimbus 1.23 - 2 Jan 2027
+
+- Fades in and out like Orbit when intro and outro are off.
+
 ## Relay 1.37.3 - 2 Jan 2027
 
 - A skip with play/pause while paused now starts playing, as in Orbit.
