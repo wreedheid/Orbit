@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.37.2 - 2 Jan 2027
+
+- One press on play/pause now pauses instead of skipping. Press twice for the next song.
+
 ## Nimbus 1.22.2 - 2 Jan 2027
 
 - One press on play/pause now updates the weather. The DISC reports one press as a double, so it did not before.
