@@ -1,6 +1,6 @@
 format=1
-version=1.22.2
-file=nimbus-1.22.2.zip
-size=2205771
-sha256=764ef3aebe386cb9361d2f44fcd7e43062bb34e42579436ee45b1970755603a7
-notes=One press of play/pause now updates the weather.
+version=1.23
+file=nimbus-1.23.zip
+size=2205669
+sha256=9a42fdc7c108436862014a3f326e8cdb547f5803831e654f9273da742669c8ee
+notes=Fades in and out like Orbit when intro and outro are off.

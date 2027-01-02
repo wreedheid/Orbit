@@ -1,6 +1,6 @@
 format=1
-version=1.37.3
-file=relay-1.37.3.zip
-size=1496360
-sha256=f4371c5604e5956c78e6ce6302d0c86388a5493043269469ba64792609d770e5
-notes=Skipping with play/pause while paused now starts playing, as in Orbit.
+version=1.38
+file=relay-1.38.zip
+size=1502397
+sha256=d7da3e71a8691ba4aaa4a131adf910bb2d3c3ded6f5706b89afccf0305285c32
+notes=Fades in and out like Orbit when intro and outro are off.
