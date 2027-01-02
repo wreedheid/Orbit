@@ -47,7 +47,7 @@ footer{text-align:center;color:#a6abc8;font-size:14px;padding:48px 0 0}
 <li><strong>Sends sound out:</strong> Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.</li>
 <li><strong>Updates</strong> over Wi-Fi.</li>
 </ul></div>
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip">Download Orbit 7.49</a><a class="btn alt" href="#features">See the features</a></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip">Download Orbit 7.49.1</a><a class="btn alt" href="#features">See the features</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
@@ -71,6 +71,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </ul></div></article><article class="feature"><h3>Now Playing</h3><p><img loading="lazy" alt="Equaliser, Now Playing and the USB DAC screen" src="pictures/banner-playing.jpg" /></p><p><img loading="lazy" alt="The six Now Playing styles" src="pictures/banner-npcover.jpg" /></p><div class="card "><ul>
 <li><strong>Bit-perfect at a glance:</strong> a green dot next to the format.</li>
 <li><strong>One tap away:</strong> shuffle, repeat, favourite and the track list.</li>
+<li><strong>The album's track list</strong> follows your Now Playing style.</li>
 <li><strong>Seek</strong> from the round menu, or hold previous or next.</li>
 <li><strong>Sound details:</strong> tap the top of the screen.</li>
 <li><strong>A soft mist</strong> round the cover, in your accent colour.</li>
@@ -114,7 +115,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>On/off your way:</strong> a switch, or a dot.</li>
 <li><strong>Seven accents:</strong> White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
 <li><strong>Follow the sun:</strong> bright by day, dim at night.</li>
-<li><strong>While charging:</strong> a charging screen, then a desk clock.</li>
+<li><strong>While charging:</strong> a charging screen, then a desk clock. The power key fades it out and back in.</li>
 <li><strong>Battery at a glance</strong> on Home and Now Playing: the percentage, with a dot from green to red, or a bolt while charging.</li>
 <li><strong>Saves power:</strong> can dim before the screen goes off, lower the frame rate on battery, and switch radios or the DISC
   off when idle.</li>
@@ -166,7 +167,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tr>
 <tr>
 <td>Hold the power button</td>
-<td>Exit Orbit, Relay or Nimbus</td>
+<td>Fade out and exit Orbit, Relay or Nimbus (after updating Relay or Nimbus, tap its <code>app.json</code> once)</td>
 </tr>
 <tr>
 <td>Power in the round menu: tap 3 times</td>
@@ -179,7 +180,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tbody>
 </table>
 <p>Settings are cards you flick through: Sound, Screen, Music &amp; News, Connectivity, Updates and System. System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip">Download Orbit 7.49</a></p><details>
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip">Download Orbit 7.49.1</a></p><details>
 <summary>About the FiiO hardware library</summary>
 <p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
@@ -200,7 +201,7 @@ This has not been tried on a new DISC.</p>
 <li>Relay does not play through the DISC's own headphone output.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Relay</strong>. Then open the File browser, go to <code>apps/relay</code> and tap
-<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.zip">download Relay 1.38</a>,
+<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.1.zip">download Relay 1.38.1</a>,
 copy <code>apps/relay</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Third-party notices are inside the download.</p></div></section>
 <section id="nimbus"><h2>Nimbus</h2><p class="lead"><strong>The weather, drawn for a round screen.</strong> No account, no key.</p><p><img loading="lazy" alt="Nimbus: the next 12 hours, the rain ring, and sun and moon" src="pictures/banner-nimbus.jpg" /></p><p><img loading="lazy" alt="Nimbus: 5 days, air quality and the round menu" src="pictures/banner-nimbus-more.jpg" /></p><p><img loading="lazy" alt="Nimbus: sun strength, the sun and moon ring, and stars tonight" src="pictures/banner-nimbus-sky.jpg" /></p><div class="card "><ul>
@@ -214,7 +215,7 @@ copy <code>apps/relay</code> to the TF card, and add FiiO's <code>libdisc_hw.so.
 <li><strong>Keeps the last forecast</strong> for when you are offline.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Nimbus</strong>. Then open the File browser, go to <code>apps/nimbus</code> and tap
-<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.zip">download Nimbus 1.23</a>,
+<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.1.zip">download Nimbus 1.23.1</a>,
 copy <code>apps/nimbus</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <details>
 <summary>What Nimbus sends online</summary>

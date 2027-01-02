@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.49](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.49.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -49,6 +49,7 @@ The screens come from the desktop simulator, with a sample library and generated
 
 - **Bit-perfect at a glance:** a green dot next to the format.
 - **One tap away:** shuffle, repeat, favourite and the track list.
+- **The album's track list** follows your Now Playing style.
 - **Seek** from the round menu, or hold previous or next.
 - **Sound details:** tap the top of the screen.
 - **A soft mist** round the cover, in your accent colour.
@@ -107,7 +108,7 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 - **On/off your way:** a switch, or a dot.
 - **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
 - **Follow the sun:** bright by day, dim at night.
-- **While charging:** a charging screen, then a desk clock.
+- **While charging:** a charging screen, then a desk clock. The power key fades it out and back in.
 - **Battery at a glance** on Home and Now Playing: the percentage, with a dot from green to red, or a bolt while charging.
 - **Saves power:** can dim before the screen goes off, lower the frame rate on battery, and switch radios or the DISC
   off when idle.
@@ -128,7 +129,7 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 | Play key: once, twice, three times | Play or pause, next, previous |
 | Volume keys | Volume, press or hold |
 | Power key | Screen on and off, as the DISC normally does |
-| Hold the power button | Exit Orbit, Relay or Nimbus |
+| Hold the power button | Fade out and exit Orbit, Relay or Nimbus (after updating Relay or Nimbus, tap its `app.json` once) |
 | Power in the round menu: tap 3 times | Exit Orbit |
 | Power in the round menu: tap 6 times | Power off |
 
@@ -136,7 +137,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.49](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.zip)**
+**[Download Orbit 7.49.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.1.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -171,7 +172,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.38](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.zip),
+`app.json` once. By hand: [download Relay 1.38.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.1.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -196,7 +197,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.23](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.zip),
+`app.json` once. By hand: [download Nimbus 1.23.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.1.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

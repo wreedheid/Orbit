@@ -1,5 +1,18 @@
 # Changelog
 
+## Orbit 7.49.1 - 2 Jan 2027
+
+- The album's track list now looks like your Now Playing style. On Rails and Obsidian a light runs once over the selected track when the list comes to rest.
+- Desk clock: the power key fades it to black, and the next press fades back in.
+
+## Relay 1.38.1 - 2 Jan 2027
+
+- Holding the power key fades out. Once after updating: tap apps/relay/app.json on the DISC.
+
+## Nimbus 1.23.1 - 2 Jan 2027
+
+- Holding the power key fades out. Once after updating: tap apps/nimbus/app.json on the DISC.
+
 ## Orbit 7.49 - 2 Jan 2027
 
 - Now Playing has six styles (Settings > Screen > Look > Now Playing Style): Gloss, Void, Rails, Match Cover, Obsidian and Outline. Gloss is the default. Every button stays where it was.
