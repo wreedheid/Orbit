@@ -9,7 +9,7 @@
 - **Sends sound out:** Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.
 - **Updates** over Wi-Fi.
 
-**[Download Orbit 7.49.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
+**[Download Orbit 7.49.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.3.zip)** · [Features](#features) · [Controls](#controls) · [Relay](#relay) · [Nimbus](#nimbus) · [Install](#install) · [Privacy](#going-online)
 
 **Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:**
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
@@ -34,7 +34,7 @@ The screens come from the desktop simulator, with a sample library and generated
 
 ![Cover styles and the album magazine](pictures/banner-covers.jpg)
 
-- **Cover flow in seven styles:** CD jewel case, file, MiniDisc (the disc turns), Gloss, Obsidian, Rails or
+- **Cover flow in seven styles:** CD jewel case, file, MiniDisc (the playing album's disc turns), Gloss, Obsidian, Rails or
   Match Cover.
 
 ![Cover flow in Gloss, Obsidian, Rails and Match Cover](pictures/banner-flow.jpg)
@@ -106,7 +106,7 @@ Double tap **Web setup** on the DISC and visit the address it shows.
 
 - **Aurora:** every Settings group has its own colour, or pick one of five palettes for Settings.
 - **On/off your way:** a switch, or a dot.
-- **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.
+- **Seven accents:** White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows, with a polar green one for Aurora.
 - **Or Album Cover:** the accent and the mist take their colour from what is playing.
 - **Follow the sun:** bright by day, dim at night.
 - **While charging:** a charging screen, then a desk clock. The power key fades it out and back in.
@@ -138,7 +138,7 @@ Settings are cards you flick through: Sound, Screen, Music & News, Connectivity,
 
 ## Download
 
-**[Download Orbit 7.49.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip)**
+**[Download Orbit 7.49.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.3.zip)**
 
 <details markdown="1">
 <summary>About the FiiO hardware library</summary>
@@ -161,8 +161,8 @@ This has not been tried on a new DISC.
 - **Swipe, tap Connect, pick a speaker.**
 - **Four cover flow styles:** Jewel Case, Square, File or MiniDisc: swipe down, **Display**, **Cover style**.
 - **Player** with progress round the rim, elapsed and remaining time, and a volume screen.
-- **Six player covers** under **Display**, **Player Cover**: Hairline (the default), Hairline + Gloss, Square,
-  Square Glow Edge, Gloss and Gloss Glow Edge. The Glow Edge looks take their colours from the album art.
+- **The player cover follows Orbit's Now Playing style.**
+- **Two taps wake a dark screen,** for as long as Touch To Wake is set in Orbit.
 - **Speaker cards** that show where the music is playing.
 - **Track list** with the album cover.
 - **Even volume** over AirPlay with ReplayGain, or hold the speaker's name for **full quality** (UPnP and Cast).
@@ -173,7 +173,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.38.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.1.zip),
+`app.json` once. By hand: [download Relay 1.38.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.2.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.
@@ -187,7 +187,9 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 - **Rain ring:** the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".
 - **Weather that moves:** rain or snow falls, sun beams turn, stars glint.
 - **More pages:** 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.
-- **Warnings:** official ones for Europe, the US, Canada, New Zealand and Hong Kong.
+- **Warnings:** official ones for Europe, the US, Canada, New Zealand and Hong Kong, shown as a pill on the first
+  page with its own warning screen.
+- **Two taps wake a dark screen,** for as long as Touch To Wake is set in Orbit.
 - **Backup forecasts:** other weather services step in when the first does not answer.
 - **Sun and moon:** tap for a ring view with the golden hour and the moon.
 - **Several places,** picked by the Wi-Fi network you are on if you like.
@@ -198,7 +200,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.23.1](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.1.zip),
+`app.json` once. By hand: [download Nimbus 1.23.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.2.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">

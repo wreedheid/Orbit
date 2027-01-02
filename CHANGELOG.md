@@ -1,5 +1,22 @@
 # Changelog
 
+## Orbit 7.49.3 - 2 Jan 2027
+
+- The Aurora accent has its own launcher icon, in polar green.
+- MiniDisc: smoother edges. Only the album that is playing turns its disc, and it keeps turning after scrolling.
+- Web setup page: Relay's Player Cover choice is gone; Relay follows your Now Playing Style.
+
+## Relay 1.38.2 - 2 Jan 2027
+
+- The player's cover follows Orbit's Now Playing style.
+- MiniDisc fixes.
+- Double tap wakes the screen, as set in Orbit.
+
+## Nimbus 1.23.2 - 2 Jan 2027
+
+- New warning screen, and a warning pill on the first page.
+- Double tap wakes the screen, as set in Orbit.
+
 ## Orbit 7.49.2 - 2 Jan 2027
 
 - Accent Colour has a new choice, Album Cover: the accent and the mist take their colour from the cover of what is playing. A cover without colour gives white.

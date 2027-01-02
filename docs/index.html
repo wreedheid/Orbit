@@ -47,7 +47,7 @@ footer{text-align:center;color:#a6abc8;font-size:14px;padding:48px 0 0}
 <li><strong>Sends sound out:</strong> Bluetooth with LDAC and aptX HD, AirPlay, Cast, UPnP, or use it as a USB DAC.</li>
 <li><strong>Updates</strong> over Wi-Fi.</li>
 </ul></div>
-<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip">Download Orbit 7.49.2</a><a class="btn alt" href="#features">See the features</a></div>
+<div class="btns"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.3.zip">Download Orbit 7.49.3</a><a class="btn alt" href="#features">See the features</a></div>
 <div class="note"><p><strong>Unofficial. Not affiliated with or endorsed by FiiO. Install and use it at your own risk:</strong>
 there is no warranty, and the author accepts no liability if your DISC, TF card, files,
 speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens come from the desktop simulator, with a sample library and generated covers.</p></div></div>
@@ -60,7 +60,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 <li><strong>Card first aid:</strong> if the card turns read-only, Orbit says so and offers a <strong>Repair Card</strong> button.</li>
 </ul></div></article><article class="feature"><h3>Covers</h3><p><img loading="lazy" alt="Cover styles and the album magazine" src="pictures/banner-covers.jpg" /></p><p><img loading="lazy" alt="Cover flow in Gloss, Obsidian, Rails and Match Cover" src="pictures/banner-flow.jpg" /></p><div class="card "><ul>
 <li>
-<p><strong>Cover flow in seven styles:</strong> CD jewel case, file, MiniDisc (the disc turns), Gloss, Obsidian, Rails or
+<p><strong>Cover flow in seven styles:</strong> CD jewel case, file, MiniDisc (the playing album's disc turns), Gloss, Obsidian, Rails or
   Match Cover.</p>
 </li>
 <li>
@@ -113,7 +113,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </ul></div><figure class="window"><p><img loading="lazy" alt="The setup page in a computer browser, with sample values" src="pictures/webconfig.jpg" /></p></figure></article><article class="feature"><h3>Screen, power and looks</h3><p><img loading="lazy" alt="Settings in their Aurora colours, and the charging screen" src="pictures/banner-looks.jpg" /></p><div class="card "><ul>
 <li><strong>Aurora:</strong> every Settings group has its own colour, or pick one of five palettes for Settings.</li>
 <li><strong>On/off your way:</strong> a switch, or a dot.</li>
-<li><strong>Seven accents:</strong> White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows.</li>
+<li><strong>Seven accents:</strong> White, Amber, Teal, Pink, Lime, Blue and Aurora. The launcher icon follows, with a polar green one for Aurora.</li>
 <li><strong>Or Album Cover:</strong> the accent and the mist take their colour from what is playing.</li>
 <li><strong>Follow the sun:</strong> bright by day, dim at night.</li>
 <li><strong>While charging:</strong> a charging screen, then a desk clock. The power key fades it out and back in.</li>
@@ -181,7 +181,7 @@ speakers or hearing are damaged. See <a href="#terms">Terms</a>.</p><p>Screens c
 </tbody>
 </table>
 <p>Settings are cards you flick through: Sound, Screen, Music &amp; News, Connectivity, Updates and System. System &gt; Beta holds experiments, starting with a short sleep test.</p></div></section>
-<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.2.zip">Download Orbit 7.49.2</a></p><details>
+<section id="download"><h2>Download</h2><div class="card "><p class="center"><a class="btn" href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/orbit-7.49.3.zip">Download Orbit 7.49.3</a></p><details>
 <summary>About the FiiO hardware library</summary>
 <p>Orbit uses FiiO's hardware library <code>libdisc_hw.so.1</code>, which is not in the download. The
 <a href="https://github.com/GoldMinerFangFish/snowsky_disc_third_party_application/blob/main/docs/disc_hardware_sdk.en.md">DISC app SDK documentation</a>
@@ -192,8 +192,8 @@ This has not been tried on a new DISC.</p>
 <li><strong>Swipe, tap Connect, pick a speaker.</strong></li>
 <li><strong>Four cover flow styles:</strong> Jewel Case, Square, File or MiniDisc: swipe down, <strong>Display</strong>, <strong>Cover style</strong>.</li>
 <li><strong>Player</strong> with progress round the rim, elapsed and remaining time, and a volume screen.</li>
-<li><strong>Six player covers</strong> under <strong>Display</strong>, <strong>Player Cover</strong>: Hairline (the default), Hairline + Gloss, Square,
-  Square Glow Edge, Gloss and Gloss Glow Edge. The Glow Edge looks take their colours from the album art.</li>
+<li><strong>The player cover follows Orbit's Now Playing style.</strong></li>
+<li><strong>Two taps wake a dark screen,</strong> for as long as Touch To Wake is set in Orbit.</li>
 <li><strong>Speaker cards</strong> that show where the music is playing.</li>
 <li><strong>Track list</strong> with the album cover.</li>
 <li><strong>Even volume</strong> over AirPlay with ReplayGain, or hold the speaker's name for <strong>full quality</strong> (UPnP and Cast).</li>
@@ -202,21 +202,23 @@ This has not been tried on a new DISC.</p>
 <li>Relay does not play through the DISC's own headphone output.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Relay</strong>. Then open the File browser, go to <code>apps/relay</code> and tap
-<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.1.zip">download Relay 1.38.1</a>,
+<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.38.2.zip">download Relay 1.38.2</a>,
 copy <code>apps/relay</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <p>The same <a href="#terms">terms</a> as for Orbit apply. Third-party notices are inside the download.</p></div></section>
 <section id="nimbus"><h2>Nimbus</h2><p class="lead"><strong>The weather, drawn for a round screen.</strong> No account, no key.</p><p><img loading="lazy" alt="Nimbus: the next 12 hours, the rain ring, and sun and moon" src="pictures/banner-nimbus.jpg" /></p><p><img loading="lazy" alt="Nimbus: 5 days, air quality and the round menu" src="pictures/banner-nimbus-more.jpg" /></p><p><img loading="lazy" alt="Nimbus: sun strength, the sun and moon ring, and stars tonight" src="pictures/banner-nimbus-sky.jpg" /></p><div class="card "><ul>
 <li><strong>Rain ring:</strong> the next 2 hours round the rim, answered in the middle, such as "Rain at 16:00".</li>
 <li><strong>Weather that moves:</strong> rain or snow falls, sun beams turn, stars glint.</li>
 <li><strong>More pages:</strong> 12 hours, 5 days, sun strength, air quality, sun and moon, and stargazing.</li>
-<li><strong>Warnings:</strong> official ones for Europe, the US, Canada, New Zealand and Hong Kong.</li>
+<li><strong>Warnings:</strong> official ones for Europe, the US, Canada, New Zealand and Hong Kong, shown as a pill on the first
+  page with its own warning screen.</li>
+<li><strong>Two taps wake a dark screen,</strong> for as long as Touch To Wake is set in Orbit.</li>
 <li><strong>Backup forecasts:</strong> other weather services step in when the first does not answer.</li>
 <li><strong>Sun and moon:</strong> tap for a ring view with the golden hour and the moon.</li>
 <li><strong>Several places,</strong> picked by the Wi-Fi network you are on if you like.</li>
 <li><strong>Keeps the last forecast</strong> for when you are offline.</li>
 </ul>
 <p><strong>Get it:</strong> in Orbit, Settings &gt; Updates &gt; <strong>Install Nimbus</strong>. Then open the File browser, go to <code>apps/nimbus</code> and tap
-<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.1.zip">download Nimbus 1.23.1</a>,
+<code>app.json</code> once. By hand: <a href="https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.2.zip">download Nimbus 1.23.2</a>,
 copy <code>apps/nimbus</code> to the TF card, and add FiiO's <code>libdisc_hw.so.1</code> to that folder yourself.</p>
 <details>
 <summary>What Nimbus sends online</summary>
