@@ -1,5 +1,11 @@
 # Changelog
 
+## Nimbus 1.23.3 - 2 Jan 2027
+
+- The warning screen shows the whole region.
+- The warning pill on the first page is smaller, and the triangle by "Next 12 hours" is gone.
+- Sun and moon opens on the ring; a tap shows the horizon.
+
 ## Orbit 7.49.3 - 2 Jan 2027
 
 - The Aurora accent has its own launcher icon, in polar green.

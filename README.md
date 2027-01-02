@@ -191,7 +191,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
   page with its own warning screen.
 - **Two taps wake a dark screen,** for as long as Touch To Wake is set in Orbit.
 - **Backup forecasts:** other weather services step in when the first does not answer.
-- **Sun and moon:** tap for a ring view with the golden hour and the moon.
+- **Sun and moon:** a ring view with the golden hour and the moon; tap for the horizon.
 - **Several places,** picked by the Wi-Fi network you are on if you like.
 - **Keeps the last forecast** for when you are offline.
 
@@ -200,7 +200,7 @@ The same [terms](#terms) as for Orbit apply. Third-party notices are inside the 
 ![Nimbus: sun strength, the sun and moon ring, and stars tonight](pictures/banner-nimbus-sky.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Nimbus**. Then open the File browser, go to `apps/nimbus` and tap
-`app.json` once. By hand: [download Nimbus 1.23.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.2.zip),
+`app.json` once. By hand: [download Nimbus 1.23.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/nimbus-1.23.3.zip),
 copy `apps/nimbus` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 <details markdown="1">
