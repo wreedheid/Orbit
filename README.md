@@ -167,7 +167,7 @@ This has not been tried on a new DISC.
 ![Relay: the track list and the albums while a song plays](pictures/banner-relay-more.jpg)
 
 **Get it:** in Orbit, Settings > Updates > **Install Relay**. Then open the File browser, go to `apps/relay` and tap
-`app.json` once. By hand: [download Relay 1.37.2](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.2.zip),
+`app.json` once. By hand: [download Relay 1.37.3](https://raw.githubusercontent.com/wreedheid/Orbit/updates/relay-1.37.3.zip),
 copy `apps/relay` to the TF card, and add FiiO's `libdisc_hw.so.1` to that folder yourself.
 
 The same [terms](#terms) as for Orbit apply. Third-party notices are inside the download.

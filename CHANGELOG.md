@@ -1,5 +1,9 @@
 # Changelog
 
+## Relay 1.37.3 - 2 Jan 2027
+
+- A skip with play/pause while paused now starts playing, as in Orbit.
+
 ## Relay 1.37.2 - 2 Jan 2027
 
 - One press on play/pause now pauses instead of skipping. Press twice for the next song.
