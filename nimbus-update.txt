@@ -1,6 +1,6 @@
 format=1
-version=1.23.1
-file=nimbus-1.23.1.zip
-size=2206611
-sha256=071292ef02f96e10bb3abd19df8f4b59ed795a4149bd8e49780b43ab96f3804d
-notes=Holding the power key fades out. Once after updating: tap apps/nimbus/app.json on the DISC.
+version=1.23.2
+file=nimbus-1.23.2.zip
+size=2206914
+sha256=5f3cd3eae510b8a2844ff45c4fed31e3652b8597a0bfba09367a6a61c47ea42d
+notes=New warning screen, a warning pill on the first page, and double tap to wake as set in Orbit.

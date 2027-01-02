@@ -1,6 +1,6 @@
 format=1
-version=1.38.1
-file=relay-1.38.1.zip
-size=1502842
-sha256=260a5a17fd8a908ec6670c53f0af6cd60109a55c0f9e8f265004667aa1758942
-notes=Holding the power key fades out. Once after updating: tap apps/relay/app.json on the DISC.
+version=1.38.2
+file=relay-1.38.2.zip
+size=1503939
+sha256=e1c3979e426e38614c073da0a387e7a3c7bf5ea22280a18b2797d0368c7ec01e
+notes=The player's cover follows Orbit's Now Playing style. MiniDisc fixes. Double tap wakes the screen, as set in Orbit.
